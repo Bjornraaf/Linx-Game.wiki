@@ -6,3 +6,20 @@ Zet hier de notulen van alle:
 * Daily scrums
 * Sprint Reviews
 * Sprint Retrospectives
+
+
+***
+
+
+
+***
+
+Stand Up Notulen
+
+
+***
+
+Stand Down Notulen
+
+
+***
