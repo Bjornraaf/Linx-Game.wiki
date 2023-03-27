@@ -13,13 +13,15 @@ Zet hier de notulen van alle:
 
 
 ***
-
-Stand Up Notulen
+<p align="center">
+**Stand Up Notulen**
+</p>
 
 
 ***
-
-Stand Down Notulen
+<p align="center">
+**Stand Down Notulen**
+</p>
 
 
 ***
