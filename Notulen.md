@@ -64,7 +64,7 @@ Sprint 1
 
 ***
 <p align="center">
-**Stand Up Notulen**
+Stand Up Notulen
 </p>
 
 **11/4/23 - Do**
