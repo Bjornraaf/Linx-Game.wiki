@@ -9,17 +9,30 @@ Zet hier de notulen van alle:
 
 
 ***
-
 **Sprint Reviews**
 
-Sprint 1
+_**Sprint 1 review feedback:**_
+
+* Goeie presentatie, mooie voortgang
+* Moordscene thema zou logisch gezien niet helemaal passen bij een doelgroep van 12 - 30, normaal schoonmaken is wat universeler maar misschien hebben jullie ideeen die alleen werken in dit thema van een moordscene
+* Goed dat jullie er assymmetrie erin verwerkte met grote en physics, dit kan alleen ook wel heel veel beperkingen inbrengen
+* Physics als core mechanics gebruiken kan heel risky zijn.
+* Pas op met te veel aandacht steken in balancing, er is niet enorm veel tijd voor dit project.
+* Communicatie was niet heel goed vertoont in de demo showcase
+* De feature van elkaar op pakken bracht wat gelach op bij iedereen die de demo zag dus probeer daar zeker ook wat mee te doen.
+* Tijdsnood, wat is het in het thema?
+* Komt de politie als je niet snel genoeg ben?
+* Speel je als officieele cleaners?
+* Speel je als illegale moordcleanup?
+* Artstyle voelt nog best generic qua vormtaal, kijk naar games zoals hello neighbor en little nightmares
+* Prioriteit blijft bij de gameplay.
 
 
 ***
 
 **Sprint Retrospectives**
 
-**Retrospective Sprint 1**
+_**Retrospective Sprint 1**_
 
 * Wat ging er goed?
 * Bjorn:
