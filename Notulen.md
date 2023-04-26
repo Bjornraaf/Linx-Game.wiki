@@ -9,7 +9,7 @@ Zet hier de notulen van alle:
 
 
 ***
-**Sprint Reviews**
+# **Sprint Reviews**
 
 _**Sprint 1 review feedback:**_
 
@@ -30,7 +30,7 @@ _**Sprint 1 review feedback:**_
 
 ***
 
-**Sprint Retrospectives**
+# **Sprint Retrospectives**
 
 _**Retrospective Sprint 1**_
 
@@ -77,7 +77,7 @@ _**Retrospective Sprint 1**_
 
 ***
 <p align="center">
-Stand Up Notulen
+# Stand Up Notulen
 </p>
 
 **11/4/23 - Do**
