@@ -830,11 +830,11 @@ Stand Downs
 * Brandon:
 * kerntaak 1 dingen gedaan, alleen mock up nog
 * Patryk:
-* -
+* ???
 * Roos:
 * one page en schetsen af gemaakt
 * Ties:
-* -
+* ???
 * Nacef:
 * One page en schetsen gemaakt
 * Tycho:
