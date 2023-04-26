@@ -27,6 +27,16 @@ _**Sprint 1 review feedback:**_
 * Artstyle voelt nog best generic qua vormtaal, kijk naar games zoals hello neighbor en little nightmares
 * Prioriteit blijft bij de gameplay.
 
+_**Sprint 2 review feedback:**_
+
+* Communicatie is nog niet echt aanwezig in de gameplay
+* Kijk naar de core mechanics
+* Bug: de spelers kunnen super snel dashen met beide joysticks inhouden
+* Spelers hebben niet echt samenwerking nodig in het level
+* Meer testen met mensen buiten het groepje om te zien wat werkt
+* Kijk naar bestaande games om uit te vogelen hoe je de progressie van de speler wilt meten. 
+* Bestaande features uitbreiden
+
 
 ***
 
