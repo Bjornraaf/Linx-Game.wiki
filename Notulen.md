@@ -184,20 +184,20 @@ _**Retrospective Sprint 1**_
 
 **30/3/23 - Do**
 
-**Bjorn:**
-**Werken aan Clean Up spot.**
-**Brandon:**
-**Ziek**
-**Patryk:**
-**Werken aan de throw/pickup feature**
-**Roos:**
-**logo maken**
-**Ties:**
-**werken aan star rating system**
-**Nacef:**
-**Modular tiles in unity testen en eerste player moddellen**
-**Tycho:**
-**Baksteenwand asset maken & kijken voor verdere environment tiles die te maken zijn**
+* Bjorn:
+* Werken aan Clean Up spot.
+* Brandon:
+* Ziek
+* Patryk:
+* Werken aan de throw/pickup feature
+* Roos:
+* logo maken
+* Ties:
+* werken aan star rating system
+* Nacef:
+* Modular tiles in unity testen en eerste player moddellen
+* Tycho:
+* Baksteenwand asset maken & kijken voor verdere environment tiles die te maken zijn
 
 **29/3/23 - Wo**
 
@@ -216,7 +216,7 @@ _**Retrospective Sprint 1**_
 * Tycho:
 * Modular environment assets maken & engels examen
 
-* 28/3/23 - Di
+**28/3/23 - Di**
 
 * Bjorn:
 * Player grabbing, gravity fixen & jumping.
