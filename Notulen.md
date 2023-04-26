@@ -76,9 +76,9 @@ _**Retrospective Sprint 1**_
 
 
 ***
-<p align="center">
-# Stand Up Notulen
-</p>
+
+# **Stand Up Notulen**
+
 
 **11/4/23 - Do**
 
@@ -349,9 +349,507 @@ Kick Off & Concepting
 
 
 ***
-<p align="center">
-# Stand Down Notulen
-</p>
+
+# **Stand Down Notulen**
+
+**26/4/23 - Ma**
+
+Stand Downs
+
+* Bjorn:
+* Vacuüm ability en fixing bugs.
+* Brandon:
+* Props tweaken
+* Patryk:
+* Player spawnpoints toegevoegd
+* Roos:
+* Main menu screen gemaakt
+* Ties:
+* ziek
+* Nacef:
+* Demo level opzetten
+* Tycho:
+* Luxaflex raampje gemaakt & aan presentatie gewerkt
+
+**25/4/23 - Ma**
+
+Stand Downs
+
+* Bjorn:
+* Vacuüm ability en fixing bugs.
+* Brandon:
+* Props tweaken
+* Patryk:
+* Player spawnpoints toegevoegd
+* Roos:
+* Main menu screen gemaakt
+* Ties:
+* ziek
+* Nacef:
+* Demo level opzetten
+* Tycho:
+* Luxaflex raampje gemaakt & aan presentatie gewerkt
+
+**24/4/23 - Ma**
+
+Stand Downs
+
+* Bjorn:
+* Vacuüm ability en fixing bugs.
+* Brandon:
+* Props tweaken
+* Patryk:
+* Player spawnpoints toegevoegd
+* Roos:
+* Main menu screen gemaakt
+* Ties:
+* ziek
+* Nacef:
+* Demo level opzetten
+* Tycho:
+* Luxaflex raampje gemaakt & aan presentatie gewerkt
+
+**21/4/23 - Fr**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt Aan Vacuum Ability die bijna klaar is.
+* Brandon:
+* Naar playgrounds gegaan
+* Patryk:
+* getaway spot afgemaakt
+* Roos:
+* Naar playgrounds gegaan
+* Ties:
+* score system begonnen
+* Nacef:
+* Naar playgrounds gegaan
+* Tycho:
+* Naar playgrounds gegaan
+
+**20/4/23 - Do**
+
+Stand Downs
+
+* Bjorn:
+* Blood spawner gefinisht en begonnen aan Vacuum guy ability.
+* Brandon:
+* ???
+* Patryk:
+* snapping system toegevoegd aan de furniture placeback, Animator states opnieuw gemaakt en afgemaakt voor de characters, Getaway spot gemaakt
+* Roos:
+* ???
+* Ties:
+* ???
+* Nacef:
+* kantoor props getexured, batch export opgezet en gedaan. aan Countdown animatie begonnen
+* Tycho:
+* Grote speler animaties afgerond/in github gepusht. & wat aan kt1 herkansing gezeten
+
+**19/4/23 - Wo**
+
+Stand Downs
+
+* Bjorn:
+* ???
+* Brandon:
+* kantoor themed props gemaakt
+* Patryk:
+* Prop placeback afgemaakt en documentation ervoor geschreven
+* Roos:
+* time ui dingetjes gemaakt
+* Ties:
+* ???
+* Nacef:
+* office tiles/props gemodelt
+* Tycho:
+* gewerkt aan grote speler animaties & kt1 herkansing
+
+**18/4/23 - Di**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan Randomizer die bijna af is en dood gegaan.
+* Brandon:
+* Props en texturing, niet enorm veel kunnen doen omdat ik me niet zo lekker begon te voelen
+* Patryk:
+* fade in/out gefixt van de furniture placeback script
+* Roos:
+* aan ui en onv gewerkt
+* Ties:
+* Volledige rework gedaan van de animation manager
+* Nacef:
+* UI ge update en wat fixes
+* Tycho:
+* gewerkt aan kt1 herkansing en onv
+
+**17/4/23 - Mo**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan new stain system & random spawn locations.
+* Brandon:
+* Paar props gemaakt, texturing nog doen
+* Patryk:
+* furniture placeback feature gemaakt, nog wat fixes nodig
+* Roos:
+* main menu ui af, pauze knop en drop down menu knop gemaakt
+* Ties:
+* Finished animation manager
+* Nacef:
+* Geluidseffect/animatie en functie toegevoegd om ze te activeren wanneer de timer de opgegeven tijd bereikt Voor de sirene en lichten (edited)
+* Tycho:
+* hekje & muurlamp in unity geplaatst, langsgegaan wat ik vorige week gemist heb. en begonnen aan kijken naar hoe grote speler animaties beter kunnen
+
+**14/4/23 - Fr**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan Blood Trail Cleaning & gekeken naar problemen.
+* Brandon:
+* Paar van de props opnieuw gedaan
+* Patryk:
+* Geprobeerd om picked up object collision te fixen, helaas niet gelukt. Moet waarschijnlijk de manier van hoe objects worden opgepakt en hoe de positie wordt geupdate veranderen
+* Roos:
+* main menu layout gemaakt en checklist gemaakt voor ui
+* Ties:
+* (niks ingevult)
+* Nacef:
+* Main menu en transition gemaakt 
+* Tycho:
+* Hekje & muurlamp gemaakt
+
+**13/4/23 - Do**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan Blood Trail Cleaning & dying.
+* Brandon:
+* Paar van de props opnieuw gedaan
+* Patryk:
+* Throwing bug gefixt en occlusion culling toegevoegd
+* Roos:
+* hele dag aan onv gezeten
+* Ties:
+* gewerkt aan de animation manager (ging slecht want ik ging vandaag bijna dood)
+* Nacef:
+* Belichting verandert en aan env tiles gewerkt
+* Tycho:
+* Ziek
+
+**12/4/23 - Wo**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan cleanup spot fixes.
+* Brandon:
+* Bezig geweest met props wat "extra" te maken en naar referenties gezocht.
+* Patryk:
+* Player controller Code cleanup & fixes
+* Roos:
+* Naar referentie materiaal gekeken en dingen geschetst
+* Ties:
+* ben bezig geweest met de documentatie van de camera script en ui scripts
+* Nacef:
+* Gekeken naar belichting opties en me laptop probere te fixen
+* Tycho:
+* Ziek
+
+**11/4/23 - Di**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan cleanup spot fixes.
+* Brandon:
+* Opnieuw naar props gekeken om ze wat minder generic te maken.
+* Patryk:
+* Player controller Code cleanup & fixes
+* Roos:
+* Naar referentie materiaal gekeken en dingen geschetst
+* Ties:
+* ben bezig geweest met de documentatie van de camera script en ui scripts
+* Nacef:
+* Gekeken naar belichting opties en me laptop probere te fixen
+* Tycho:
+* Standup en retrospective in de github wiki gezet. En gewerkt aan grote speler animaties
+
+
+**06/4/23 - Do**
+
+Stand Downs
+
+* Bjorn:
+* Shader gefinished & aan Demo gewerkt.
+* Brandon:
+* KT1 Ingeleverd
+* Patryk:
+* Geholpen aan demo fixen
+* Roos:
+* kt1 inleverd
+* Ties:
+* beetje verder gewerkt aan documentatie en aan animation manager gewerkt
+* Nacef:
+* kt1 inleverd
+* Tycho:
+* Kt1 Ingeleverd
+
+**05/4/23 - Wo**
+
+Stand Downs
+
+* Bjorn:
+* Shader gefinished & aan Demo gewerkt.
+* Brandon:
+* props gedaan en in github en nog wat vergeten kt1 dingen gedaan
+* Patryk:
+* Geholpen aan demo fixen
+* Roos:
+* dingen voor de presentatie gemaakt en bloedvlekken aan gepast
+* Ties:
+* beetje verder gewerkt aan documentatie en aan animation manager gewerkt
+* Nacef:
+* aan kt1 en presentatie gewerkt
+* Tycho:
+* Ziek
+
+**04/4/23 - Di**
+
+Stand Downs
+
+* Bjorn:
+* Cleaning shader.
+* Brandon:
+* Overige props afgemaakt, nog een paar texturen
+* Patryk:
+* Examen gedaan, rondgespeeld met de player pickup en throw. Is janky maar wel functioneel
+* Roos:
+* weer aan kt1 gewerkt
+* Ties:
+* nl examen gehad en daarna begonnen met documentatie (animation shit zat er echt ff niet in vandaag)
+* Nacef:
+* Deur gemaakt en env tiles verbetert
+* Tycho:
+* Gewerkt aan animaties voor grote speler en wat kt1 dingen aangevuld
+
+**03/4/23 - Mo**
+
+Stand Downs
+
+* Bjorn:
+* Cleaning shader.
+* Brandon:
+* Gewerkt aan props en texturing
+* Patryk:
+* Player pickup/release/throw werkt nu
+* Roos:
+* 20 verschillende blood splatters gemaakt
+* Ties:
+* Animation manager spul
+* Nacef:
+* Gras en weg gemaakt, Jump animatie gemaakt en een 3d asset export preset gemaakt
+* Tycho:
+* Gekeken naar hoe ik de grote speler in unity moet zetten & gewerkt aan idle en run animaties
+
+**31/3/23 - Vr**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan cleanable Spot. Werkt nu met muis nu omvormen naar de Players.
+* Brandon:
+* Gewerkt aan props en texturing
+* Patryk:
+* Gewerkt aan de player controller
+* Roos:
+* 2 characters een clean ref gegeven
+* Ties:
+* gewerkt aan de animation manager
+* Nacef:
+* Kleine player kleren gegeven en idle/run geanimeerd
+* Tycho:
+* Gewerkt aan grote player model
+
+**30/3/23 - Do**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan Cleanable Spot Shader, Failed, Made a new plan, Restarted Shader & Cleaned up StartScore UI.
+* Brandon:
+* ZIEK
+* Patryk:
+* Object throwing/Player pickup gemaakt, player throwing en releasing moet nog gefixed worden
+* Roos:
+* character schetsen + het logo gemaakt
+* Ties:
+* star system gemaakt, file management geregeld, een paar foutjes in de trello gefixed en de star system gepushed en een pull request gemaakt
+* Nacef:
+* Eerste player en env tiles in unity gedaan en getest
+* Tycho:
+* Baksteenwand tile assets gemaakt, keuken tegels aangepast. In art branch gezet en begonnen met t stofzuigor playermodel
+
+**29/3/23 - Wo**
+
+Stand Downs
+
+* Bjorn:
+* Coop geïmplementeerd, Movement improved en begonnen aan Cleanable stain.
+* Brandon:
+* Een paar props gemaakt
+* Patryk:
+* Houten vloer, muur en raam gemodelt en getextured
+* Roos:
+* aan character design gewerkt
+* Ties:
+* timer ge commit, files gefixed en begonnen aan het sterrensysteem
+* Nacef:
+* Houten vloer, muur en raam gemodelt en getextured
+* Tycho:
+* Keukentegel vloer asset gemaakt, begonnen met buitenbaksteenwand & engels examen gehad
+
+**28/3/23 - Di**
+
+Stand Downs
+
+* Bjorn:
+* gewerkt aan Gravity, & object grabbing.
+* Brandon:
+* Over de ideeen nagedacht om te expanden en wat props lopen maken
+* Patryk:
+* Research gedaan over runtime player input manager player prefab changing
+* Roos:
+* Ook aan onv gewerkt en aan kt1 gewerkt
+* Ties:
+* Ziek
+* Nacef:
+* Gameplay mockup gemaakt en wat art tickets gemaakt
+* Tycho:
+* gewerkt aan onv inhalen en deed een dutje omdat ik me misselijk voelde
+
+**27/3/23 - Ma**
+
+Stand Downs
+
+* Bjorn:
+* Character Connecten aan Controller input & werken aan grab & push/Pull.
+* Brandon:
+* ideeen uitgedacht voor wat we willen in de eerste sprint
+* Patryk:
+* Begin gemaakt aan multiple player prefab script als je joined
+* Roos:
+* Ziek
+* Ties:
+* ik heb de timer afgemaakt
+* Nacef:
+* K1 one page afgemaakt en met brandon en tycho ideeën voor US.3 bedacht 
+* Tycho:
+* Ideetjes bedacht/genoteerd samen met de brandon en nacef & pipeline document begonnen
+
+**24/3/23 - Vr**
+
+We deden de standup wat later i.v.m. de devs hun beoordeling van de Proef Proeve. 
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan PlayerMovement.
+* Brandon:
+* Modeling Oefenen
+* Patryk:
+* Input geremapt, coop werkt nu
+* Roos:
+* KT1 Af
+* Ties:
+* ???
+* Nacef:
+* Ziek
+* Tycho:
+* Kerntaak 1 dingen afgerond, standdown document aangemaakt en doorgenomen wat voor notulen dingen er miste volgens de devs hun feedabck
+
+**23/3/23 - Do**
+
+Stand Downs
+
+* Bjorn:
+* Gewerkt aan PlayerMovement en gekeken naar player physics.
+* Brandon:
+* Character modelling
+* Patryk:
+* Alle input gemapt
+* Roos:
+* KT1 Documenten
+* Ties:
+* Gisteren de multiple target camera afgemaakt en begonnen aan een timer
+* Nacef:
+* Geschetst voor onepage/KT1 Documenten
+* Tycho:
+* KT1 Documenten verder gewerkt
+
+**22/3/23 - Wo**
+
+We hebben user stories gemaakt 
+
+Stand Downs
+* Bjorn:
+* Userstories gemaakt, Taken gemaakt, Gewerkt aan Player physics.
+* Brandon:
+* verder met KT1 Documenten
+* Patryk:
+* Input control scheme gemapt, Ga morgen testen of alles werkt
+* Roos:
+* verder met KT1 Documenten
+* Ties:
+* multiple target camera afgemaakt
+* Nacef:
+* We hebben user stories gemaakt & verder met KT1 Documenten
+* Tycho:
+* ^ & verder met KT1 Documenten
+
+**21/3/23 - Di**
+
+Stand Downs
+* Bjorn:
+* Ideen bedacht.
+* Brandon:
+* kerntaak 1 dingen gedaan, alleen mock up nog
+* Patryk:
+* -
+* Roos:
+* one page en schetsen af gemaakt
+* Ties:
+* -
+* Nacef:
+* One page en schetsen gemaakt
+* Tycho:
+* Gewerkt aan persona, one page & concept bedenken
+
+
+**20/3/23 - Ma**
+
+Kick off gehad en research gedaan.
+
+Stand Downs
+* Bjorn:
+* ^
+* Brandon:
+* ^
+* Patryk:
+* ^
+* Roos:
+* ^
+* Ties:
+* ^
+* Nacef:
+* ^
+* Tycho:
+* ^
 
 
 ***
