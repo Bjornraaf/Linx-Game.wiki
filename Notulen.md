@@ -87,9 +87,38 @@ _**Retrospective Sprint 1**_
 _**Retrospective Sprint 2**_
 
 * Wat ging er goed?
-
+* Bjorn:
+* Betere Communicatie
+* Brandon:
+* communicatie ging beter
+* Patryk:
+* Presentatie, communicatie, goede feedback van klant
+* Roos:
+* Communicatie en trello ging beter (en duidelijker)
+* Ties:
+* ???
+* Nacef:
+* Betere communicatie dan vorige sprints
+* Tycho:
+* Wat core features in gekregen.
 
 **Wat kon er beter?**
+* Bjorn:
+* Beter Game Design meer letten op de core features
+* Brandon:
+* Game design beter in steen leggen, en er iets leuks van maken.
+* Patryk:
+* De core mechanics zijn niet duidelijk genoeg en er is niet echt een manier waarin de players elkaar nodig hebben om een level te voltooien
+* Roos:
+* goed gamedesign is er nog niet echt
+* Ties:
+* een betere objective van de game is nodig om het playable te maken, er zit nu nog geen concrete objective in het spel. er zijn ook geen grote verschillen in de 2 rollen van de players
+* Nacef:
+* 3 punten die de klant wilt missen, teveel extras. Er is gwn een simpel game jam size idee nodig
+* Tycho:
+* De 3 dingen die de klant wou uit het spel (communicatie, cooperatie & assymetrie) zijn niet enorm sterk in het design van het spel. De gameplay loop is ook niet helemaal compleet en daarnaast zijn de acties die je moet doen niet echt leuk of uitdagend.
+
+**Actiepunten**
 
 
 ***
