@@ -37,6 +37,7 @@ _**Sprint 2 review feedback:**_
 * Kijk naar bestaande games om uit te vogelen hoe je de progressie van de speler wilt meten. 
 * Bestaande features uitbreiden
 
+_**Sprint 2 review feedback:**_
 
 ***
 
@@ -44,7 +45,7 @@ _**Sprint 2 review feedback:**_
 
 _**Retrospective Sprint 1**_
 
-* Wat ging er goed?
+**Wat ging er goed?**
 * Bjorn:
 * Goede Demo, & Goed basis concept
 * Brandon:
@@ -83,11 +84,238 @@ _**Retrospective Sprint 1**_
 * Testen om te zien hoe een feature voelt en wat we er aan kunnen toevoegen of aanpassen.
 * Voeg deadlines toe aan taken en hou je er aan. (Wees efficient met je tijd, als je eerder klaar bent ga verder naar een nieuwe taak.)
 
+_**Retrospective Sprint 2**_
+
+* Wat ging er goed?
+
+
+**Wat kon er beter?**
 
 
 ***
 
 # **Stand Up Notulen**
+
+**9/5/23 - Di**
+
+* Bjorn:
+* Nieuwe Pull Mechanic Meer Polishen en Kijken naar double grabbing
+* Brandon: 
+* Met props verder
+* Patryk:
+* verder aan player join in functie
+* Roos: 
+* ik ga weer verder aan ui dingetjes
+* Ties: 
+* ???
+* Nacef:
+* props en game design
+* Tycho: 
+* rondkijken naar wat props die opzuigbaar zijn en maken
+
+**8/5/23 - Ma**
+
+* Bjorn:
+* Werken Aan de het trekken van objecten
+* Brandon: 
+* overige props maken
+* Patryk:
+* player 1/2 press start functie
+* Roos: 
+* tutorial ui maken en andere overige ui afmaken
+* Ties: 
+* Ziek
+* Nacef:
+* props maken
+* Tycho: 
+* Verdere kantoor assets maken
+
+**26/4/23 - Wo**
+
+* Bjorn:
+* Fixing / Simplifying Playermovement + Adding Push And Pull
+* Brandon: 
+* ???
+* Patryk:
+* ???
+* Roos: 
+* ???
+* Ties: 
+* ???
+* Nacef:
+* ???
+* Tycho: 
+* Notulen updaten naar de github wiki
+
+**25/4/23 - Di**
+
+* Bjorn:
+* Presentatie, Demo Tweaks.
+* Brandon:
+* Presentatie
+* Patryk:
+* presentatie & furniture placeback fixes
+* Roos:
+* Presentatie
+* Ties:
+* Presentatie& begonnen met tweaks
+* Nacef:
+* Presentatie
+* Tycho:
+* Presentatie
+
+**24/4/23 - Ma**
+
+* Bjorn:
+* Werken aan Vacuum Ability en kijken naar wat voor morgen nog af kan.
+* Brandon:
+* Nederlands examen daarna props afronden en pushen
+* Patryk:
+* player spawnpoints toevoegen
+* Roos:
+* main menu art maken
+* Ties:
+* Ziek
+* Nacef:
+* lift maken
+* Tycho:
+* Nederlands examen, nieuwe 3d art taken zoeken voor kantoor setting, werken aan wat props/environment
+
+21/4/23 - Fr
+
+* Bjorn:
+* Werken Aan Vacuum Ability
+* Brandon:
+* Playgrounds
+* Patryk:
+* Getaway spot bug fixing
+* Roos:
+* Playgrounds
+* Ties:
+* begin van de score system
+* Nacef:
+* Playgrounds
+* Tycho:
+* Playgrounds
+
+** 20/4/23 - Do**
+* Bjorn:
+* Werken aan Spawner en vacuum guy sucking.
+* Brandon:
+* verder met props
+* Patryk:
+* Snapping system bij de furniture placeback toevoegen
+* Roos:
+* verder met ui elemten werken
+* Ties:
+* ziek
+* Nacef:
+* Verder met props
+* Tycho:
+* grote speler animaties afronden
+
+**19/4/23 - Wo**
+
+* Bjorn:
+* ziek
+* Brandon:
+* kantoor props maken
+* Patryk:
+* Laatste dingen fixen aan het prop placeback system en documentatie ervoor schrijven
+* Roos:
+* verder aan ui werken
+* Ties:
+* finalization of the animation
+* Nacef:
+* Ik ga tiles voor een kantoor maken
+* Tycho:
+* grote speler animaties
+
+**18/4/23 - Di**
+
+* Bjorn:
+* Randomizer af maken en kijken naar ability voor vacuüm guy.
+* Brandon:
+* Props en texturing
+* Patryk:
+* Furniture placeback bug fixing en testen
+* Roos:
+* verder aan ui en onv
+* Ties:
+* nieuwe taak uitkiezen, net foutje gehoord in animation manager dus die ook nog ff snel fixen
+* Nacef:
+* animaties en armen bekijke
+* Tycho:
+* kt1 dingen herkansen en onv
+
+
+**17/4/23 - Mo**
+
+**Bjorn:**
+**werken aan new stain system & random spawn locations.**
+**Brandon:**
+**verder met die props, mischien ook getaway vehicle/Politieauto**
+**Patryk:**
+**Beginnen aan de furniture placeback feature**
+**Roos:**
+**ik ga weer aan ui**
+**Ties:**
+**finishing animation**
+**Nacef:**
+**politie lichten maken**
+**Tycho:**
+**Hekje & muurlamp in unity zetten, animaties maken waar de stofzuiger speler de stofzuiger ook vasthoud**
+
+**14/4/23 - Fr**
+
+**Bjorn:**
+**Werken aan de blood trail Cleanable maken en misschien kijken naar andere manier.**
+**Brandon:**
+**props maken**
+**Patryk:**
+**Player controller improvements & daarna de furniture mechanic**
+**Roos:**
+**ik ga aan ui werken :D**
+**Ties:**
+**- (niks ingevult)**
+**Nacef:**
+**verder met tiles**
+**Tycho:**
+**Ziek**
+
+**13/4/23 - Do**
+
+* Bjorn:
+* Ik ga verder aan de blood trail Cleanable maken.
+* Brandon:
+* Sommige props opnieuw maken en ook een paar nieuwe erbij doen.
+* Patryk:
+* Ik ga vandaag verder met code cleanup en bug fixes
+* Roos:
+* In ga aan onv vandaag want ik loop heel erg achter, daarna ga ik verder met ui
+* Ties:
+* ik ga verder met de animation manager
+* Nacef:
+* ik ga naar de timer stressvol maken kijken en props/lighitng grittier maken
+* Tycho:
+* Ziek
+
+**12/4/23 - Wo**
+
+* Bjorn:
+* Fix Cleanable spot, and working on something for the other character.
+* Brandon:
+* props minder generic maken, en wat referenties zoeken
+* Patryk:
+* hotfixes player controller
+* Roos:
+* Verder met ui maken
+* Ties:
+* bezig met de animation manager
+* Nacef:
+* kijken wat voor spel we wille maken en design doc maken
+* Tycho:
+* Ziek
 
 
 **11/4/23 - Do**
