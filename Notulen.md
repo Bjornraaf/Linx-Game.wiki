@@ -590,6 +590,75 @@ Kick Off & Concepting
 
 # **Stand Down Notulen**
 
+**9/5/23 - Di**
+
+* Bjorn:
+* Gewerkt aan player grabbing & weer geherstart
+* Brandon:
+* Gewerkt aan props
+* Patryk:
+* Player join function bijna af
+* Roos:
+* ui dingetjes gemaakt en geschetst
+* Ties:
+* ???
+* Nacef:
+* gewerkt aan env props
+* Tycho:
+* gewerkt aan wat props voor het stofzuigen
+
+**10/5/23 - Ma**
+
+* Bjorn:
+* Player grabbing
+* Brandon:
+* Props gemaakt en textured
+* Patryk:
+* Player join function bijna af
+* Roos:
+* tut ui dingetjes gemaakt
+* Ties:
+* ???
+* Nacef:
+* nieuwe props gemaakt en in het spel gezet
+* Tycho:
+* wat kantoor props gemaakt en in de unity files gepushed
+
+**26/4/23 - Wo**
+
+* Bjorn:
+* Vacuüm ability en fixing bugs.
+* Brandon:
+* Props tweaken
+* Patryk:
+* Player spawnpoints toegevoegd
+* Roos:
+* Main menu screen gemaakt
+* Ties:
+* ziek
+* Nacef:
+* Demo level opzetten
+* Tycho:
+* Luxaflex raampje gemaakt & aan presentatie gewerkt
+
+**25/4/23 - Di**
+
+* Bjorn:
+* Vacuüm ability en fixing bugs.
+* Brandon:
+* Props tweaken
+* Patryk:
+* Player spawnpoints toegevoegd
+* Roos:
+* Main menu screen gemaakt
+* Ties:
+* ziek
+* Nacef:
+* Demo level opzetten
+* Tycho:
+* Luxaflex raampje gemaakt & aan presentatie gewerkt
+
+
 **26/4/23 - Ma**
 
 Stand Downs
