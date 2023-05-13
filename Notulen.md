@@ -37,7 +37,7 @@ _**Sprint 2 review feedback:**_
 * Kijk naar bestaande games om uit te vogelen hoe je de progressie van de speler wilt meten. 
 * Bestaande features uitbreiden
 
-_**Sprint 2 review feedback:**_
+_**Sprint 3 review feedback:**_
 
 ***
 
