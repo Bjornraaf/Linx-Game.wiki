@@ -166,7 +166,7 @@ _**Retrospective Sprint 2**_
 * Brandon: 
 * ???
 * Patryk:
-* ???
+* furniture placeback fixes
 * Roos: 
 * ???
 * Ties: 
@@ -545,7 +545,7 @@ Artists verder aan KT1 & Devs gaan verder met basis game dingen opzetten.
 * Brandon:
 * Testplayer model asset maken.
 * Patryk:
-* Te Laat
+* Controller Input Scheme tweaking
 * Roos:
 * ^
 * Ties:
@@ -583,7 +583,7 @@ Concepting
 * Brandon:
 * Ideetjes bedenken en kerntaak 1 dingen maken 
 * Patryk:
-* x
+* Ideeen bedenken
 * Roos:
 * ik ga aan me idee werken en me one page + doelgroep afmaken
 * Ties:
@@ -1156,7 +1156,7 @@ Stand Downs
 * Brandon:
 * kerntaak 1 dingen gedaan, alleen mock up nog
 * Patryk:
-* ???
+* Ideeen bedacht
 * Roos:
 * one page en schetsen af gemaakt
 * Ties:
