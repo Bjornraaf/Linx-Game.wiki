@@ -137,13 +137,13 @@ _**Retrospective Sprint 2**_
 * Patryk:
 
 * Roos:
-schetsen maken voor andere game concepts
+* schetsen maken voor andere game concepts
 * Ties:
 
 * Nacef:
-
+* Artsheet en inleveritems maken
 * Tycho:
-Verder met artsheets en dingen op orde maken voor kt2
+* Verder met artsheets en dingen op orde maken voor kt2
 
 **23/5/23 - Di**
 
@@ -776,6 +776,159 @@ Kick Off & Concepting
 
 # **Stand Down Notulen**
 
+**24/5/23 - Wo**
+
+Bjorn:
+
+
+Brandon:
+
+Patryk:
+
+Roos:
+
+Ties:
+
+Nacef:
+
+Tycho:
+
+**23/5/23 - Di**
+
+* Bjorn:
+* Stamina Finished & Started with Revive
+* BranDon:
+* Dingen klaar zetten voor kt2
+* Patryk:
+* Readme aanpassingen gemaakt
+* Roos:
+* art sheets gemaakt voor vrijdag
+* Ties:
+* 2 player cleanup finished
+* Nacef:
+* gewerkt aan props en animaties
+* Tycho:
+* art op sheets gezet en wat aan de final art scene gefixed
+
+**22/5/23 - Ma**
+
+* Bjorn:
+* Stamina Finished & Started with Revive
+* Brandon:
+* Ziek
+* Patryk:
+* Readme aanpassingen gemaakt
+* Roos:
+* aan character references gewerkt
+* Ties:
+* 2 player cleanup finished
+* Nacef:
+* gewerkt aan props en animaties
+* Tycho:
+* gewerkt aan final level & props
+
+**17/5/23 - Wo**
+
+* Bjorn:
+* Functioneel ontwerk en documentatie
+* Brandon:
+* Props
+* Patryk:
+* ???
+* Roos:
+* Effectje en kleurtjes van tutorial ui pop ups aangepast
+* Ties:
+* ???
+* Nacef:
+* Gooba's handen en weapon gemaakt
+* Tycho:
+* Final level
+
+**16/5/23 - Di**
+
+* Bjorn:
+* ???
+* Brandon:
+* prop gedaan ja
+* Patryk:
+* ???
+* Roos:
+* tutorial dingtjes gemaakt
+* Ties:
+* ???
+* Nacef:
+* Gooba's handen en weapon gemaakt
+* Tycho:
+* Beetje verder gewerkt aan final level design en begonne met een getaway van model
+
+**15/5/23 - Mo**
+
+* Bjorn:
+* Documentatie & pushing clean up.
+* Brandon:
+* Nl examen herkansing, Evidence props gemaakt
+* Patryk:
+* Player input en co op documentatie geschreven
+* Roos:
+* vfx gemaakt voor schoonmaken en lopen
+* Ties:
+* ???
+* Nacef:
+* gooba gemodelled en getextured
+* Tycho:
+* start gemaakt aan final level design
+
+**12/5/23 - Fr**
+
+* Bjorn:
+* Push mechanic Polishing
+* Brandon:
+* Props
+* Patryk:
+* Meer documentatie geschreven
+* Roos:
+* paintings en tekeningen gemaakt voor props in da game
+* Ties:
+* Documentatie
+* Nacef:
+* props waaronder painting frame gemaakt
+* Tycho:
+* corpse asset model
+
+**11/5/23 - Do**
+
+* Bjorn:
+* Werken aan Double pushing characters.
+* Brandon:
+* Onv Examen & Props
+* Patryk:
+* Documentatie geschreven
+* Roos:
+* onv examen gedaan
+* Ties:
+* documentatie geschreven
+* Nacef:
+* meer bathroom props gemaakt
+* Tycho:
+* gewerkt aan corpse asset & onv examen gehaald
+
+**10/5/23 - Wo**
+
+* Bjorn:
+* Gewerkt aan push & pull mechanic.
+* Brandon:
+* gewerkt aan evidence props (wapens)
+* Patryk:
+* Deel van documentatie geshreven
+* Roos:
+* rating system ui af gemaakt
+* Ties:
+* *Niks ingevuld
+* Nacef:
+* gewerkt aan bathroom props
+* Tycho:
+* wat gewerkt aan props die je kan stofzuigen en beetje begonnen aan dood lichaam model
+
 **9/5/23 - Di**
 
 * Bjorn:
@@ -793,7 +946,7 @@ Kick Off & Concepting
 * Tycho:
 * gewerkt aan wat props voor het stofzuigen
 
-**10/5/23 - Ma**
+**8/5/23 - Ma**
 
 * Bjorn:
 * Player grabbing
