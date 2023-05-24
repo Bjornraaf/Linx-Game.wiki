@@ -119,11 +119,168 @@ _**Retrospective Sprint 2**_
 * De 3 dingen die de klant wou uit het spel (communicatie, cooperatie & assymetrie) zijn niet enorm sterk in het design van het spel. De gameplay loop is ook niet helemaal compleet en daarnaast zijn de acties die je moet doen niet echt leuk of uitdagend.
 
 **Actiepunten**
-
+* Game concept proberen aan te passen
+* Level design maken
+* Features polishen
+* Usertests uitvoeren
 
 ***
 
 # **Stand Up Notulen**
+
+**24/5/23 - Di**
+
+* Bjorn:
+
+* Brandon:
+
+* Patryk:
+
+* Roos:
+schetsen maken voor andere game concepts
+* Ties:
+
+* Nacef:
+
+* Tycho:
+Verder met artsheets en dingen op orde maken voor kt2
+
+**23/5/23 - Di**
+
+* Bjorn:
+* ???
+* Brandon:
+* Dingen klaar maken voor het inleveren van KT2
+* Patryk:
+* Verder met readme aanpasse
+* Roos:
+* alles even mooi op sheets doen voor inleveren
+* Ties:
+* verder aan de cleanup pause
+* Nacef:
+* props animaties en art sheets maken
+* Tycho:
+* art op sheets zetten en misschien nog even verder kieken naar final level
+
+**22/5/23 - Ma**
+
+* Bjorn:
+* Bezig met Stamina & revive mechanic.
+* Brandon:
+* Ziek thuis
+* Patryk:
+* github readme bijwerken
+* Roos:
+* helpen met de game rework, concept art en een starting screen
+* Ties:
+* bezig met de 2 player cleanup & de cleanup pause als je uit range gaat
+* Nacef:
+* Game rework
+* Tycho:
+* Verder aan final level
+
+**17/5/23 - Wo**
+
+* Bjorn:
+* Werken aan Functioneel ontwerp & eigen Documentatie.
+* Brandon:
+* prop doen ja
+* Patryk:
+* Niks ingevuld
+* Roos:
+* effectjes maken en kleurtjes aanpassen van tutorial ui pop ups
+* Ties:
+* Niks ingevuld
+* Nacef:
+* Gooba riggen 
+* Tycho:
+* Verder kieken naar level en cleaning van maken
+
+**16/5/23 - Di**
+
+* Bjorn:
+* verder met Documentatie & pushing clean up.
+* Brandon:
+* Nog wat overige props maken
+* Patryk:
+* Verder aan nog meer documentatie
+* Roos:
+* verder met tutorial dingen, misschien dat ik ze in illustrator mooi maak
+* Ties:
+* Verder aan de updated cleanup mechanic
+* Nacef:
+* verder aan gooba achatacter
+* Tycho:
+* Verder een klein beetje kijken naar final level design en wat props
+
+**15/5/23 - Mo**
+
+* Bjorn:
+* Kijken naar het Grabbing & Testing the Pushing met 2 players.
+* Brandon:
+* evidence props maken en texturen vandaag
+* Patryk:
+* Player Input en Co-Op documentatie schrijven
+* Roos:
+* effects animere
+* Ties:
+* ???
+* Nacef:
+* gele gooba modellen
+* Tycho:
+* kieken naar level design en aan environment props werken
+
+**12/5/23 - Fr**
+
+* Bjorn:
+* Push mechanic Polishing
+* Brandon: 
+* verder evidence props
+* Patryk:
+* Documentatie
+* Roos: 
+* ik ga leuke posters en fotos maken voor in video game
+* Ties: 
+* Documentatie 
+* Nacef:
+* onv en props
+* Tycho: 
+* corpse asset afmaken en aan props
+
+**11/5/23 - Do**
+
+* Bjorn:
+* Documentatie & Push Pull
+* Brandon: 
+* onv examen gesprek voorbereiden daarna verder aan props
+* Patryk:
+* verder aan documentatie
+* Roos: 
+* onv examen en ui dingetjes
+* Ties: 
+* *Niks ingevuld
+* Nacef:
+* verder aan bathroom props
+* Tycho: 
+* onv examen en corpse model
+
+**10/5/23 - Wo**
+
+* Bjorn:
+* Werken aan multiple player grabbing en pull gitching weghalen.
+* Brandon: 
+* props doen
+* Patryk:
+* documentatie schrijven
+* Roos: 
+* rating system ui maken
+* Ties: 
+* *Niks ingevuld
+* Nacef:
+* Props maken
+* Tycho: 
+* notulen updaten en props
+
 
 **9/5/23 - Di**
 
