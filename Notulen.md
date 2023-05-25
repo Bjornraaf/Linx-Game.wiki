@@ -96,7 +96,7 @@ _**Retrospective Sprint 2**_
 * Roos:
 * Communicatie en trello ging beter (en duidelijker)
 * Ties:
-* ???
+* Betere communicatie dan de vorige sprints.
 * Nacef:
 * Betere communicatie dan vorige sprints
 * Tycho:
@@ -140,7 +140,7 @@ _**Retrospective Sprint 2**_
 * Roos:
 * schetsen maken voor andere game concepts
 * Ties:
-
+* verder aan documentatie van het project.
 * Nacef:
 * Artsheet en inleveritems maken
 * Tycho:
@@ -191,7 +191,7 @@ _**Retrospective Sprint 2**_
 * Roos:
 * effectjes maken en kleurtjes aanpassen van tutorial ui pop ups
 * Ties:
-* Niks ingevuld
+* bezig geweest met de updated cleanup mechanic.
 * Nacef:
 * Gooba riggen 
 * Tycho:
@@ -225,7 +225,7 @@ _**Retrospective Sprint 2**_
 * Roos:
 * effects animere
 * Ties:
-* ???
+* bezig geweest om te kijken naar een beter level design.
 * Nacef:
 * gele gooba modellen
 * Tycho:
@@ -259,7 +259,7 @@ _**Retrospective Sprint 2**_
 * Roos: 
 * onv examen en ui dingetjes
 * Ties: 
-* *Niks ingevuld
+* UI finishing
 * Nacef:
 * verder aan bathroom props
 * Tycho: 
@@ -276,7 +276,7 @@ _**Retrospective Sprint 2**_
 * Roos: 
 * rating system ui maken
 * Ties: 
-* *Niks ingevuld
+* verder met de UI
 * Nacef:
 * Props maken
 * Tycho: 
@@ -294,7 +294,7 @@ _**Retrospective Sprint 2**_
 * Roos: 
 * ik ga weer verder aan ui dingetjes
 * Ties: 
-* ???
+* verder met implementatie van UI voor nieuwe score testing
 * Nacef:
 * props en game design
 * Tycho: 
@@ -328,7 +328,7 @@ _**Retrospective Sprint 2**_
 * Roos: 
 * ???
 * Ties: 
-* ???
+* verder met de score system en implementatie van de UI
 * Nacef:
 * ???
 * Tycho: 
@@ -464,7 +464,7 @@ _**Retrospective Sprint 2**_
 **Roos:**
 **ik ga aan ui werken :D**
 **Ties:**
-**- (niks ingevult)**
+**Verder met de animations**
 **Nacef:**
 **verder met tiles**
 **Tycho:**
@@ -745,7 +745,7 @@ Concepting
 * Roos:
 * ik ga aan me idee werken en me one page + doelgroep afmaken
 * Ties:
-* x
+* Ideen bedenken
 * Nacef:
 * ik ga aan me idee werken en me one page + doelgroep afmaken
 * Tycho:
@@ -838,7 +838,7 @@ Tycho:
 * Roos:
 * Effectje en kleurtjes van tutorial ui pop ups aangepast
 * Ties:
-* ???
+* bezig geweest met de updated cleanup mechanic
 * Nacef:
 * Gooba's handen en weapon gemaakt
 * Tycho:
@@ -855,7 +855,7 @@ Tycho:
 * Roos:
 * tutorial dingtjes gemaakt
 * Ties:
-* ???
+* verder gegaan aan de updated cleanup mechanic
 * Nacef:
 * Gooba's handen en weapon gemaakt
 * Tycho:
@@ -872,7 +872,7 @@ Tycho:
 * Roos:
 * vfx gemaakt voor schoonmaken en lopen
 * Ties:
-* ???
+* geprobeerd een nieuw level design te maken voor volgende sprint
 * Nacef:
 * gooba gemodelled en getextured
 * Tycho:
@@ -923,7 +923,7 @@ Tycho:
 * Roos:
 * rating system ui af gemaakt
 * Ties:
-* *Niks ingevuld
+* finished the new UI
 * Nacef:
 * gewerkt aan bathroom props
 * Tycho:
@@ -940,7 +940,7 @@ Tycho:
 * Roos:
 * ui dingetjes gemaakt en geschetst
 * Ties:
-* ???
+* verder gegaan met implementatie van nieuwe UI en testing
 * Nacef:
 * gewerkt aan env props
 * Tycho:
