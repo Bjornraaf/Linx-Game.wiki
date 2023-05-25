@@ -7,6 +7,11 @@ The technical design of this game can be split up into a few different parts:
 * [PushCheck](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PushCheck)
 * [Stamina](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#Stamina)
 * [FilthSpawner](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#FilthSpawner)
+* [Player Input/Controller Scheme](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerInputControllerScheme)
+* [Co-Op](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#CoOp)
+* [PlayerJoinManager](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerJoinManager)
+* [PropPlaceback](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PropPlaceback)
+* [PlayerAreaDetector](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerAreaDetector)
 
 ## PlayerController
 The script utilizes input from the player through a keyboard, controller, or other input devices. It listens for player input related to movement and ability activation. The player can move in different directions by controlling the character's velocity. The character's stamina is managed by accessing the Stamina and StaminaScriptableObject references. The script checks the current stamina level and determines whether the character can perform certain actions. If the stamina level is low, the character cannot activate abilities or move, and a revival process is initiated.
@@ -31,3 +36,11 @@ The script utilizes a ray cast to detect the ground surface within a specified r
 
 The script iterates over a grid defined by minimum and maximum spawn positions, with a specified distance between each grid point. It checks for valid ground positions using raycasting and generates random numbers to determine the chance of spawning an object at each position.
 Additionally, the script keeps track of the total number of spawned objects using the ScoreScriptableObject, allowing for scoring or tracking purposes within the game.
+
+## Player Input
+For our game we decided to use Unity's New Input System, because of it's ease of use, and since it's easy to make a Universal Scheme for every kind of controller/device it was the best option.
+
+## Co-Op
+For the Co-Op part of our game, we decided to use Unity's Player Input Manager, because it makes it easy to set up any kind of game and make it possible to play a it with multiple users on the same device. It also seemlessly works with Unity's Input System. 
+
+Because our game needed more than 1 player prefab and spawnpoint, we had to make a custom script that accompanies the Player Input Manager to make that possible. More information about the <a href="https://github.com/Calvin-Davidson/Paraphrenia/wiki/Technical-Design#multiplayer-system">PlayerJoinManager</a> below.
