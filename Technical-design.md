@@ -4,7 +4,6 @@ Our technical design document is an essential tool for project success. It guide
 # Technical design
 The technical design of this game can be split up into a few different parts:
 * [PlayerController](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerController)
-* [CleanableSpot](https://github.com/Bjornraaf/Linx-Game/blob/develop/Assets/Code/Scripts/Cleaning/FilthSpawner.cs)
 * [PushCheck](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PushCheck)
 * [Stamina](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#Stamina)
 * [FilthSpawner](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#FilthSpawner)
