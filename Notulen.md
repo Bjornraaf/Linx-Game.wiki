@@ -957,7 +957,7 @@ Tycho:
 * Roos:
 * tut ui dingetjes gemaakt
 * Ties:
-* ???
+* ziek
 * Nacef:
 * nieuwe props gemaakt en in het spel gezet
 * Tycho:
@@ -974,7 +974,7 @@ Tycho:
 * Roos:
 * Main menu screen gemaakt
 * Ties:
-* ziek
+* verder gegaan met de score system en met de UI
 * Nacef:
 * Demo level opzetten
 * Tycho:
@@ -991,7 +991,7 @@ Tycho:
 * Roos:
 * Main menu screen gemaakt
 * Ties:
-* ziek
+* presentatie & begonnen met tweaks
 * Nacef:
 * Demo level opzetten
 * Tycho:
@@ -1087,7 +1087,7 @@ Stand Downs
 * Roos:
 * ???
 * Ties:
-* ???
+* ziek
 * Nacef:
 * kantoor props getexured, batch export opgezet en gedaan. aan Countdown animatie begonnen
 * Tycho:
@@ -1106,7 +1106,7 @@ Stand Downs
 * Roos:
 * time ui dingetjes gemaakt
 * Ties:
-* ???
+* finalization van de animation
 * Nacef:
 * office tiles/props gemodelt
 * Tycho:
@@ -1163,7 +1163,7 @@ Stand Downs
 * Roos:
 * main menu layout gemaakt en checklist gemaakt voor ui
 * Ties:
-* (niks ingevult)
+* verder met de animations.
 * Nacef:
 * Main menu en transition gemaakt 
 * Tycho:
@@ -1297,7 +1297,7 @@ Stand Downs
 * Roos:
 * 20 verschillende blood splatters gemaakt
 * Ties:
-* Animation manager spul
+* Animation manager
 * Nacef:
 * Gras en weg gemaakt, Jump animatie gemaakt en een 3d asset export preset gemaakt
 * Tycho:
@@ -1413,7 +1413,7 @@ Stand Downs
 * Roos:
 * KT1 Af
 * Ties:
-* ???
+* verder met de timer
 * Nacef:
 * Ziek
 * Tycho:
@@ -1470,7 +1470,7 @@ Stand Downs
 * Roos:
 * one page en schetsen af gemaakt
 * Ties:
-* ???
+* ideeen bedacht en begonnen aan een multi target camera
 * Nacef:
 * One page en schetsen gemaakt
 * Tycho:
