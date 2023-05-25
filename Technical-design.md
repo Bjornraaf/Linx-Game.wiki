@@ -4,14 +4,10 @@ Our technical design document is an essential tool for project success. It guide
 # Technical design
 The technical design of this game can be split up into a few different parts:
 * [PlayerController](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerController)
+* [CleanableSpot](https://github.com/Bjornraaf/Linx-Game/blob/develop/Assets/Code/Scripts/Cleaning/FilthSpawner.cs)
 * [PushCheck](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PushCheck)
 * [Stamina](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#Stamina)
 * [FilthSpawner](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#FilthSpawner)
-* [Player Input/Controller Scheme](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerInputControllerScheme)
-* [Co-Op](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#CoOp)
-* [PlayerJoinManager](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerJoinManager)
-* [PropPlaceback](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PropPlaceback)
-* [PlayerAreaDetector](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerAreaDetector)
 
 ## PlayerController
 The script utilizes input from the player through a keyboard, controller, or other input devices. It listens for player input related to movement and ability activation. The player can move in different directions by controlling the character's velocity. The character's stamina is managed by accessing the Stamina and StaminaScriptableObject references. The script checks the current stamina level and determines whether the character can perform certain actions. If the stamina level is low, the character cannot activate abilities or move, and a revival process is initiated.
@@ -28,7 +24,7 @@ Using the Unity game engine's physics system, the script utilizes a sphere-based
 ## Stamina
 The Stamina script is responsible for managing and displaying the stamina of a character in the game. It uses a UI slider component to visually represent the stamina level. Upon initialization, the script sets the maximum value of the stamina slider based on the provided MaxStamina value. It also initializes the current stamina value to match the maximum stamina value. The UseEnergy function is called to update the stamina level. It takes a boolean parameter, isDraining, which indicates whether the character is currently using energy or not.
 
-If isDraining is true, the script decreases the current stamina value over time based on the DecreaseValue. The stamina value is reduced by a certain amount per second (based on Time.deltaTime) as long as the current stamina is not already zero. If isDraining is false, the script increases the current stamina value over time. The stamina value is gradually increased (at a slower rate than decreasing) as long as the current stamina is below or equal to the maximum stamina value.
+If IsDraining is true, the script decreases the current stamina value over time based on the DecreaseValue. The stamina value is reduced by a certain amount per second (based on Time.deltaTime) as long as the current stamina is not already zero. If IsDraining is false, the script increases the current stamina value over time. The stamina value is gradually increased (at a slower rate than decreasing) as long as the current stamina is below or equal to the maximum stamina value.
 
 ## Filth Spawner
 The FilthSpawner script controls the spawning of objects in the game. It manages the settings related to spawning, raycasting, and spawn constraints.
