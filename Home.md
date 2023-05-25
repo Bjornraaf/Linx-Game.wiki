@@ -5,10 +5,6 @@ Whether you're a member of the development team or simply curious about the inne
 
 Feel free to explore the various pages and dive deep into the details of the Linx-Game project. We hope this wiki serves as a valuable resource in your journey to unravel the mysteries of Linx-Game and gain insights into its development. Happy exploring! 
 
-# **Content**
-
-## [Home]()
-
 ## **Design**
 * [Functional Design](https://github.com/Bjornraaf/Linx-Game/wiki/Functional-Design)
 * [Technical Design](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-Design)
