@@ -128,9 +128,10 @@ _**Retrospective Sprint 2**_
 
 # **Stand Up Notulen**
 
-**24/5/23 - Di**
+**24/5/23 - Wo**
 
 * Bjorn:
+* Werken aan Demo Scene.
 
 * Brandon:
 
@@ -148,7 +149,7 @@ _**Retrospective Sprint 2**_
 **23/5/23 - Di**
 
 * Bjorn:
-* ???
+* Werken aan Revive, CleanMeter & Constant Object Spawning
 * Brandon:
 * Dingen klaar maken voor het inleveren van KT2
 * Patryk:
@@ -778,8 +779,7 @@ Kick Off & Concepting
 
 **24/5/23 - Wo**
 
-Bjorn:
-
+Bjorn: Gewerkt Aan Demo Scene & Bug Fixes.
 
 Brandon:
 
@@ -796,7 +796,7 @@ Tycho:
 **23/5/23 - Di**
 
 * Bjorn:
-* Stamina Finished & Started with Revive
+* Finished Revive, CleanMeter & Constant Object Spawning
 * BranDon:
 * Dingen klaar zetten voor kt2
 * Patryk:
@@ -830,7 +830,7 @@ Tycho:
 **17/5/23 - Wo**
 
 * Bjorn:
-* Functioneel ontwerk en documentatie
+* Functioneel ontwerp en documentatie
 * Brandon:
 * Props
 * Patryk:
@@ -847,7 +847,7 @@ Tycho:
 **16/5/23 - Di**
 
 * Bjorn:
-* ???
+* Pushing clean up
 * Brandon:
 * prop gedaan ja
 * Patryk:
@@ -1098,7 +1098,7 @@ Stand Downs
 Stand Downs
 
 * Bjorn:
-* ???
+* Gewerkt Aan BloodSpawner.
 * Brandon:
 * kantoor themed props gemaakt
 * Patryk:
@@ -1117,7 +1117,7 @@ Stand Downs
 Stand Downs
 
 * Bjorn:
-* Gewerkt aan Randomizer die bijna af is en dood gegaan.
+* Gewerkt aan Randomizer die bijna af is.
 * Brandon:
 * Props en texturing, niet enorm veel kunnen doen omdat ik me niet zo lekker begon te voelen
 * Patryk:
