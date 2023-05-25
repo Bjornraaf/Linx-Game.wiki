@@ -3,7 +3,7 @@ Your comprehensive resource for all things related to the TidyTeam project! Here
 
 Whether you're a member of the development team or simply curious about the inner workings of the game, this wiki is your go-to guide for understanding the project's structure, processes, and documentation.
 
-Feel free to explore the various pages and dive deep into the details of the Linx-Game project. We hope this wiki serves as a valuable resource in your journey to unravel the mysteries of Linx-Game and gain insights into its development. Happy exploring! 
+Feel free to explore the various pages and dive deep into the details of the TidyTeam project. We hope this wiki serves as a valuable resource in your journey to unravel the mysteries of TidyTeam and gain insights into its development. Happy exploring! 
 
 ## **Design**
 * [Functional Design](https://github.com/Bjornraaf/Linx-Game/wiki/Functional-Design)
