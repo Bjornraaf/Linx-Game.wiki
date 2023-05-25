@@ -1,11 +1,14 @@
-# Welcome to the Linx-Game wiki!
+# Welcome to the TidyTeam Wiki
+Your comprehensive resource for all things related to the TidyTeam project! Here you will find valuable information about the game's functional and technical design, code conventions, development pipeline, Gitflow workflow, meeting minutes, and agile planning.
 
-Hier vind je de links naar de volgende producten:
+Whether you're a member of the development team or simply curious about the inner workings of the game, this wiki is your go-to guide for understanding the project's structure, processes, and documentation.
 
-* [Functioneel Ontwerp van de game](https://github.com/Bjornraaf/Linx-Game/wiki/Functioneel-Ontwerp)
-* [Technisch ontwerp van de game](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp)
-* [Code Conventions voor het project](https://github.com/Bjornraaf/Linx-Game/wiki/Code-Conventions)
-* [Pipeline van het project](https://github.com/Bjornraaf/Linx-Game/wiki/Pipeline)
-* [Gitflow van het project](https://github.com/Bjornraaf/Linx-Game/wiki/Gitflow)
+Feel free to explore the various pages and dive deep into the details of the Linx-Game project. We hope this wiki serves as a valuable resource in your journey to unravel the mysteries of Linx-Game and gain insights into its development. Happy exploring!
+
+* [Functional Design](https://github.com/Bjornraaf/Linx-Game/wiki/Functional-Design)
+* [Technical Design](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-Design)
+* [Code Conventions](https://github.com/Bjornraaf/Linx-Game/wiki/Code-Conventions)
+* [Pipeline](https://github.com/Bjornraaf/Linx-Game/wiki/Pipeline)
+* [Gitflow](https://github.com/Bjornraaf/Linx-Game/wiki/Gitflow)
 * [Notulen](https://github.com/Bjornraaf/Linx-Game/wiki/Notulen)
 * [Agile planning](https://github.com/Bjornraaf/Linx-Game/wiki/Agile-Planning)
