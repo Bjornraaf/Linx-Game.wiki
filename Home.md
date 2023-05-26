@@ -15,4 +15,4 @@ Feel free to explore the various pages and dive deep into the details of the Tid
 * [Gitflow](https://github.com/Bjornraaf/Linx-Game/wiki/Gitflow)
 * [Notulen](https://github.com/Bjornraaf/Linx-Game/wiki/Notulen)
 * [Agile planning](https://github.com/Bjornraaf/Linx-Game/wiki/Agile-Planning)
-* [User Tests](https://github.com/Bjornraaf/Linx-Game/wiki/Playtesting)
+* [User Tests](https://github.com/Bjornraaf/Linx-Game/wiki/User-Tests)
