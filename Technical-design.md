@@ -12,7 +12,7 @@ The technical design of this game can be split up into a few different parts:
 * [PlayerJoinManager](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerJoinManager)
 * [PropPlaceback](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PropPlaceback)
 * [PlayerAreaDetector](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerAreaDetector)
-* [CameraMovement](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#CameraMovement)
+* [CameraMovement](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#CameraMovement)
 
 ## PlayerController
 The script utilizes input from the player through a keyboard, controller, or other input devices. It listens for player input related to movement and ability activation. The player can move in different directions by controlling the character's velocity. The character's stamina is managed by accessing the Stamina and StaminaScriptableObject references. The script checks the current stamina level and determines whether the character can perform certain actions. If the stamina level is low, the character cannot activate abilities or move, and a revival process is initiated.
