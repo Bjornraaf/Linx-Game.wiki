@@ -7,6 +7,11 @@ The technical design of this game can be split up into a few different parts:
 * [PushCheck](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PushCheck)
 * [Stamina](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#Stamina)
 * [FilthSpawner](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#FilthSpawner)
+* [Player Input/Controller Scheme](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerInputControllerScheme)
+* [Co-Op](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#CoOp)
+* [PlayerJoinManager](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerJoinManager)
+* [PropPlaceback](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PropPlaceback)
+* [PlayerAreaDetector](https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerAreaDetector)
 
 ## PlayerController
 The script utilizes input from the player through a keyboard, controller, or other input devices. It listens for player input related to movement and ability activation. The player can move in different directions by controlling the character's velocity. The character's stamina is managed by accessing the Stamina and StaminaScriptableObject references. The script checks the current stamina level and determines whether the character can perform certain actions. If the stamina level is low, the character cannot activate abilities or move, and a revival process is initiated.
@@ -31,3 +36,29 @@ The script utilizes a ray cast to detect the ground surface within a specified r
 
 The script iterates over a grid defined by minimum and maximum spawn positions, with a specified distance between each grid point. It checks for valid ground positions using raycasting and generates random numbers to determine the chance of spawning an object at each position.
 Additionally, the script keeps track of the total number of spawned objects using the ScoreScriptableObject, allowing for scoring or tracking purposes within the game.
+
+## Player Input
+For our game we decided to use Unity's New Input System, because of it's ease of use, and since it's easy to make a Universal Scheme for every kind of controller/device it was the best option.
+
+## Co-Op
+For the Co-Op part of our game, we decided to use Unity's Player Input Manager, because it makes it easy to set up any kind of game and make it possible to play a it with multiple users on the same device. It also seemlessly works with Unity's Input System. 
+
+Because our game needed more than 1 player prefab and spawnpoint, we had to make a custom script that accompanies the Player Input Manager to make that possible. More information about the <a href="https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerJoinManager">PlayerJoinManager</a> below.
+
+## Player Join Manager
+We needed to make a script that would accompany Unity's Player Input Manager, so that every player that joins in has a different character/ability, did not spawn on top of each other, and so that the players would have a "press to join" prompt to start the game.
+
+The PlayerJoinManager script is responsible for managing some variables of Unity's Player Input Manager, it changes the PlayerPrefab for each player that joins the game so that every player has their own character/ability, and changes each players' spawn location, so that they do not spawn on top of each other(to prevent bugs).
+
+The script also makes use of the Timer Script. Each player has their own "Press to join/play" HUD prompt, once a player joins, their corresponding prompt turns off. Once the required amount of players have joined the game, the script sets the TimerOn bool of the TimerScript to true, so that the timer starts and the game can begin.
+
+## Prop Placeback
+Because one of the goals of the game was to place back furniture to their right position, we had to make the PropPlaceback scripts. The PropPlaceback and PropPlacebackVariabless scripts are responsible for handling the placement of furniture or objects in the game. It provides functionality to replace a placeholder ghost object with a solid object once the target object is in place.
+
+The script uses a collider and a visual ghost/transparent model of the TargetObject to check if the TargetObject enters it's area, once it does enter the area, the ghost model fades and the TargetObject is moved to the precise position that it is intented to stand in.
+
+## Player Area Detector
+Since the goal of the game is to clean up as much as you can and get to a getaway spot before the timer runs out and the cops catch you, We made the PlayerAreaDetector script, 
+
+It uses a collider to check wether the amount of players in the area is equal to the total current players in the game
+
