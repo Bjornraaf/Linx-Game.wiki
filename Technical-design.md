@@ -75,7 +75,16 @@ It uses a collider to check wether the amount of players in the area is equal to
 ## Camera movement
 Since the game is a co-op game with only one display running we need to allow the players to see themselves in the game at all times to make sure the players can see what they're doing.
 
+![CameraControl](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/Camera%20Controller.png)
+
 The camera zooms in and follows the targets with the tag ```player```, the camera follows the players by calculating the center point of all the players, making sure the camera is exectly in the center of the two players, the script also uses ```Vector3.SmoothDamp``` to smoothly move the camera towards the new position. The ```Zoom``` method calculates the appropriate field of view for the camera based on the distance between the targets, using the ```mathf.Lerp``` function to smoothly transition between the zoom levels.
 
 ## Multiplayer cleanup
 Because the idea for the game was to have the two players clean everything up together, so in order to force the players to work together to clean up the crime scene we've implemented a mechanic that forces the players to both clean up both the types of filth, the garbage being cleaned up by first being hit by the Mop and then being sucked up by the Vacuum, the blood stains being cleaned up by first being hit by the Vacuum and then being fully cleaned up by the Mop. This forces players to work together to clean everything.
+
+![CleanupGarbage](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/GarbagePatch.png)
+
+## Timer
+In order to create the high pressure environment we were looking for in the game we have added a timer, forcing the players to work fast and precise to avoid running out of time. when the time is almost over the game will get a red and blue glow on screen to simulate the police getting closer as you run out of time to add to the pressure.
+
+![Timer](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/Timer.png)
