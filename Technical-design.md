@@ -20,6 +20,8 @@ The technical design of this game can be split up into a few different parts:
 ## PlayerController
 The script utilizes input from the player through a keyboard, controller, or other input devices. It listens for player input related to movement and ability activation. The player can move in different directions by controlling the character's velocity. The character's stamina is managed by accessing the Stamina and StaminaScriptableObject references. The script checks the current stamina level and determines whether the character can perform certain actions. If the stamina level is low, the character cannot activate abilities or move, and a revival process is initiated.
 
+![PlayerController](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerController.JPG)
+
 The character's animation is controlled using an Animator component referenced by PlayerAnimator. The script updates the animation states based on the character's movement. When the character moves, the "IsRunning" parameter is set to true, triggering the running animation.
 
 The script includes a Revive function that determines whether the character requires a long or short waiting period. It uses sphere-based overlap checks to detect nearby colliders, indicating the presence of other objects or characters. Depending on the number of colliders detected, the script initiates the appropriate revival process. The script also includes coroutine-based logic to handle waiting periods for revival. It starts a coroutine that waits for a specified duration before reviving the character, ensuring that the revival process occurs after the designated time has elapsed.
@@ -40,14 +42,20 @@ This script eventually got removed in favour of an easier and more performed [ve
 ## PushCheck
 PushCheck is responsible for performing a range check operation within the game. It is designed to determine the presence of both characters within a certain distance from the object that contains this script.
 
+![PushCheck](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PushCheck.JPG)
+
 Using the Unity game engine's physics system, the script utilizes a sphere-based overlap check. It creates a sphere around the object's position and checks for any colliders that intersect with it. The size of the sphere is determined by a "MaxDistance", which can be adjusted in the script's parameters. Upon detecting colliders within the specified range, the script retrieves the attached CapsuleCollider component from each collider. It then enables or disables the capsule collider based on the number of players in range. If more than one collider is detected, indicating the presence of multiple players, all associated capsule colliders are enabled. Conversely, if no colliders or only one collider is found, the capsule collider(s) is/are disabled.
 
 ## Stamina
+![Stamina](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/Stamina)
+
 The Stamina script is responsible for managing and displaying the stamina of a character in the game. It uses a UI slider component to visually represent the stamina level. Upon initialization, the script sets the maximum value of the stamina slider based on the provided MaxStamina value. It also initializes the current stamina value to match the maximum stamina value. The UseEnergy function is called to update the stamina level. It takes a boolean parameter, isDraining, which indicates whether the character is currently using energy or not.
 
 If IsDraining is true, the script decreases the current stamina value over time based on the DecreaseValue. The stamina value is reduced by a certain amount per second (based on Time.deltaTime) as long as the current stamina is not already zero. If IsDraining is false, the script increases the current stamina value over time. The stamina value is gradually increased (at a slower rate than decreasing) as long as the current stamina is below or equal to the maximum stamina value.
 
 ## Filth Spawner
+![Filth Spawner](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/FilthSpawnerEditor.JPG)<br>
+
 The FilthSpawner script controls the spawning of objects in the game. It manages the settings related to spawning, raycasting, and spawn constraints.
 The script utilizes a ray cast to detect the ground surface within a specified range. Based on the spawn chance defined, it randomly determines whether an object should be spawned at a particular position on the ground. If the conditions are met, it instantiates a random object from a list of available spawn objects at the detected ground position.
 
@@ -68,7 +76,7 @@ For the Co-Op part of our game, we decided to use Unity's Player Input Manager, 
 Because our game needed more than 1 player prefab and spawn point, we had to make a custom script that accompanies the Player Input Manager to make that possible. More information about the <a href="https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerJoinManager">PlayerJoinManager</a> below.
 
 ## Player Join Manager
-![Player Join Manager](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerJoinManager.png)
+![Player Join Manager](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerJoinManager.png)<br>
 We needed to make a script that would accompany Unity's Player Input Manager, so that every player that joins in has a different character/ability, did not spawn on top of each other, and the players would have a "press to join" prompt to start the game.
 
 The PlayerJoinManager script is responsible for managing some variables of Unity's Player Input Manager, it changes the PlayerPrefab for each player that joins the game so that every player has their character/ability and changes each player's spawn location so that they do not spawn on top of each other(to prevent bugs).
