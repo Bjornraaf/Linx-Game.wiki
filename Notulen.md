@@ -39,6 +39,17 @@ _**Sprint 2 review feedback:**_
 
 _**Sprint 3 review feedback:**_
 
+* Nogsteeds een leuke artstyle
+* Niet alle 3d art is uniform tot de style maar
+* Mooi context toegevoegd met art
+* Art is goed te zien in verhouding van het perspectief van de camera
+* Waarom stamina als feature? Het versterkt de cooperatie van het spel maar werkt niet fijn met time based gameplay
+* Timer was niet goed afgestemt om het hele level te clearen
+* Geen geluid, niet belangerijk maar haalde wat weg qua sound queues met wanneer het level over is.
+* Nogsteeds vrij weinig nood voor communicatie
+* Cleaning mechanics zijn raar
+* De essence is er nog niet helemaal maar het concept van murder scene cleaners heeft wel gelijk wat en werkt als een goede elevator pitch.
+
 ***
 
 # **Sprint Retrospectives**
@@ -124,19 +135,81 @@ _**Retrospective Sprint 2**_
 * Features polishen
 * Usertests uitvoeren
 
+
+_**Retrospective Sprint 3**_
+
+* Wat ging er goed?
+* Bjorn:
+* Het verwijderen useless feature was een goed idee, Klant was blij me concept.
+* Brandon:
+* Klant is zeer tevreden over de art en de progress die we gemaakt hebben over de 9 weken met de game zelf
+* Patryk:
+* Klant was blij met het concept en blij dat de useless features weg zijn gehaald en was tevreden over de progress
+* Roos:
+* Klant was heel tevreden met de art en overall visuals van de game
+* Ties:
+* klant was tevreden met het aantal mechanics in de game en met de nieuwe manier van samenwerking en dat useless, bugged features zijn verwijderd.
+* Nacef:
+* De klant was blij met de art en het feit dat we dichter bij de core mechanics zijn gekomen.
+* Tycho:
+* Klant vond de art er goed uit zien en we hebben uiteindelijk iets opgelevert
+
+* Wat kon beter?
+* Bjorn:
+* Wij wilden te veel met de game, waardoor de development heel messy werd. Ook waren we te lang bezig met Features. We hadden aan het einde nog steeds geen Functioneel ontwerp waardoor het nog steeds heel messy bleef. Werk vaker later zien aan elkaar. Eerder focussen op Core Gamplay in plaats van hard to make features.
+* Brandon:
+* We wouden uiteindelijk een beetje teveel doen met de game waardoor de mechanics uitwerken wat moeilijker ging
+* Patryk:
+* Nog steeds te veel focus op features ipv het samenwerkings concept en communicatie
+* Roos:
+* Sommige props (3D) waren niet helemaal in de zelfde stijl, waardoor er een kleine stijlbreuk was in het spel.
+* ook waren de mechanics niet helemaal goed verwerkt.
+* Ties:
+* klant was niet tevreden met de win/lose conditions, er is nog geen echte concrete samenwerking in de game en het stamina aspect maakt het afmaken van het spel onmogelijk. er is nog geen manier om te winnen en de room is te groot voor de time limit
+* Nacef:
+* Om een game zoals deze opdracht te maken moet je eerst:
+* 1. Rondspelen met basic shapes en een leuk gevoel/ervaring creëren
+* 2. Een win en lose maken
+* 3. DAN pas art en feutures
+
+Dit is een core gameplay loop maken in een nutshell, wat wij beter konden doen.
+Tycho:
+-Communicatie.
+-Focus bij sommige was er niet echt, sommige game features waren niet goed in het team besproken en waren ook niet goed afgestemt.
+-Veel van de core gameplay werkt niet echt goed.
+-Veel art is ook niet geimplement, niet alle art is uniform tot de style.
+-Veel eerder testen en gebaseerd daar op dingen fixen.
+
 ***
 
 # **Stand Up Notulen**
+
+**26/5/23 - Fr**
+
+* Sprint Review, Eindpresentatie, Retrospectie en oplevering.
+
+**25/5/23 - Do**
+* Bjorn:
+* Documentatie, Empty Spot Invullen van Notullen, Trello Nalopen.
+* Brandon:
+* Presentatie
+* Patryk:
+* Mijn deel van de readme afmaken en cleaning abiliteis fixen
+* Roos:
+* presentatie, nog meer inleveren en misschien nog wat schetsen maken
+* Ties:
+* documentatie afmaken
+* Nacef:
+* Laatste dingen inleveren aan presentatie voorbereiden
+* Tycho:
+* presentatie en notulen updaten
 
 **24/5/23 - Wo**
 
 * Bjorn:
 * Werken aan Demo Scene.
-
 * Brandon:
-
 * Patryk:
-
 * Roos:
 * schetsen maken voor andere game concepts
 * Ties:
