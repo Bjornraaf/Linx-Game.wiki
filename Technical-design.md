@@ -39,9 +39,12 @@ Additionally, the script keeps track of the total number of spawned objects usin
 
 ## Player Input
 For our game we decided to use Unity's New Input System, because of it's ease of use, and since it's easy to make a Universal Scheme for every kind of controller/device it was the best option.
+![Player Input](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerInput.png)
 
 ## Co-Op
 For the Co-Op part of our game, we decided to use Unity's Player Input Manager, because it makes it easy to set up any kind of game and make it possible to play a it with multiple users on the same device. It also seemlessly works with Unity's Input System. 
+
+![Co-Op](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerInputManager.png)
 
 Because our game needed more than 1 player prefab and spawnpoint, we had to make a custom script that accompanies the Player Input Manager to make that possible. More information about the <a href="https://github.com/Bjornraaf/Linx-Game/wiki/Technisch-Ontwerp#PlayerJoinManager">PlayerJoinManager</a> below.
 
