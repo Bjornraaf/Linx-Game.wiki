@@ -68,7 +68,7 @@ The script uses a collider and a visual ghost/transparent model of the TargetObj
 ## Player Area Detector
 Since the goal of the game is to clean up as much as you can and get to a getaway spot before the timer runs out and the cops catch you, We made the PlayerAreaDetector script, 
 
-![PropAreaDetectorScript](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerAreaDetectorScript.png)
+![PlayerAreaDetectorScript](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerAreaDetectorScript.png)
 
 It uses a collider to check wether the amount of players in the area is equal to the total current players in the game.
 
