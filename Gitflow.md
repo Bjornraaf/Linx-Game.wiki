@@ -4,10 +4,10 @@
 Pull requests should be checked by the Lead developer(Bjorn) and have to have a message saying if the branch can or cannot be deleted. If the lead developer needs a pull request checked or happens to be sick the task of checking goes to the Colead developer(Patryk). 
 
 ## Feature branches
-Each new ```feature``` should reside in its own branch, which can be pushed to the central repository for backup/collaboration. But, instead of branching off of ```main```, feature branches use ```develop``` as their parent branch. When a feature is complete, it gets merged back into ```develop```. Features should never interact directly with ```main```. 
+Each new ```feature``` should reside in its branch, which can be pushed to the central repository for backup/collaboration. But, instead of branching off of ```main```, feature branches use ```develop``` as their parent branch. When a feature is complete, it gets merged back into ```develop```. Features should never interact directly with ```main```. 
 
 ## Art Branch
-There should be only one ```art``` branch that the artist are able to work in. They can use this branch to upload their model/materials/textures and make prefabs in a new empty scene. For artists, they can do a pull request to the develop branch just like the ```feature``` branches.
+There should be only one ```art``` branch that the artist can work in. They can use this branch to upload their model/materials/textures and make prefabs in a new empty scene. For artists, they can do a pull request to the develop branch just like the ```feature``` branches.
 
 ## Hotfix branches
 Maintenance or ```“hotfix”``` branches are used to quickly patch issues. ```Hotfix``` branches are a lot like ```feature``` branches except they're based on ```main``` instead of develop. This is the only branch that should fork directly off of ```main```. As soon as the fix is complete, it should be merged into ```main``` and ```develop```.
