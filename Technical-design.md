@@ -63,10 +63,10 @@ Since the goal of the game is to clean up as much as you can and get to a getawa
 It uses a collider to check wether the amount of players in the area is equal to the total current players in the game.
 
 
-#Camera movement
+## Camera movement
 Since the game is a co-op game with only one display running we need to allow the players to see themselves in the game at all times to make sure the players can see what they're doing.
 
 The camera zooms in and follows the targets with the tag ```player```, the camera follows the players by calculating the center point of all the players, making sure the camera is exectly in the center of the two players, the script also uses ```Vector3.SmoothDamp``` to smoothly move the camera towards the new position. The ```Zoom``` method calculates the appropriate field of view for the camera based on the distance between the targets, using the ```mathf.Lerp``` function to smoothly transition between the zoom levels.
 
-##Multiplayer cleanup
+## Multiplayer cleanup
 Because the idea for the game was to have the two players clean everything up together, so in order to force the players to work together to clean up the crime scene we've implemented a mechanic that forces the players to both clean up both the types of filth, the garbage being cleaned up by first being hit by the Mop and then being sucked up by the Vacuum, the blood stains being cleaned up by first being hit by the Vacuum and then being fully cleaned up by the Mop. This forces players to work together to clean everything.
