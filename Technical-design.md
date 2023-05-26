@@ -76,7 +76,7 @@ Since the goal of the game is to clean up as much as you can and get to a getawa
 It uses a collider to check wether the amount of players in the area is equal to the total current players in the game.
 
 ## Camera movement
-Since the game is a co-op game with only one display running we need to allow the players to see themselves in the game at all times to make sure the players can see what they're doing.
+Since the game is a co-op game with only one display running, we need to allow the players to see themselves in the game at all times to make sure the players can see what they're doing.
 
 ![CameraControl](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/Camera%20Controller.png)
 
