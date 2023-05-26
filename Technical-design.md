@@ -47,7 +47,7 @@ PushCheck is responsible for performing a range check operation within the game.
 Using the Unity game engine's physics system, the script utilizes a sphere-based overlap check. It creates a sphere around the object's position and checks for any colliders that intersect with it. The size of the sphere is determined by a "MaxDistance", which can be adjusted in the script's parameters. Upon detecting colliders within the specified range, the script retrieves the attached CapsuleCollider component from each collider. It then enables or disables the capsule collider based on the number of players in range. If more than one collider is detected, indicating the presence of multiple players, all associated capsule colliders are enabled. Conversely, if no colliders or only one collider is found, the capsule collider(s) is/are disabled.
 
 ## Stamina
-![Stamina](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/Stamina)
+![Stamina](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/Stamina.JPG)
 
 The Stamina script is responsible for managing and displaying the stamina of a character in the game. It uses a UI slider component to visually represent the stamina level. Upon initialization, the script sets the maximum value of the stamina slider based on the provided MaxStamina value. It also initializes the current stamina value to match the maximum stamina value. The UseEnergy function is called to update the stamina level. It takes a boolean parameter, isDraining, which indicates whether the character is currently using energy or not.
 
