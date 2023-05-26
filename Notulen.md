@@ -168,13 +168,12 @@ _**Retrospective Sprint 3**_
 * klant was niet tevreden met de win/lose conditions, er is nog geen echte concrete samenwerking in de game en het stamina aspect maakt het afmaken van het spel onmogelijk. er is nog geen manier om te winnen en de room is te groot voor de time limit
 * Nacef:
 * Om een game zoals deze opdracht te maken moet je eerst:
-* 1. Rondspelen met basic shapes en een leuk gevoel/ervaring creëren
-* 2. Een win en lose maken
-* 3. DAN pas art en feutures
-
+1. Rondspelen met basic shapes en een leuk gevoel/ervaring creëren
+2. Een win en lose maken
+3. DAN pas art en feutures, 
 Dit is een core gameplay loop maken in een nutshell, wat wij beter konden doen.
-Tycho:
--Communicatie.
+* Tycho:
+* -Communicatie.
 -Focus bij sommige was er niet echt, sommige game features waren niet goed in het team besproken en waren ook niet goed afgestemt.
 -Veel van de core gameplay werkt niet echt goed.
 -Veel art is ook niet geimplement, niet alle art is uniform tot de style.
