@@ -850,6 +850,26 @@ Kick Off & Concepting
 
 # **Stand Down Notulen**
 
+**26/5/23 - Fr**
+
+* Sprint Review, Eindpresentatie, Retrospectie en oplevering.
+
+
+**25/5/23 - Do**
+* Bjorn:
+* Gewerkt Aan Documentatie, Empty Spot Ingevuld van Notullen & Trello Nagelopen.
+* Brandon:
+* Patryk:
+* Mijn deel van readme afgemaakt en de cleaning ability gefixed. Playtest gedaan
+* Roos:
+* comic voor 2de game gemaakt :]
+* Ties:
+* notulen bijgewerkt en gewerkt aan documentatie
+* Nacef:
+* Dingen inleveren en aan presentatie
+* Tycho:
+* aan presentatie gezeten en wat aan eigen project gewerkt
+
 **24/5/23 - Wo**
 
 Bjorn: Gewerkt Aan Demo Scene & Bug Fixes.
