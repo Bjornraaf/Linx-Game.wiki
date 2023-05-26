@@ -51,6 +51,8 @@ Because our game needed more than 1 player prefab and spawnpoint, we had to make
 ## Player Join Manager
 We needed to make a script that would accompany Unity's Player Input Manager, so that every player that joins in has a different character/ability, did not spawn on top of each other, and so that the players would have a "press to join" prompt to start the game.
 
+![Player Join Manager](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerJoinManager.png)
+
 The PlayerJoinManager script is responsible for managing some variables of Unity's Player Input Manager, it changes the PlayerPrefab for each player that joins the game so that every player has their own character/ability, and changes each players' spawn location, so that they do not spawn on top of each other(to prevent bugs).
 
 The script also makes use of the Timer Script. Each player has their own "Press to join/play" HUD prompt, once a player joins, their corresponding prompt turns off. Once the required amount of players have joined the game, the script sets the TimerOn bool of the TimerScript to true, so that the timer starts and the game can begin.
@@ -58,13 +60,16 @@ The script also makes use of the Timer Script. Each player has their own "Press 
 ## Prop Placeback
 Because one of the goals of the game was to place back furniture to their right position, we had to make the PropPlaceback scripts. The PropPlaceback and PropPlacebackVariabless scripts are responsible for handling the placement of furniture or objects in the game. It provides functionality to replace a placeholder ghost object with a solid object once the target object is in place.
 
+![Prop Placeback](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PropPlaceBackScript.png)
+
 The script uses a collider and a visual ghost/transparent model of the TargetObject to check if the TargetObject enters it's area, once it does enter the area, the ghost model fades and the TargetObject is moved to the precise position that it is intented to stand in.
 
 ## Player Area Detector
 Since the goal of the game is to clean up as much as you can and get to a getaway spot before the timer runs out and the cops catch you, We made the PlayerAreaDetector script, 
 
-It uses a collider to check wether the amount of players in the area is equal to the total current players in the game.
+![PropAreaDetectorScript](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PlayerAreaDetectorScript.png)
 
+It uses a collider to check wether the amount of players in the area is equal to the total current players in the game.
 
 ## Camera movement
 Since the game is a co-op game with only one display running we need to allow the players to see themselves in the game at all times to make sure the players can see what they're doing.
