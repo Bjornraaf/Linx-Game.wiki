@@ -1,6 +1,3 @@
-# Finalized functional concept
-You play as a clean-up crew from an illegal organization to clean up a murder. But The cops caught wind of the murder and are making their way over right now. It's your and another player's job to clean up the place as much as possible and escape before the timer runs out. Every Player is different but you have to work together and communicate to make sure you don't disappoint the boss or get caught by the police.
-
 # Functional Design
 The functional design of this game can be split up into a few different parts:
 
@@ -8,6 +5,9 @@ The functional design of this game can be split up into a few different parts:
 * [Vacuum Player](https://github.com/Bjornraaf/Linx-Game/wiki/Functional-Design#Vacuum-Player)
 * [Mop Player](https://github.com/Bjornraaf/Linx-Game/wiki/Functional-Design#Mop-Player)
 * [Level Design](https://github.com/Bjornraaf/Linx-Game/wiki/Functional-Design#Level-Design)
+
+# Finalized functional concept
+You play as a clean-up crew from an illegal organization to clean up a murder. But The cops caught wind of the murder and are making their way over right now. It's your and another player's job to clean up the place as much as possible and escape before the timer runs out. Every Player is different but you have to work together and communicate to make sure you don't disappoint the boss or get caught by the police.
 
 ## Cooperative Gameplay
 In this game, cooperative play takes centre stage, fostering an environment where players join forces to overcome obstacles and accomplish a shared objective. The game's design encourages communication, coordination, and synergy among players, emphasizing the power of teamwork and collaboration. Players are incentivized to work together, recognizing that their combined efforts can lead to greater success and more efficient progression. Whether it's strategizing a plan of action or simply sharing information. The game encourages cooperative play, where multiple players can join forces to overcome obstacles and the complete objective together. The cooperative aspect fosters communication, coordination, and synergy between players to achieve common goals.
