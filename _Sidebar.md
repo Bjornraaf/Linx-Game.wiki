@@ -12,3 +12,4 @@
 * [Gitflow](https://github.com/Bjornraaf/Linx-Game/wiki/Gitflow)
 * [Notulen](https://github.com/Bjornraaf/Linx-Game/wiki/Notulen)
 * [Agile planning](https://github.com/Bjornraaf/Linx-Game/wiki/Agile-Planning)
+* [PlayTesting](https://github.com/Bjornraaf/Linx-Game/wiki/Playtesting)
