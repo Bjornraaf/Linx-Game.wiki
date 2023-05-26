@@ -60,7 +60,8 @@ The script also makes use of the Timer Script. Each player has their own "Press 
 ## Prop Placeback
 Because one of the goals of the game was to place back furniture to their right position, we had to make the PropPlaceback scripts. The PropPlaceback and PropPlacebackVariabless scripts are responsible for handling the placement of furniture or objects in the game. It provides functionality to replace a placeholder ghost object with a solid object once the target object is in place.
 
-![Prop Placeback](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PropPlaceBackScript.png)
+![Prop Placeback Var](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PropPlacebackVarScript.png)
+![Prop Placeback](https://github.com/Bjornraaf/Linx-Game/blob/develop/Images/PropPlacebackScript.png)
 
 The script uses a collider and a visual ghost/transparent model of the TargetObject to check if the TargetObject enters it's area, once it does enter the area, the ghost model fades and the TargetObject is moved to the precise position that it is intented to stand in.
 
