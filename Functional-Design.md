@@ -13,7 +13,10 @@ The functional design of this game can be split up into a few different parts:
 The game encourages cooperative play, where multiple players can join forces to overcome obstacles and complete objectives together. The cooperative aspect fosters communication, coordination, and synergy between players to achieve common goals.
 
 ## Vacuum Player
-One of the main player roles in the game is the Vacuum Player. This player is equipped with a powerful vacuum cleaner tool that can suck up dirt, debris, and other environmental elements. The Vacuum Player's primary objective is to clean specific areas, remove obstacles, and create pathways for other players.
+The Vacuum Player, armed with their trusty vacuum cleaner tool, takes on a crucial role in the game, wielding the power to suck up dirt, debris, and various environmental elements. With their specialized equipment, they become an essential force for maintaining cleanliness and order within the game world.
+
+As the game progresses, the Vacuum Player's primary objective expands beyond simple cleaning tasks. Alongside tidying up specific areas, their unique abilities allow them to remove obstacles that impede the progress of other players. Whether it's clearing away fallen branches, dismantling rubble, or eliminating hazardous substances, the Vacuum Player's presence ensures a safer and more navigable environment for everyone. 
+
 
 ## Mop Player
 The second player role in the game is the Mop Player. This player possesses a versatile mop tool that can mop away spills, stains, and other messes. The Mop Player's responsibility is to ensure surfaces are clean and safe for traversal, eliminating hazards and providing support to the Vacuum Player.
