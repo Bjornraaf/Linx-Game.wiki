@@ -17,3 +17,8 @@ Feel free to explore the various pages and dive deep into the details of the Tid
 * [Agile planning](https://github.com/Bjornraaf/Linx-Game/wiki/Agile-Planning)
 * [User Tests](https://github.com/Bjornraaf/Linx-Game/wiki/User-Tests)
 * [Demo Video](https://github.com/Bjornraaf/Linx-Game/wiki/Demo-Video)
+
+## **Herkansing**
+* [Herkansing Notulen](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen)
+* [Herkansing Functional Design](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design)
+* [Herkansing Technical Design](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design)
