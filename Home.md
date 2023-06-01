@@ -22,3 +22,4 @@ Feel free to explore the various pages and dive deep into the details of the Tid
 * [Herkansing Notulen](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen)
 * [Herkansing Functional Design](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design)
 * [Herkansing Technical Design](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design)
+* [Herkansing Usertest](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-User-Tests)
