@@ -33,13 +33,33 @@
 >   * Geen sprake van een ‘definition of done’
 
 ### Conclusion:
-> jj
+
+> **Wat goed ging**, was het verwijderen van onnodige functies waar zowel het team als de klant blij mee waren. De presentatie van het concept verliep ook 
+ positief, en de klant was tevreden over de vooruitgang en het feit dat de nutteloze functies waren verwijderd.
+
+> **Wat betreft de aspecten waar het team trots op is.** Er is waardering voor het feit dat ondanks de uitdagingen een mooie game kon worden opgeleverd. 
+ Het team is trots op de inzet van de Artist en Developers evenals de prestatie van het voltooien van de game in slechts 9 weken zonder grote problemen. 
+
+> **Er zijn echter ook aspecten die verbeterd kunnen worden.** Er wordt erkend dat het team onvoldoende aandacht heeft besteed aan de feedback van de klant. Er was een te grote focus op het toevoegen van functies die eigenlijk overbodig waren, waardoor niet werd voldaan aan de eisen van de klant. Het spel is momenteel niet echt asymmetrisch en vereist geen communicatie, terwijl dit juist essentiële vereisten waren volgens de klant. Bovendien was er een gebrek aan communicatie binnen het team, waardoor er geen duidelijk gameplan was en het verwerken van feedback bemoeilijkt werd.
+
+> Daarnaast heeft het team te veel aandacht besteed aan aparte functies in plaats van zich te richten op de kerngameplay-loop. Hierdoor is de game niet volledig voltooid, en er was ook een gebrek aan onderlinge scriptuitwisseling binnen het team. Het luisteren naar de eisen van de klant moet verbeterd worden, aangezien de game nog steeds niet voldoet aan de vereisten van de klant na 9 weken ontwikkeling. Ten slotte ontbreekt er een duidelijke 'definition of done', wat de voortgang en het voltooien van taken bemoeilijkt.
+
+> **Om de volgende sprint te verbeteren**, is het aan te bevelen om meer aandacht te besteden aan de feedback van de klant, de communicatie binnen het team te versterken, de focus te leggen op de kerngameplay-loop en de 'definition of done' duidelijk te definiëren. Door deze aspecten aan te pakken, kan het team de efficiëntie en klanttevredenheid verhogen.
 
 ### Action Points
-> * X
-> * X
-> * X
-> * X
+> * **Besteed meer aandacht aan de feedback van de klant en integreer deze in het ontwikkelproces.**
+>   * Focus op de kerngameplay-loop en zorg ervoor dat essentiële aspecten van de game goed worden ontwikkeld en geoptimaliseerd.
+>   * Verbeter het luisteren naar de eisen van de klant en zorg ervoor dat de game aan hun vereisten voldoet.
+>   * Voeg een Mechanic die Communicatie & asymmetrie bevoorderd.
+
+> * **Verbetering van communicatie binnen het team:** Het team moet de communicatie verbeteren om een vlotte uitwisseling van ideeën, het vermijden van misverstanden en een betere samenwerking te bevorderen. Dit kan worden bereikt door:
+>   * Het verhogen van de onderlinge scriptuitwisseling binnen het team om een betere samenhang en consistentie te bereiken.
+>   * Werk tijdig aan het oplossen van problemen en voorkom last-minute inspanningen.
+>   * Op Elkaar Letten.
+>   * Elkaar Aansturen.
+>   * Hulp Vragen Aan elkaar.
+
+> * **Definitie van 'definition of done':** Het team moet een duidelijke en gedeelde definitie van 'done' opstellen, waarin wordt beschreven wat er nodig is om een taak als voltooid te beschouwen. Dit zal helpen bij het meten van de voortgang en het stellen van duidelijke verwachtingen voor elk teamlid.
 
 # Daily Stand Ups/Downs
 ## **31/05/2023**
