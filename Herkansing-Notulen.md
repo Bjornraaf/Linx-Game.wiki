@@ -28,161 +28,161 @@
 ### Daily Stand Ups/Downs
 **31/05/2023**
 Wat ga je vandaag doen?
-*Bjorn: 
-*Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
-*Patryk:  
-*Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
-*Ties:  
-*Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
+* Bjorn: 
+* Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
+* Patryk:  
+* Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
+* Ties:  
+* Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
 Wat heb je vandaag gedaan?
-*Bjorn:
+* Bjorn:
 *
-*Patryk:  
+* Patryk:  
 *
-*Ties:  
+* Ties:  
 *
 Waren er obstakels?
-*Bjorn:
+* Bjorn:
 *
-*Patryk: 
-*De klant was niet tevreden over onze eerste idee, maar ondanks dat dat is gebeurd hebben we nog meer nieuwe ideen bedacht en die naar de klant gestuurd voor feedback.
-*Ties:  
+* Patryk: 
+* De klant was niet tevreden over onze eerste idee, maar ondanks dat dat is gebeurd hebben we nog meer nieuwe ideen bedacht en die naar de klant gestuurd voor feedback.
+* Ties:  
 *
 
 **01/06/2023**
 Wat ga je vandaag doen?
-Bjorn:
+* Bjorn:
 *
-Patryk:
-*Het door de klant goedgekeurde idee verwerken als UserStories
-Ties:  
-*
+* Patryk:
+* Het door de klant goedgekeurde idee verwerken als UserStories
+* Ties:  
+* 
 Wat heb je vandaag gedaan?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
-*
-Waren er obstakels?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
+* 
+* Waren er obstakels?
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
 *
 
 **02/06/2023**
 Wat ga je vandaag doen?
-Bjorn:
+* Bjorn:
 *
-Patryk:  
-*
-Ties:  
-*
+* Patryk:
+* 
+* Ties:  
+* 
 Wat heb je vandaag gedaan?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
-*
-Waren er obstakels?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
+* 
+* Waren er obstakels?
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
 *
 
 **05/06/2023**
 Wat ga je vandaag doen?
-Bjorn:
+* Bjorn:
 *
-Patryk:  
-*
-Ties:  
-*
+* Patryk:
+* 
+* Ties:  
+* 
 Wat heb je vandaag gedaan?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
-*
-Waren er obstakels?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
+* 
+* Waren er obstakels?
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
 *
 
 **06/06/2023**
 Wat ga je vandaag doen?
-Bjorn:
+* Bjorn:
 *
-Patryk:  
-*
-Ties:  
-*
+* Patryk:
+* 
+* Ties:  
+* 
 Wat heb je vandaag gedaan?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
-*
-Waren er obstakels?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
+* 
+* Waren er obstakels?
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
 *
 
 **07/06/2023**
 Wat ga je vandaag doen?
-Bjorn:
+* Bjorn:
 *
-Patryk:  
-*
-Ties:  
-*
+* Patryk:
+* 
+* Ties:  
+* 
 Wat heb je vandaag gedaan?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
-*
-Waren er obstakels?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
+* 
+* Waren er obstakels?
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
 *
 
 **08/06/2023**
 Wat ga je vandaag doen?
-Bjorn:
+* Bjorn:
 *
-Patryk:  
-*
-Ties:  
-*
+* Patryk:
+* 
+* Ties:  
+* 
 Wat heb je vandaag gedaan?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
-*
-Waren er obstakels?
-Bjorn:
-*
-Patryk:  
-*
-Ties:  
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
+* 
+* Waren er obstakels?
+* Bjorn:
+* 
+* Patryk:  
+* 
+* Ties:  
 *
