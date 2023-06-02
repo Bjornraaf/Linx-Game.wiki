@@ -24,3 +24,102 @@
 > * X
 > * X
 > * X
+
+### Daily Stand Ups/Downs
+> * 31/05/2023
+Wat ga je vandaag doen?
+Bjorn: Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
+Patryk:  Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
+Ties:  Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
+Wat heb je vandaag gedaan?
+Bjorn:
+Patryk:  
+Ties:  
+Waren er obstakels?
+Bjorn:
+Patryk: De klant was niet tevreden over onze eerste idee, maar ondanks dat dat is gebeurd hebben we nog meer nieuwe ideen bedacht en die naar de klant gestuurd voor feedback.
+Ties:  
+
+> * 01/06/2023
+Wat ga je vandaag doen?
+Bjorn:
+Patryk: Het door de klant goedgekeurde idee verwerken als UserStories
+Ties:  
+Wat heb je vandaag gedaan?
+Bjorn:
+Patryk:  
+Ties:  
+Waren er obstakels?
+Bjorn:
+Patryk:  
+Ties:  
+
+> * 02/06/2023
+Wat ga je vandaag doen?
+Bjorn:
+Patryk:  
+Ties:  
+Wat heb je vandaag gedaan?
+Bjorn:
+Patryk:  
+Ties:  
+Waren er obstakels?
+Bjorn:
+Patryk:  
+Ties:  
+
+> * 05/06/2023
+Wat ga je vandaag doen?
+Bjorn:
+Patryk:  
+Ties:  
+Wat heb je vandaag gedaan?
+Bjorn:
+Patryk:  
+Ties:  
+Waren er obstakels?
+Bjorn:
+Patryk:  
+Ties:  
+
+> * 06/06/2023
+Wat ga je vandaag doen?
+Bjorn:
+Patryk:  
+Ties:  
+Wat heb je vandaag gedaan?
+Bjorn:
+Patryk:  
+Ties:  
+Waren er obstakels?
+Bjorn:
+Patryk:  
+Ties:  
+
+> * 07/06/2023
+Wat ga je vandaag doen?
+Bjorn:
+Patryk:  
+Ties:  
+Wat heb je vandaag gedaan?
+Bjorn:
+Patryk:  
+Ties:  
+Waren er obstakels?
+Bjorn:
+Patryk:  
+Ties:  
+
+> * 08/06/2023
+Wat ga je vandaag doen?
+Bjorn:
+Patryk:  
+Ties:  
+Wat heb je vandaag gedaan?
+Bjorn:
+Patryk:  
+Ties:  
+Waren er obstakels?
+Bjorn:
+Patryk:  
+Ties:  
