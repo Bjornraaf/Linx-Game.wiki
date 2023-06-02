@@ -8,8 +8,8 @@ The technical design of this game can be split up into a few different parts:
 * [UV Flashlight](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#UV-Flashlight)
 * [Battery Amount/Powering the vacuum](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#Battery)
 * [Battery Charging](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#Batterycharging)
-* [Tight Spaces](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#Mechanical doors)
-* [Mechanical Doors](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#Mechanical doors)
+* [Tight Spaces](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#Tightspaces)
+* [Mechanical Doors](https://github.com/Bjornraaf/Linx-Game/wiki/Technical-design#Mechanicaldoors)
 
 ## Cable/Rope
 
