@@ -11,12 +11,16 @@
 > * Patryk:
 > * Ties:
 
-> ### Wat kon er beter?
+> ### What could have been improved?
 > * Bjorn:
 > * Patryk:
 > * Ties:
 
-> ### Conclusion:
+### Conclusion:
+> jj
 
 ### Action Points
-* X
+> * X
+> * X
+> * X
+> * X
