@@ -27,21 +27,21 @@
 
 ### Daily Stand Ups/Downs
 **31/05/2023**
-Wat ga je vandaag doen?
+* Wat ga je vandaag doen?
 * Bjorn: 
 * Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
 * Patryk:  
 * Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
 * Ties:  
 * Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
-Wat heb je vandaag gedaan?
+* Wat heb je vandaag gedaan?
 * Bjorn:
 *
 * Patryk:  
 *
 * Ties:  
 *
-Waren er obstakels?
+* Waren er obstakels?
 * Bjorn:
 *
 * Patryk: 
@@ -50,14 +50,14 @@ Waren er obstakels?
 *
 
 **01/06/2023**
-Wat ga je vandaag doen?
+* Wat ga je vandaag doen?
 * Bjorn:
 *
 * Patryk:
 * Het door de klant goedgekeurde idee verwerken als UserStories
 * Ties:  
 * 
-Wat heb je vandaag gedaan?
+* Wat heb je vandaag gedaan?
 * Bjorn:
 * 
 * Patryk:  
@@ -73,14 +73,14 @@ Wat heb je vandaag gedaan?
 *
 
 **02/06/2023**
-Wat ga je vandaag doen?
+* Wat ga je vandaag doen?
 * Bjorn:
 *
 * Patryk:
 * 
 * Ties:  
 * 
-Wat heb je vandaag gedaan?
+* Wat heb je vandaag gedaan?
 * Bjorn:
 * 
 * Patryk:  
@@ -96,14 +96,14 @@ Wat heb je vandaag gedaan?
 *
 
 **05/06/2023**
-Wat ga je vandaag doen?
+* Wat ga je vandaag doen?
 * Bjorn:
 *
 * Patryk:
 * 
 * Ties:  
 * 
-Wat heb je vandaag gedaan?
+* Wat heb je vandaag gedaan?
 * Bjorn:
 * 
 * Patryk:  
@@ -119,14 +119,14 @@ Wat heb je vandaag gedaan?
 *
 
 **06/06/2023**
-Wat ga je vandaag doen?
+* Wat ga je vandaag doen?
 * Bjorn:
 *
 * Patryk:
 * 
 * Ties:  
 * 
-Wat heb je vandaag gedaan?
+* Wat heb je vandaag gedaan?
 * Bjorn:
 * 
 * Patryk:  
@@ -142,14 +142,14 @@ Wat heb je vandaag gedaan?
 *
 
 **07/06/2023**
-Wat ga je vandaag doen?
+* Wat ga je vandaag doen?
 * Bjorn:
 *
 * Patryk:
 * 
 * Ties:  
 * 
-Wat heb je vandaag gedaan?
+* Wat heb je vandaag gedaan?
 * Bjorn:
 * 
 * Patryk:  
@@ -165,14 +165,14 @@ Wat heb je vandaag gedaan?
 *
 
 **08/06/2023**
-Wat ga je vandaag doen?
+* Wat ga je vandaag doen?
 * Bjorn:
 *
 * Patryk:
 * 
 * Ties:  
 * 
-Wat heb je vandaag gedaan?
+* Wat heb je vandaag gedaan?
 * Bjorn:
 * 
 * Patryk:  
