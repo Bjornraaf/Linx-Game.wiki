@@ -26,7 +26,7 @@
 > * X
 
 ### Daily Stand Ups/Downs
-> * 31/05/2023
+31/05/2023
 Wat ga je vandaag doen?
 Bjorn: Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
 Patryk:  Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen
