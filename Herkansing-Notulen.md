@@ -19,10 +19,10 @@
 
 > ### Wat kon er beter?
 > * **Bjorn:**
-> <br> Hoewel de klant tevreden leek te zijn met het concept, heeft ons team helaas niet echt aandacht besteed aan de feedback van de klant. We zijn nog steeds te gefocust geweest op het toevoegen van functies die eigenlijk overbodig waren, waardoor we uiteindelijk niet hebben voldaan aan de eisen van de klant. Op dit moment is ons spel niet echt asymmetrisch en het vereist ook geen communicatie, terwijl dit juist essentiële vereisten waren volgens de klant. Daarnaast was er gebrek aan communicatie binnen ons team, wat resulteerde in een gebrek aan een duidelijk gameplan en dat maakte het verwerken van feedback niet makkelijker.
+> <br> Hoewel de klant tevreden leek te zijn met het concept, heeft ons team helaas niet echt aandacht besteed aan de feedback van de klant. We zijn nog steeds te gefocust geweest op het toevoegen van functies die eigenlijk overbodig waren, waardoor we uiteindelijk niet hebben voldaan aan de eisen van de klant. Op dit moment is ons spel niet echt asymmetrisch en het vereist ook geen communicatie, terwijl dit juist essentiële vereisten waren volgens de klant. Daarnaast was er gebrek aan communicatie binnen ons team, wat resulteerde in een gebrek aan een duidelijk game plan en dat maakte het verwerken van feedback niet makkelijker.
 
 > * **Patryk:**
-> <br> Ondanks dat de klant wel blij was met het concept, had ons team niet echt naar de feedback van de klant geluisterd. Er was nog steeds te veel focus op het toevoegen van features die niet nodig waren, waardoor we uitendelijk niet aan de eisen van de klant hebben voldoen. Ons game is op dit moment niet echt asymmetrisch en communicatie is ook niet echt nodig om het te spelen, wat wel een cruciale eis van de klant was.
+> <br> Ondanks dat de klant wel blij was met het concept, had ons team niet echt naar de feedback van de klant geluisterd. Er was nog steeds te veel focus op het toevoegen van features die niet nodig waren, waardoor we uiteindelijk niet aan de eisen van de klant hebben voldoen. Ons game is op dit moment niet echt asymmetrisch en communicatie is ook niet echt nodig om het te spelen, wat wel een cruciale eis van de klant was.
 
 > * **Ties:**
 >   * We hebben in de vorige sprints te veel gelet op aparte features terwijl we eigenlijk hadden moeten letten op de core gameplay loop. daardoor is de 
@@ -32,7 +32,7 @@
 >   * We hebben de core gameplay loop nog steeds niet af terwijl we al 9 weken bezig zijn.
 >   * Geen sprake van een ‘definition of done’
 
-### Conclusion:
+### Conclusie:
 
 > **Wat goed ging**, was het verwijderen van onnodige functies waar zowel het team als de klant blij mee waren. De presentatie van het concept verliep ook 
  positief, en de klant was tevreden over de vooruitgang en het feit dat de nutteloze functies waren verwijderd.
@@ -40,20 +40,20 @@
 > **Wat betreft de aspecten waar het team trots op is.** Er is waardering voor het feit dat ondanks de uitdagingen een mooie game kon worden opgeleverd. 
  Het team is trots op de inzet van de Artist en Developers evenals de prestatie van het voltooien van de game in slechts 9 weken zonder grote problemen. 
 
-> **Er zijn echter ook aspecten die verbeterd kunnen worden.** Er wordt erkend dat het team onvoldoende aandacht heeft besteed aan de feedback van de klant. Er was een te grote focus op het toevoegen van functies die eigenlijk overbodig waren, waardoor niet werd voldaan aan de eisen van de klant. Het spel is momenteel niet echt asymmetrisch en vereist geen communicatie, terwijl dit juist essentiële vereisten waren volgens de klant. Bovendien was er een gebrek aan communicatie binnen het team, waardoor er geen duidelijk gameplan was en het verwerken van feedback bemoeilijkt werd.
+> **Er zijn echter ook aspecten die verbeterd kunnen worden.** Er wordt erkend dat het team onvoldoende aandacht heeft besteed aan de feedback van de klant. Er was een te grote focus op het toevoegen van functies die eigenlijk overbodig waren, waardoor niet werd voldaan aan de eisen van de klant. Het spel is momenteel niet echt asymmetrisch en vereist geen communicatie, terwijl dit juist essentiële vereisten waren volgens de klant. Bovendien was er een gebrek aan communicatie binnen het team, waardoor er geen duidelijk game plan was en het verwerken van feedback bemoeilijkt werd.
 
-> Daarnaast heeft het team te veel aandacht besteed aan aparte functies in plaats van zich te richten op de kerngameplay-loop. Hierdoor is de game niet volledig voltooid, en er was ook een gebrek aan onderlinge scriptuitwisseling binnen het team. Het luisteren naar de eisen van de klant moet verbeterd worden, aangezien de game nog steeds niet voldoet aan de vereisten van de klant na 9 weken ontwikkeling. Ten slotte ontbreekt er een duidelijke 'definition of done', wat de voortgang en het voltooien van taken bemoeilijkt.
+> Daarnaast heeft het team te veel aandacht besteed aan aparte functies in plaats van zich te richten op de core gameplay. Hierdoor is de game niet volledig voltooid, en er was ook een gebrek aan onderlinge script uitwisseling binnen het team. Het luisteren naar de eisen van de klant moet verbeterd worden, aangezien de game nog steeds niet voldoet aan de vereisten van de klant na 9 weken ontwikkeling. Ten slotte ontbreekt er een duidelijke 'definition of done', wat de voortgang en het voltooien van taken bemoeilijkt.
 
-> **Om de volgende sprint te verbeteren**, is het aan te bevelen om meer aandacht te besteden aan de feedback van de klant, de communicatie binnen het team te versterken, de focus te leggen op de kerngameplay-loop en de 'definition of done' duidelijk te definiëren. Door deze aspecten aan te pakken, kan het team de efficiëntie en klanttevredenheid verhogen.
+> **Om de volgende sprint te verbeteren**, is het aan te bevelen om meer aandacht te besteden aan de feedback van de klant, de communicatie binnen het team te versterken, de focus te leggen op de core gameplay en de 'definition of done' duidelijk te definiëren. Door deze aspecten aan te pakken, kan het team de efficiëntie en klanttevredenheid verhogen.
 
-### Action Points
+### Actie Punten
 > * **Besteed meer aandacht aan de feedback van de klant en integreer deze in het ontwikkelproces.**
->   * Focus op de kerngameplay-loop en zorg ervoor dat essentiële aspecten van de game goed worden ontwikkeld en geoptimaliseerd.
+>   * Focus op de core gameplay en zorg ervoor dat essentiële aspecten van de game goed worden ontwikkeld en geoptimaliseerd.
 >   * Verbeter het luisteren naar de eisen van de klant en zorg ervoor dat de game aan hun vereisten voldoet.
->   * Voeg een Mechanic die Communicatie & asymmetrie bevoorderd.
+>   * Voeg een Mechanic die Communicatie & asymmetrie bevorderd.
 
 > * **Verbetering van communicatie binnen het team:** Het team moet de communicatie verbeteren om een vlotte uitwisseling van ideeën, het vermijden van misverstanden en een betere samenwerking te bevorderen. Dit kan worden bereikt door:
->   * Het verhogen van de onderlinge scriptuitwisseling binnen het team om een betere samenhang en consistentie te bereiken.
+>   * Het verhogen van de onderlinge script uitwisseling binnen het team om een betere samenhang en consistentie te bereiken.
 >   * Werk tijdig aan het oplossen van problemen en voorkom last-minute inspanningen.
 >   * Op Elkaar Letten.
 >   * Elkaar Aansturen.
@@ -116,7 +116,7 @@
 ## **02/06/2023**
 > ### Wat ga je vandaag doen?
 > * **Bjorn:**
-> <br> N/A
+> <br> Retrospective invullen, Actie Punten maken & aan functional Design beginnen.
 > * **Patryk:** 
 > <br> N/A
 > * **Ties:** 
@@ -124,7 +124,7 @@
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
-> <br> N/A
+> <br> Retrospective ingevuld, Actie Punten Gemaakt & aan functional Design begonnen.
 > * **Patryk:** 
 > <br> N/A
 > * **Ties:** 
