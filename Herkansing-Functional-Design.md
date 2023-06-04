@@ -43,9 +43,11 @@ Cooperative gameplay is emphasized as players are required to work together in o
 
 ## Level Design
 ### Tight Spaces
-The battery guy, a character specifically designed for tight spaces, possesses unique abilities that allow him to navigate and interact with the environment in a way that no other player can. Equipped with a compact size and nimble movements, he can easily slip into narrow gaps, crawl through ventilation shafts, or squeeze into confined areas that are inaccessible to the other player.
+The battery guy, a character specifically designed for tight spaces, possesses unique abilities that allow him to navigate the environment in a way that no other player can. Equipped with a compact size and nimble movements, he can easily slip into narrow gaps, crawl through ventilation shafts, or squeeze into confined areas that are inaccessible to the other player.
 
 This creates an asymmetric gameplay element where players have different roles or gameplay types within the same game environment. While one player focusses on cleaning, the battery guy specializes in navigating confined areas. This distinction encourages players to work together, leveraging their individual strengths to overcome obstacles and progress through the game. Making sure players will need to communicate and work together will still having their own task/abilities.
 
 ### Mechanical Doors
+The battery player, with their compact size and nimble movements, can maneuver through narrow gaps and crawl into confined areas that the other player cannot access. Within these tight spaces, the battery player must locate hidden switches or buttons that control the mechanical doors. Their role is crucial in unlocking these doors and allowing the players to progress further in the game.
 
+The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
