@@ -42,7 +42,10 @@ The cable/rope introduces an element of asymmetry by assigning different roles o
 Cooperative gameplay is emphasized as players are required to work together in order to achieve a common goal. The cable/rope serves as a physical constraint that promotes coordination and collaboration. Ensuring the players stay connected, reinforces the need for teamwork, encouraging them to communicate, coordinate actions, and strategize collectively.
 
 ## Level Design
-
 ### Tight Spaces
+The battery guy, a character specifically designed for tight spaces, possesses unique abilities that allow him to navigate and interact with the environment in a way that no other player can. Equipped with a compact size and nimble movements, he can easily slip into narrow gaps, crawl through ventilation shafts, or squeeze into confined areas that are inaccessible to the other player.
+
+This creates an asymmetric gameplay element where players have different roles or gameplay types within the same game environment. While one player focusses on cleaning, the battery guy specializes in navigating confined areas. This distinction encourages players to work together, leveraging their individual strengths to overcome obstacles and progress through the game. Making sure players will need to communicate and work together will still having their own task/abilities.
 
 ### Mechanical Doors
+
