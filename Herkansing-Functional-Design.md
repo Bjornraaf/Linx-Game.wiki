@@ -33,6 +33,13 @@ In the game, the battery guy's UV flashlight reveals hidden stains and filth tha
 The asymmetry arises from the different roles of the players. While the vacuum guy focuses on physically cleaning, the battery guy takes on the task of using the UV flashlight to detect hidden filth. This distinction in roles creates a sense of interdependence and cooperation. The UV flashlight mechanic encourages players to communicate and strategize their actions. They need to share information about the location of hidden stains and coordinate their efforts to ensure thorough cleaning. This fosters social interaction and reinforces the importance of teamwork in achieving the shared goal of cleaning.
 
 ### Battery Charging Points
+As the players progress through the game levels, they will encounter these Charging Points at regular intervals or specific locations.  
+
+When the battery guy's energy level runs low, the players must navigate their way to the nearest Charging Point. Upon reaching the Charging Point, the battery guy connects to one of the available charging ports, initiating the recharging process. 
+
+The Battery Charging Points emphasize the asymmetry between the two players, with the vacuum guy focusing on cleaning tasks while the battery guy manages power supply and recharging. This highlights the unique roles of each player and enhances the asymmetric gameplay experience.
+
+Players must work together in a cooperative manner to reach the nearest Charging Point as the battery guy's energy depletes. This shared objective encourages players to communicate & collaborate.
 
 ## Cable/Rope
 The players are connected via a cable/rope, ensuring they always stay together and cannot split up. This mechanic aligns with the client's requirements in a concise manner by incorporating aspects of asymmetry, cooperation, and social interaction into the game. 
