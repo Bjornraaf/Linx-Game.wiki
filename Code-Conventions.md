@@ -69,7 +69,7 @@ The only exception is serialized or public UnityEvent which should always be dec
 }
 ```
 ## Namespace
-Use a namespace to ensure your scoping of classes/enum/interface/etc won't conflict with existing ones from other namespaces or the global namespace. The project should at minimum use the projects name for the Namespace to prevent conflicts with any imported Third Party assets.
+Use a namespace to ensure your scoping of classes/enum/interface/etc won't conflict with existing ones from other namespaces or the global namespace. The project should at minimum use the project's name for the Namespace to prevent conflicts with any imported Third Party assets.
 
 ## All Public Functions Should Have A Summary
 Simply, any function that has an access modifier of Public should have its summary filled out.
@@ -98,7 +98,7 @@ Insert one space between the comment delimiter (//) and the comment text, as sho
 
 The // (two slashes) style of comment tags should be used in most situations. Where ever possible, place comments above the code instead of beside it. Here are some examples:  
         ```// Sample comment above a variable.
-        private int _myInt = 5;```
+          private int _myInt = 5;```
 
 ## Spacing
 * Do use a single space after a comma between function arguments.
@@ -119,8 +119,8 @@ Make folders for assets that have dependencies as such:
 	* Environment
 		* Trees
 			* OakTree
-			* PineTree
-				* PineTree
+			* Pinetree
+				* Pinetree
 				* PineTree_Mat
 				* PineTree_Tx
 				* PineTree_TxN
@@ -157,7 +157,7 @@ The naming of functions, events, and event dispatchers is critically important. 
 These questions and more can all be answered when functions are named appropriately.
 <br>
 
-All Functions Should Be Verbs All functions and events perform some form of action, whether its getting info, calculating data, or causing something to explode. Therefore, all functions should start with verbs. They should be worded in the present tense whenever possible. They should also have some context as to what they are doing.
+All Functions Should Be Verbs All functions and events perform some form of action, whether it's getting info, calculating data, or causing something to explode. Therefore, all functions should start with verbs. They should be worded in the present tense whenever possible. They should also have some context as to what they are doing.
 ### Good examples:
 * Fire - Good example if in a Character / Weapon class, as it has context. Bad if in a Barrel / Grass / any ambiguous class.
 * Jump - Good example if in a Character class, otherwise, needs context.
@@ -189,10 +189,10 @@ This is extremely important as if a question is not asked, it may be assumed tha
 * IsHavingAnExistentialCrisis
 * IsVisible
 * HasWeapon - "Has" is a verb.
-* WasCharging - "Was" is past-tense of "be". Use "was" when referring to 'previous frame' or 'previous state'.
+* WasCharging - "Was" is the past tense of "be". Use "was" when referring to 'previous frame' or 'previous state'.
 * CanReload - "Can" is a verb.
 ### Bad examples:
-* Fire - Is on fire? Will fire? Do fire?
+* Fire - Is it on fire? Will fire? Do fire?
 * OnFire - Can be confused with event dispatcher for firing.
 * Dead - Is dead? Will deaden?
 * Visibility - Is visible? Set visibility? A description of flying conditions?
@@ -215,11 +215,11 @@ The words variable and property may be used interchangeably.
 ### Nouns
 All non-boolean variable names must be clear, unambiguous, and descriptive nouns.
 ### Case
-All variables use camelCase unless marked as private which use PascalCase.
+**All variables use camelCase unless marked as private which uses PascalCase.**
 Use PascalCase for abbreviations of 4 characters or more (3 chars are both uppercase).
 ### Considered Context
 All variable names must not be redundant with their context as all variable references in the class will always have context.
-## Considered Context Examples:
+### Considered Context Examples:
 Consider a Class called PlayerCharacter.
 
 ### Bad
@@ -261,13 +261,13 @@ for (var i = 0; i < bountyHunterFleets.Length; ++i) {};
 Do not use var when the type is not apparent from the right side of the assignment. Example
 ```int var4 = ExampleClass.ResultSoFar();```
 
-Private Variables Private variables should have a prefix with an underscore _myVariable and use camelCase.
+**Private variables should always use PascalCase.**
 <br>
 
-Unless it is known that a variable should only be accessed within the class it is defined and never a child class, do not mark variables as private. Until variables are able to be marked protected, reserve private for when you absolutely know you want to restrict child class usage.
+Unless it is known that a variable should only be accessed within the class it is defined and never a child class, do not mark variables as private. Until variables can be marked protected, reserve private for when you know you want to restrict child class usage.
 
 ### Do Not use Hungarian notation
-Do not use Hungarian notation or any other type identification in identifiers
+Do not use Hungarian notation or any other type of identification in identifiers
 ```// Correct
 int counter;
 string name;
@@ -279,9 +279,9 @@ string strName;
 
 ## Variables accessible in the Editor
 ### Tooltips
-All  variables should have a description in their [Tooltip] fields that explains how changing this value affects the behavior of the script.
+All variables should have a description in their [Tooltip] fields that explains how changing this value affects the behaviour of the script.
 ### Variable Slider And Value Ranges
-All  variables should make use of slider and value ranges if there is ever a value that a variable should not be set to.
+All variables should make use of slider and value ranges if there is ever a value that a variable should not be set to.
 <br><br>
 
 Example: A script that generates fence posts might have an editable variable named PostsCount and a value of -1 would not make any sense. Use the range fields [Range(min, max)] to mark 0 as a minimum.
@@ -298,19 +298,19 @@ A Value Range only needs to be defined if the bounds of a value are known. While
 
 All booleans should be named in PascalCase but prefixed with a verb.
 <br>
-Example: Use isDead and hasItem, not Dead and Item.
+Example: Use IsDead and HasItem, not Dead and Item.
 
 ### Boolean Names
 All booleans should be named as descriptive adjectives when possible if representing general information.
 <br>
-Try to not use verbs such as isRunning. Verbs tend to lead to complex states.
+Try to not use verbs such as IsRunning. Verbs tend to lead to complex states.
 
 ### Boolean Complex States
 Do not use booleans to represent complex and/or dependent states. This makes state adding and removing complex and no longer easily readable. Use an enumeration instead.
 <br>
-Example: When defining a weapon, do not use isReloading and isEquipping if a weapon can't be both reloading and equipping. Define an enumeration named WeaponState and use a variable with this type named WeaponState instead. This makes it far easier to add new states to weapons.
+Example: When defining a weapon, do not use IsReloading and IsEquipped if a weapon can't be both reloading and equipping. Define an enumeration named WeaponState and use a variable with this type named WeaponState instead. This makes it far easier to add new states to weapons.
 <br>
-Enums Enums use PascalCase and use singular names for enums and their values. Exception: bit field enums should be plural. Enums can be placed outside the class space to provide global access.
+Enums use PascalCase and use singular names for enums and their values. Exception: bit field enums should be plural. Enums can be placed outside the class space to provide global access.
 Example:
 ```
 public enum WeaponType
@@ -331,7 +331,7 @@ public WeaponType Weapon
 ```
 
 ## Arrays
-Arrays follow the same naming rules as above, but should be named as a plural noun.
+Arrays follow the same naming rules as above but should be named as a plural noun.
 <br>
 Example: Use ```Targets```, ```Hats```, and ```EnemyPlayers```, not ```TargetList```, ```HatArray```, ```EnemyPlayerArray```.
 ## Interfaces
