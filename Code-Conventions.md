@@ -31,7 +31,7 @@ The only exception is serialized or public UnityEvent which should always be dec
 	/// </summary>
     public class Account
     {
-      [Tooltip("Public variables set in the Inspector, should have a Tooltip")]
+      [Tooltip("All Variables set in the Inspector (public, [SerializeField] etc), should have a Tooltip")]
       public static string bankName;
       
 	  /// <summary>  
@@ -39,7 +39,7 @@ The only exception is serialized or public UnityEvent which should always be dec
 	  /// </summary>
       public static decimal reserves;
  
-      public string BankName;
+      public string bankName;
       public const string shippingType = "DropShip";
       
       private float TimeToDie;
@@ -144,7 +144,7 @@ Mask Maps:	_TxM
 Prefabs:	_Pref
 
 ## Functions
-This section describes how you should author functions, events, and event dispatchers. Everything that applies to functions also applies to events, unless otherwise noted.<br<br>
+This section describes how you should author functions, events, and event dispatchers. Everything that applies to functions also applies to events, unless otherwise noted. <br>
 
 ## Function Naming
 The naming of functions, events, and event dispatchers is critically important. Based on the name alone, certain assumptions can be made about functions. For example:
@@ -217,6 +217,7 @@ All non-boolean variable names must be clear, unambiguous, and descriptive nouns
 ### Case
 **All variables use camelCase unless marked as private which uses PascalCase.**
 Use PascalCase for abbreviations of 4 characters or more (3 chars are both uppercase).
+
 ### Considered Context
 All variable names must not be redundant with their context as all variable references in the class will always have context.
 ### Considered Context Examples:
@@ -279,7 +280,7 @@ string strName;
 
 ## Variables accessible in the Editor
 ### Tooltips
-All variables should have a description in their [Tooltip] fields that explains how changing this value affects the behaviour of the script.
+All Variables set in the Inspector (public, [SerializeField] etc), should have a Tooltip. All variables should have a description in their [Tooltip] fields that explains how changing this value affects the behaviour of the script.
 ### Variable Slider And Value Ranges
 All variables should make use of slider and value ranges if there is ever a value that a variable should not be set to.
 <br><br>
