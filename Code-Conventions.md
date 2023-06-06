@@ -32,26 +32,26 @@ The only exception is serialized or public UnityEvent which should always be dec
     public class Account
     {
       [Tooltip("Public variables set in the Inspector, should have a Tooltip")]
-      public static string BankName;
+      public static string bankName;
       
 	  /// <summary>  
 	  /// They should also have a summary
 	  /// </summary>
-      public static decimal Reserves;
+      public static decimal reserves;
  
       public string BankName;
-      public const string ShippingType = "DropShip";
+      public const string shippingType = "DropShip";
       
-      private float _timeToDie;
+      private float TimeToDie;
       
       // UnityEvents should always be defined last. this is to make the editor look more readable.
-      public UnityEvent onOpened = new();
-      public UnityEvent onClosed = new();
+      public UnityEvent OnOpened = new();
+      public UnityEvent OnClosed = new();
 	 
-      public string Number {get; set;}
-      public DateTime DateOpened {get; set;}
-      public DateTime DateClosed {get; set;}
-      public decimal Balance {get; set;}
+      public string number {get; set;}
+      public DateTime dateOpened {get; set;}
+      public DateTime dateClosed {get; set;}
+      public decimal balance {get; set;}
             
       public Awake()
       {
