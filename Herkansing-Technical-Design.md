@@ -30,12 +30,6 @@ The battery player is equipped with a special UV Flashlight, which makes the pla
 ### Battery Charging Points
 Besides powering the vacuum and keeping track of the battery levels, the player using the battery guy is also responsible for charging the battery when it is empty, so that the players can continue cleaning the filth after the battery is charged again.
 
-When the battery guy's energy level runs low, the players must navigate their way to the nearest Charging Point. Upon reaching the Charging Point, the battery guy connects to one of the available charging ports, initiating the recharging process. 
-
-The Battery Charging Points emphasize the asymmetry between the two players, with the vacuum guy focusing on cleaning tasks while the battery guy manages power supply and recharging. This highlights the unique roles of each player and enhances the asymmetric gameplay experience.
-
-Players must work together in a cooperative manner to reach the nearest Charging Point as the battery guy's energy depletes. This shared objective encourages players to communicate & collaborate.
-
 ## Cable/Rope
 The players are connected via a cable/rope, this ensures so that the players always stay together and cannot split up, meaning communication is being forced on the players so that they can navigate the level efficiently.
 
