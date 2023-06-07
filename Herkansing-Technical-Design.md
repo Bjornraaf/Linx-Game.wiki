@@ -21,8 +21,29 @@ The Battery player holds a Battery script, which makes it responsible for managi
 
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
-`UseEnergy(bool IsDraining)` This method is called to drain the battery based on the value of `IsDraining`. It updates the value of the `BatterySlider`to reflect the current battery level and decreases the current battery level over time if IsDraining is true.
-`Recharge()` This method is called to recharge the battery. It increases the current battery level over time if `IsCharging`is true and the battery level is less than the maximum battery level.
+~~~mermaid
+flowchart TD
+
+subgraph Battery Level
+    B[Initialize]
+    C[Update]
+    D[Use Energy]
+    E[Recharge]
+end
+
+subgraph Unity Events
+    F[OnTriggerStay]
+    G[OnTriggerExit]
+end
+
+B --> C
+C --> D
+C --> E
+F --> D
+G --> E
+D -->|IsDraining| D
+E -->|IsCharging| E
+~~~
 
 ### UV Flashlight
 In the game, the battery guy's UV flashlight reveals hidden stains and filth that are not visible to the naked eye. This creates a unique dynamic where the players must communicate and work together to clean these invisible areas effectively.
@@ -42,6 +63,9 @@ Players must work together in a cooperative manner to reach the nearest Charging
 The players are connected via a cable/rope, this ensures so that the players always stay together and cannot split up, meaning communication is being forced on the players so that they can navigate the level efficiently.
 
 Our first idea was to make the rope physics based with rigidbodies and joints, which turned out to be harder than expected for the reason being very buggy rope physics. After trying and doing multiple tests with multiple physics-based ropes, we decided to keep the rope simpler. The simpler idea involved using a line renderer, rendering a straight line from point a(a player) to point b(another player), the rope script also includes a max rope length with constraints, which allows us to keep the players from moving further away from each other when the rope reaches it's max set length.
+
+Update(): This function is called every frame. It updates the positions of the players, calculates the distance between them, and adjusts the position of BatteryGuy if the distance exceeds the maxLength. It also handles the walking capability and speed adjustments of the players based on the distance between them.
+LateUpdate(): This function is called after all Update methods have been called. It checks if VacuumGuy and BatteryGuy are not assigned yet and finds the objects with the specified names to assign them as targets.
 
 ## Level Design
 ### Tight Spaces
