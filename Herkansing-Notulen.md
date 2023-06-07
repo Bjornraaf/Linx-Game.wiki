@@ -111,7 +111,7 @@
 > * **Patryk:** 
 > <br> N/A
 > * **Ties:** 
-> <br> N/A
+> <br> er waren geen obstakels vandaag.
 
 ## **02/06/2023**
 > ### Wat ga je vandaag doen?
@@ -120,7 +120,7 @@
 > * **Patryk:** 
 > <br> Retrospective invullen, Mop guy model editen en omzetten naar een batterij, battery dudes licht veranderen, technical design setup.
 > * **Ties:** 
-> <br> N/A
+> <br> Retrospective invullen, Beginnen aan scripting van de nieuwe goedgekeurde mechanics.
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
@@ -128,7 +128,7 @@
 > * **Patryk:** 
 > <br> Retrospective ingevuld, De mop guy omgezet naar een batterij, het licht van de battery dude laten lijken op een UV light, begin gemaakt aan technical design.
 > * **Ties:** 
-> <br> N/A
+> <br> Retrospective ingevuld, een maximum distance script gemaakt voor de twee players om te zorgen dat ze niet te ver uit elkaar kunnen gaan.
 
 > ### Waren er obstakels?
 > * **Bjorn:**
@@ -136,7 +136,7 @@
 > * **Patryk:** 
 > <br> Onduidelijkheid over Technical design.
 > * **Ties:** 
-> <br> N/A
+> <br> Een klein beetje problemen met opstarten, maar toen ik eenmaal bezig was ging het goed.
 
 ## **05/06/2023**
 > ### Wat ga je vandaag doen?
@@ -145,7 +145,7 @@
 > * **Patryk:** 
 > <br> Research doen over rope mechanics in unity, Map editen voor de mechanical doors en prefabs maken.
 > * **Ties:** 
-> <br> N/A
+> <br> Ik ga vandaag beginnen met een UV light script en een battery mechanic, ik ga hiermee door tot het af is, ik ga ook research doen voor een physics based cable mechanic om de players een zichtbare maximale afstand te geven.
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
@@ -153,7 +153,7 @@
 > * **Patryk:** 
 > <br> Ties geholpen met research voor cable mechanic, de level geredesigned.
 > * **Ties:** 
-> <br> N/A
+> <br> Ik heb vandaag een UV light script en een battery mechanic gemaakt, ik heb ook research gedaan voor een physics based cable mechanic om de players een zichtbare maximale afstand te geven.
 
 > ### Waren er obstakels?
 > * **Bjorn:**
@@ -161,7 +161,7 @@
 > * **Patryk:** 
 > <br> Nee
 > * **Ties:** 
-> <br> N/A
+> <br> de physics based cable mechanic was moeilijk te maken dus die hebben wij laten staan omdat wij daar anders te weinig tijd voor hebben.
 
 ## **06/06/2023**
 > ### Wat ga je vandaag doen?
@@ -170,7 +170,7 @@
 > * **Patryk:** 
 > <br> Mechanical door animations maken, mechanical door en charging station prefabs maken, trello bijwerken, ongebruikte scripts en (level)objects weghalen. Win/Lose screens maken en implementeren. Code Conventions.
 > * **Ties:** 
-> <br> N/A
+> <br> Een button script maken voor de bettery guy die een deur opent voor de players, ook de charging station implementeren in de game zodat het duidelijk is waar de battery player moet chargen.
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
@@ -178,7 +178,7 @@
 > * **Patryk:** 
 > <br> Animations gemaakt voor mechanical doors, prefabs voor mechanical doors en charging stations gemaakt, trello bijgewerkt, ongebruikte scripts en objects weghehaald, Win/Lose condition gemaakt en win/lose screens gemaakt, Scripts refactored aansluitend bij onze code conventions.
 > * **Ties:** 
-> <br> N/A
+> <br> Ik heb een button script gemaakt voor de bettery guy die een deur opent voor de players, ook heb ik de charging station ge-implementeerd in de game zodat het duidelijk is waar de battery player moet chargen, ik ben ook begonnen aan het veranderen van de code convention.
 
 > ### Waren er obstakels?
 > * **Bjorn:**
@@ -186,7 +186,7 @@
 > * **Patryk:** 
 > <br> Geen
 > * **Ties:** 
-> <br> N/A
+> <br> er waren geen obstakels vandaag.
 
 ## **07/06/2023**
 > ### Wat ga je vandaag doen?
@@ -195,7 +195,7 @@
 > * **Patryk:** 
 > <br> User testen, laatste stuk van code convention refactoring, ongebruikte code/objects weghalen, technical design bijwerken.
 > * **Ties:** 
-> <br> N/A
+> <br> User testen, de laatste scripts bijwerken om te zorgen dat de code conventions kloppen in elk script, op basis van de user tests de game bijwerken waar het kan binnen de tijd die ons gegeven is.
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
@@ -203,7 +203,7 @@
 > * **Patryk:** 
 > <br> Klaar met alle code refactoring en ongebruikte code/objects weggehaald, user testing gedaan, Hidden Filth bug gefixt, scoreslider vervangen met text, vacuum settings getweaked en particle effect toegevoegd aan de vacuum guy, user test footage echo gefixt, technical design bijgewerkt.
 > * **Ties:** 
-> <br> N/A
+> <br> User tests gedaan, de laatste scripts bijwerken om te zorgen dat de code conventions kloppen in elk script, op basis van de user tests hebben we de game bijgewerkt waar het kan binnen de tijd die ons gegeven is.
 
 > ### Waren er obstakels?
 > * **Bjorn:**
@@ -211,7 +211,7 @@
 > * **Patryk:** 
 > <br> Door de code refactoring waren sommige references niet meer assigned, waardoor niet alles eerst werkte. Ook werkten sommige dingen zoals de score slider niet na het maken van een build, gelukkig is het wel gefixt.
 > * **Ties:** 
-> <br> N/A
+> <br> Door de code refactoring waren sommige references niet meer assigned, waardoor niet alles eerst werkte. Ook werkten sommige dingen zoals de score slider niet na het maken van een build, gelukkig is het wel gefixt.
 
 ## **08/06/2023**
 > ### Wat ga je vandaag doen?
