@@ -22,26 +22,24 @@ The Battery player holds a Battery script, which makes it responsible for managi
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
 ~~~mermaid
-flowchart TD;
-subgraph Battery Level
-    A[Initialize]
-    B[Update]
-    C[Use Energy]
-    D[Recharge]
-end
-
-subgraph Unity Events
-    E[OnTriggerStay]
-    F[OnTriggerExit]
-end
-
-A --> B
-B --> C
-B --> D
-E --> C
-F --> D
-C -->|IsDraining| C
-D -->|IsCharging| D
+flowchart TD
+    A[Start] --> B[Set BatterySlider]
+    B --> C[Set currentBattery]
+    C --> D[Update BatterySlider]
+    D --> E[Check IsDraining]
+    E -- No --> F[End]
+    E -- Yes --> G[Check currentBattery]
+    G -- Not 0 --> H[Decrease currentBattery]
+    G -- 0 --> F
+    H --> I[End]
+    A --> J[Check ChargingStation]
+    J -- Not ChargingStation --> F
+    J -- ChargingStation --> K[Check IsCharging]
+    K -- Not true --> F
+    K -- true --> L[Check currentBattery]
+    L -- Less than max --> M[Increase currentBattery]
+    L -- Greater than or equal to max --> F
+    M --> N[End]
 
 ~~~
 
