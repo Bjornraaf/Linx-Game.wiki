@@ -34,9 +34,6 @@ The only exception is serialized or public UnityEvent which should always be dec
       [Tooltip("All Variables set in the Inspector (public, [SerializeField] etc), should have a Tooltip")]
       public static string bankName;
       
-	  /// <summary>  
-	  /// They should also have a summary
-	  /// </summary>
       public static decimal reserves;
  
       public string bankName;
