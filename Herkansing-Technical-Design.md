@@ -41,9 +41,6 @@ The players are connected via a cable/rope, this ensures so that the players alw
 
 Our first idea was to make the rope physics based with rigidbodies and joints, which turned out to be harder than expected for the reason being very buggy rope physics. After trying and doing multiple tests with multiple physics-based ropes, we decided to keep the rope simpler. The simpler idea involved using a line renderer, rendering a straight line from point a(a player) to point b(another player), the rope script also includes a max rope length with constraints, which allows us to keep the players from moving further away from each other when the rope reaches it's max set length.
 
-Update(): This function is called every frame. It updates the positions of the players, calculates the distance between them, and adjusts the position of BatteryGuy if the distance exceeds the maxLength. It also handles the walking capability and speed adjustments of the players based on the distance between them.
-LateUpdate(): This function is called after all Update methods have been called. It checks if VacuumGuy and BatteryGuy are not assigned yet and finds the objects with the specified names to assign them as targets.
-
 ## Level Design
 ### Tight Spaces
 The battery guy, a character specifically designed for tight spaces, possesses unique abilities that allow him to navigate the environment in a way that no other player can. Equipped with a compact size and nimble movements, he can easily slip into narrow gaps, crawl through ventilation shafts, or squeeze into confined areas that are inaccessible to the other player.
