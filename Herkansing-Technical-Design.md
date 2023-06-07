@@ -22,23 +22,10 @@ The Battery player holds a Battery script, which makes it responsible for managi
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
 ~~~mermaid
-flowchart TD
-    A[Awake] --> B[Set BatterySlider]
-    B --> C[Set currentBattery]
-    C --> D[Update]
-    D --> E[Recharge]
-    E --> F[Check IsCharging]
-    F -- No --> G[End]
-    F -- Yes --> H[Check currentBattery]
-    H -- Less than max --> I[Increase currentBattery]
-    H -- Greater than or equal to max --> G
-    I --> J[End]
 ~~~
 
 ### UV Flashlight
-In the game, the battery guy's UV flashlight reveals hidden stains and filth that are not visible to the naked eye. This creates a unique dynamic where the players must communicate and work together to clean these invisible areas effectively.
-
-The asymmetry arises from the different roles of the players. While the vacuum guy focuses on physically cleaning, the battery guy takes on the task of using the UV flashlight to detect hidden filth. This distinction in roles creates a sense of interdependence and cooperation. The UV flashlight mechanic encourages players to communicate and strategize their actions. They need to share information about the location of hidden stains and coordinate their efforts to ensure thorough cleaning. This fosters social interaction and reinforces the importance of teamwork in achieving the shared goal of cleaning.
+The battery dude is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum guy will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it will be impossible to suck it up by the vacuum guy. This mechanic adds asymmetry to the game and also forces the players to communicate and to work together to progress further through the level.
 
 ### Battery Charging Points
 As the players progress through the game levels, they will encounter these Charging Points at regular intervals or specific locations.  
