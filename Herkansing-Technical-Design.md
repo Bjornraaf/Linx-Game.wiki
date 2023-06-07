@@ -25,24 +25,25 @@ Since we already had a stamina script that we did not need for two players anymo
 flowchart TD
 
 subgraph Battery Level
-    B[Initialize]
-    C[Update]
-    D[Use Energy]
-    E[Recharge]
+    A[Initialize]
+    B[Update]
+    C[Use Energy]
+    D[Recharge]
 end
 
 subgraph Unity Events
-    F[OnTriggerStay]
-    G[OnTriggerExit]
+    E[OnTriggerStay]
+    F[OnTriggerExit]
 end
 
+A --> B
 B --> C
-C --> D
-C --> E
+B --> D
+E --> C
 F --> D
-G --> E
-D -->|IsDraining| D
-E -->|IsCharging| E
+C -->|IsDraining| C
+D -->|IsCharging| D
+
 ~~~
 
 ### UV Flashlight
