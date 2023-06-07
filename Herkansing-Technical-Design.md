@@ -23,24 +23,16 @@ Since we already had a stamina script that we did not need for two players anymo
 
 ~~~mermaid
 flowchart TD
-    A[Start] --> B[Set BatterySlider]
+    A[Awake] --> B[Set BatterySlider]
     B --> C[Set currentBattery]
-    C --> D[Update BatterySlider]
-    D --> E[Check IsDraining]
-    E -- No --> F[End]
-    E -- Yes --> G[Check currentBattery]
-    G -- Not 0 --> H[Decrease currentBattery]
-    G -- 0 --> F
-    H --> I[End]
-    A --> J[Check ChargingStation]
-    J -- Not ChargingStation --> F
-    J -- ChargingStation --> K[Check IsCharging]
-    K -- Not true --> F
-    K -- true --> L[Check currentBattery]
-    L -- Less than max --> M[Increase currentBattery]
-    L -- Greater than or equal to max --> F
-    M --> N[End]
-
+    C --> D[Update]
+    D --> E[Recharge]
+    E --> F[Check IsCharging]
+    F -- No --> G[End]
+    F -- Yes --> H[Check currentBattery]
+    H -- Less than max --> I[Increase currentBattery]
+    H -- Greater than or equal to max --> G
+    I --> J[End]
 ~~~
 
 ### UV Flashlight
