@@ -25,10 +25,10 @@ Since we already had a stamina script that we did not need for two players anymo
 ~~~
 
 ### UV Flashlight
-The battery dude is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum guy will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it will be impossible to suck it up by the vacuum guy. This mechanic adds asymmetry to the game and also forces the players to communicate and to work together to progress further through the level.
+The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum guy will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it will be impossible to suck it up by the vacuum guy. This mechanic adds asymmetry to the game and also forces the players to communicate and to work together to progress further through the level.
 
 ### Battery Charging Points
-As the players progress through the game levels, they will encounter these Charging Points at regular intervals or specific locations.  
+Besides powering the vacuum and keeping track of the battery levels, the player using the battery guy is also responsible for charging the battery when it is empty, so that the players can continue cleaning the filth after the battery is charged again.
 
 When the battery guy's energy level runs low, the players must navigate their way to the nearest Charging Point. Upon reaching the Charging Point, the battery guy connects to one of the available charging ports, initiating the recharging process. 
 
@@ -43,11 +43,11 @@ Our first idea was to make the rope physics based with rigidbodies and joints, w
 
 ## Level Design
 ### Tight Spaces
-The battery guy, a character specifically designed for tight spaces, possesses unique abilities that allow him to navigate the environment in a way that no other player can. Equipped with a compact size and nimble movements, he can easily slip into narrow gaps, crawl through ventilation shafts, or squeeze into confined areas that are inaccessible to the other player.
+The battery player is significantly smaller than the Vacuum guy, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery player can reach far enough into the tight spaces to activate the switch/button in them.
 
 This creates an asymmetric gameplay element where players have different roles or gameplay types within the same game environment. While one player focusses on cleaning, the battery guy specializes in navigating confined areas. This distinction encourages players to work together, leveraging their individual strengths to overcome obstacles and progress through the game. Making sure players will need to communicate and work together will still having their own task/abilities.
 
 ### Mechanical Doors
-The battery player, with their compact size and nimble movements, can maneuver through narrow gaps and crawl into confined areas that the other player cannot access. Within these tight spaces, the battery player must locate hidden switches or buttons that control the mechanical doors. Their role is crucial in unlocking these doors and allowing the players to progress further in the game.
+The game features Mechanical doors, which are usually locked and can only be opened by making the battery player crawl into tight spaces, where the switch/button is located.
 
 The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
