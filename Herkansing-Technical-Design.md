@@ -6,14 +6,14 @@ The technical design of this game can be split up into a few different parts:
 
 # Description of functions
 The functional design of this Feature can be split up into a few different parts:
-* **[Battery Player](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Battery-Player)**
-  * [UV Flashlight](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#UV-Flashlight)
-  * [Battery](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Battery)
-  * [Battery Charging Points](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Battery-Charging-Points)
-* **[Cable/Rope](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Cable)**
-* **[Level Design](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Level-Design)**
-  * [Tight Spaces](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Tight-spaces)
-  * [Mechanical Doors](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Mechanical-doors)
+* **[Battery Player](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Battery-Player)**
+  * [UV Flashlight](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#UV-Flashlight)
+  * [Battery](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Battery)
+  * [Battery Charging Points](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Battery-Charging-Points)
+* **[Cable/Rope](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Cable)**
+* **[Level Design](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Level-Design)**
+  * [Tight Spaces](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Tight-spaces)
+  * [Mechanical Doors](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Mechanical-doors)
 
 ### Cable/Rope
 
