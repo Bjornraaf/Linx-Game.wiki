@@ -21,15 +21,37 @@ The players are connected via a cable/rope, this ensures so that the players alw
 
 Our first idea was to make the rope physics based with rigidbodies and joints, which turned out to be harder than expected for the reason being very buggy rope physics. After trying and doing multiple tests with multiple physics-based ropes, we decided to keep the rope simpler. The simpler idea involved using a line renderer, rendering a straight line from point a(a player) to point b(another player), the rope script also includes a max rope length with constraints, which allows us to keep the players from moving further away from each other when the rope reaches it's max set length.
 
-## Battery Dude
+classDiagram
+    class Cable {
+        - maxLength: float
+        - VacuumGuy: Transform
+        - BatteryGuy: Transform
+        - LineRenderer: LineRenderer
+        + Start()
+        + Update()
+        + LateUpdate()
+    }
+    class Transform
+    class LineRenderer
+    class GameObject
+    class PlayerController
+    
+    Cable "1" --> "1" Transform: VacuumGuy
+    Cable "1" --> "1" Transform: BatteryGuy
+    Cable "1" --> "1" LineRenderer: LineRenderer
+    Cable --> GameObject: find GameObject
+    Cable --> PlayerController: adjust properties
+
+
+## Battery Player
 
 ### UV Flashlight
 
-The battery dude is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum guy will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it will be impossible to suck it up by the vacuum guy. This mechanic adds asymmetry to the game and also forces the players to communicate and to work together to progress further through the level.
+The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum guy will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it will be impossible to suck it up by the vacuum guy. This mechanic adds asymmetry to the game and also forces the players to communicate and to work together to progress further through the level.
 
 ### Battery Amount/Powering the vacuum
 
-The battery dude is(surprisingly ;D) a walking battery, responsible for powering the vacuum guy, forcing the player that is using the battery guy to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
+The battery player is(surprisingly ;D) a walking battery, responsible for powering the vacuum guy, forcing the player that is using the battery guy to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
 
 ### Battery Charging
 
@@ -37,8 +59,8 @@ Besides powering the vacuum and keeping track of the battery levels, the player 
 
 ### Tight Spaces
 
-The battery dude is significantly smaller than the Vacuum guy, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery dude can reach far enough into the tight spaces to activate the switch/button in them.
+The battery player is significantly smaller than the Vacuum guy, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery player can reach far enough into the tight spaces to activate the switch/button in them.
 
 ### Mechanical Doors
 
-The game features Mechanical doors, which are usually locked and can only be opened by making the battery dude crawl into tight spaces, where the switch/button is located.
+The game features Mechanical doors, which are usually locked and can only be opened by making the battery player crawl into tight spaces, where the switch/button is located.
