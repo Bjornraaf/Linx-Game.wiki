@@ -22,8 +22,7 @@ The Battery player holds a Battery script, which makes it responsible for managi
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
 ~~~mermaid
-flowchart TD
-
+flowchart TD;
 subgraph Battery Level
     A[Initialize]
     B[Update]
