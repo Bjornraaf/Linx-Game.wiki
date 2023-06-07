@@ -118,7 +118,7 @@
 > * **Bjorn:**
 > <br> Retrospective invullen, Actie Punten maken & aan functional Design beginnen.
 > * **Patryk:** 
-> <br> N/A
+> <br> Retrospective invullen, Mop guy model editen en omzetten naar een batterij, battery dudes licht veranderen, technical design setup.
 > * **Ties:** 
 > <br> N/A
 
@@ -126,7 +126,7 @@
 > * **Bjorn:**
 > <br> Retrospective ingevuld, Actie Punten Gemaakt & aan functional Design begonnen.
 > * **Patryk:** 
-> <br> N/A
+> <br> Retrospective ingevuld, De mop guy omgezet naar een batterij, het licht van de battery dude laten lijken op een UV light, begin gemaakt aan technical design.
 > * **Ties:** 
 > <br> N/A
 
@@ -134,7 +134,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Onduidelijkheid over Technical design.
 > * **Ties:** 
 > <br> N/A
 
@@ -143,7 +143,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Research doen over rope mechanics in unity, Map editen voor de mechanical doors en prefabs maken.
 > * **Ties:** 
 > <br> N/A
 
@@ -151,7 +151,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Ties geholpen met research voor cable mechanic, de level geredesigned.
 > * **Ties:** 
 > <br> N/A
 
@@ -159,7 +159,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Nee
 > * **Ties:** 
 > <br> N/A
 
@@ -168,7 +168,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Mechanical door animations maken, mechanical door en charging station prefabs maken, trello bijwerken, ongebruikte scripts en (level)objects weghalen. Win/Lose screens maken en implementeren. Code Conventions.
 > * **Ties:** 
 > <br> N/A
 
@@ -176,7 +176,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Animations gemaakt voor mechanical doors, prefabs voor mechanical doors en charging stations gemaakt, trello bijgewerkt, ongebruikte scripts en objects weghehaald, Win/Lose condition gemaakt en win/lose screens gemaakt, Scripts refactored aansluitend bij onze code conventions.
 > * **Ties:** 
 > <br> N/A
 
@@ -184,7 +184,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Geen
 > * **Ties:** 
 > <br> N/A
 
@@ -193,7 +193,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> User testen, laatste stuk van code convention refactoring, ongebruikte code/objects weghalen, technical design bijwerken.
 > * **Ties:** 
 > <br> N/A
 
@@ -201,7 +201,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Klaar met alle code refactoring en ongebruikte code/objects weggehaald, user testing gedaan, Hidden Filth bug gefixt, scoreslider vervangen met text, vacuum settings getweaked en particle effect toegevoegd aan de vacuum guy, user test footage echo gefixt, technical design bijgewerkt.
 > * **Ties:** 
 > <br> N/A
 
@@ -209,7 +209,7 @@
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Door de code refactoring waren sommige references niet meer assigned, waardoor niet alles eerst werkte. Ook werkten sommige dingen zoals de score slider niet na het maken van een build, gelukkig is het wel gefixt.
 > * **Ties:** 
 > <br> N/A
 
