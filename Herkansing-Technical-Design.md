@@ -17,6 +17,8 @@ The functional design of this Feature can be split up into a few different parts
 
 ## Battery Player
 ### Battery
+The battery player is a walking battery, responsible for powering the vacuum guy, forcing the player that is using the battery character to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
+
 The Battery player holds a Battery script, which makes it responsible for managing the battery level of the battery player and ensures that it drains or charges when the neceessary conditions are met.
 
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
@@ -39,9 +41,5 @@ Our first idea was to make the rope physics based with rigidbodies and joints, w
 ### Tight Spaces
 The battery player is significantly smaller than the Vacuum guy, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery player can reach far enough into the tight spaces to activate the switch/button in them.
 
-This creates an asymmetric gameplay element where players have different roles or gameplay types within the same game environment. While one player focusses on cleaning, the battery guy specializes in navigating confined areas. This distinction encourages players to work together, leveraging their individual strengths to overcome obstacles and progress through the game. Making sure players will need to communicate and work together will still having their own task/abilities.
-
 ### Mechanical Doors
 The game features Mechanical doors, which are usually locked and can only be opened by making the battery player crawl into tight spaces, where the switch/button is located.
-
-The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
