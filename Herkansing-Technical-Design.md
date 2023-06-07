@@ -21,7 +21,8 @@ The Battery player holds a Battery script, which makes it responsible for managi
 
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
-`OnTriggerStay`
+`UseEnergy(bool IsDraining)` This method is called to drain the battery based on the value of `IsDraining`. It updates the value of the `BatterySlider`to reflect the current battery level and decreases the current battery level over time if IsDraining is true.
+`Recharge()` This method is called to recharge the battery. It increases the current battery level over time if `IsCharging`is true and the battery level is less than the maximum battery level.
 
 ### UV Flashlight
 In the game, the battery guy's UV flashlight reveals hidden stains and filth that are not visible to the naked eye. This creates a unique dynamic where the players must communicate and work together to clean these invisible areas effectively.
