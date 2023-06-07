@@ -17,9 +17,9 @@ The functional design of this Feature can be split up into a few different parts
 
 ## Battery Player
 ### Battery
-The battery player is a walking battery, responsible for powering the vacuum guy, forcing the player that is using the battery character to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
+The battery player is a walking battery, responsible for powering the vacuum player, forcing the player that is using the battery character to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
 
-The Battery player holds a Battery script, which makes it responsible for managing the battery level of the battery player and ensures that it drains or charges when the neceessary conditions are met.
+The Battery player holds a Battery script, which makes it responsible for managing the battery level of the battery player and ensures that it drains or charges when the necessary conditions are met.
 
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
@@ -27,10 +27,14 @@ Since we already had a stamina script that we did not need for two players anymo
 ~~~
 
 ### UV Flashlight
-The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum guy will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it will be impossible to suck it up by the vacuum guy. This mechanic adds asymmetry to the game and also forces the players to communicate and to work together to progress further through the level.
+The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum player will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it is impossible to suck it up by the vacuum player.
+
+The idea of how we could make this mechanic popped in our heads fairly quickly, we would use the same fov/angle value as the battery characters' light source, along with a set max distance that the hidden props could be exposed at. 
 
 ### Battery Charging Points
-Besides powering the vacuum and keeping track of the battery levels, the player using the battery guy is also responsible for charging the battery when it is empty, so that the players can continue cleaning the filth after the battery is charged again.
+Besides powering the vacuum and keeping track of the battery levels, the player using the battery character is also responsible communicating with the other player when the battery is empty, so that the players can walk over to a charging station and can continue cleaning the filth after the battery is charged again.
+
+We also used part of the old stamina script and refactored it to make the Recharging function.
 
 ## Cable/Rope
 The players are connected via a cable/rope, this ensures so that the players always stay together and cannot split up, meaning communication is being forced on the players so that they can navigate the level efficiently.
@@ -39,7 +43,11 @@ Our first idea was to make the rope physics based with rigidbodies and joints, w
 
 ## Level Design
 ### Tight Spaces
-The battery player is significantly smaller than the Vacuum guy, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery player can reach far enough into the tight spaces to activate the switch/button in them.
+The battery player is significantly smaller than the Vacuum player, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery player can reach far enough into the tight spaces to activate the switch/button in them.
+
+We had to redesign our level and scale down the battery characters' colliders so that he could fit in tight spaces. 
 
 ### Mechanical Doors
-The game features Mechanical doors, which are usually locked and can only be opened by making the battery player crawl into tight spaces, where the switch/button is located.
+The game has Mechanical doors, which are usually locked and can only be opened by making the battery player crawl into tight spaces, where the switch/button is located.
+
+We made a very simple script that simply triggers an animation that opens a mechanical door.
