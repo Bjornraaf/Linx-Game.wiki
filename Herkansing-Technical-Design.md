@@ -20,7 +20,7 @@ The functional design of this Feature can be split up into a few different parts
 The players are connected via a cable/rope, this ensures so that the players always stay together and cannot split up, meaning communication is being forced on the players so that they can navigate the level efficiently.
 
 Our first idea was to make the rope physics based with rigidbodies and joints, which turned out to be harder than expected for the reason being very buggy rope physics. After trying and doing multiple tests with multiple physics-based ropes, we decided to keep the rope simpler. The simpler idea involved using a line renderer, rendering a straight line from point a(a player) to point b(another player), the rope script also includes a max rope length with constraints, which allows us to keep the players from moving further away from each other when the rope reaches it's max set length.
-
+~~~
 classDiagram
     class Cable {
         - maxLength: float
@@ -41,7 +41,7 @@ classDiagram
     Cable "1" --> "1" LineRenderer: LineRenderer
     Cable --> GameObject: find GameObject
     Cable --> PlayerController: adjust properties
-
+~~~
 
 ## Battery Player
 
