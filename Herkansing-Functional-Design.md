@@ -59,3 +59,5 @@ This creates an asymmetric gameplay element where players have different roles o
 The battery player, with their compact size and nimble movements, can maneuver through narrow gaps and crawl into confined areas that the other player cannot access. Within these tight spaces, the battery player must locate hidden switches or buttons that control the mechanical doors. Their role is crucial in unlocking these doors and allowing the players to progress further in the game.
 
 The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
+
+![MapDesign](https://i.imgur.com/59So4w5.png)
