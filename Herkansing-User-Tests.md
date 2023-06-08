@@ -8,7 +8,7 @@ Date: 07-06-2023
 Version: 3.1.2
 
 ## Summary:
-The testers' initial impression of the game was that it appeared suitable for Steam based on its visual presentation. While navigating the start menu, they discovered the tutorial screen but chose to skip it without reading it in its entirety. This may have been due to the colour of the highlighted buttons and the excessive amount of text on the screen. Additionally, they overlooked the instructions on the join-in screen for the controller.
+The testers were initially impressed by the game's art style. While navigating the start menu, they discovered the tutorial screen but accidentally skipped it without reading it in its entirety. This may have been due to the colour of the highlighted buttons and the excessive amount of text on the screen. Additionally, they overlooked the instructions on the join-in screen for the controller.
 
 However, the game's straightforward movement and button layout made it relatively easy for them to understand. They did encounter confusion when the Vacuum no longer functioned, but they quickly realized they needed to recharge the battery at the designated Recharge Spots. The testers also commented that controlling the battery player felt like manipulating a ragdoll because the larger player did not slow down while dragging it. While exploring the level, they encountered the following bugs:
 
