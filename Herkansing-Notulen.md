@@ -1,6 +1,6 @@
   * [Sprint Retrospective](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#Sprint-Retrospective)
-
-* [Daily Stand Ups/Downs](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#Daily-Stand-Ups/Downs)
+  * [Communicatie met Klant](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#communicatie-met-klant)
+  * [Daily Stand Ups/Downs](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#daily-stand-upsdowns)
 
 # Sprint Retrospective
 ## Sprint 3 Retrospective
