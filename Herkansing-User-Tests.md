@@ -49,4 +49,5 @@ The Testers seemed to enjoy the game, they were making jokes, played around with
   * **Vacuum Eternal Movement:** Fix the issue of the object's movement continuing when the Vacuum is not near it. You could do this by modifying the code responsible for controlling the movement of the object and try Implementing/rewriting a condition to disable the player's movement when the Vacuum is not in proximity. Don't forget to test the updated code and deploy the fix for further validation.
   * **Score printing:** Ensure that the ScoreSlider accurately displays the current score by reviewing and modifying the code responsible for updating and displaying the score. If it is not possible to fix this within the time think about going back to a simple text-based score. Don't forget to test the updated code to confirm the accurate score display.
 
-**Gameplay test footage:** [Video](https://drive.google.com/file/d/1GRdjiWcdt544mthxAkJW2zY-Ggpm9wLH/view)
+**Gameplay usertest footage 1:** [Video](https://drive.google.com/file/d/1GRdjiWcdt544mthxAkJW2zY-Ggpm9wLH/view)
+**Gameplay usertest footage 2:** [Video](https://drive.google.com/file/d/1qwBHLqmhjUyDXoq_wQXsYmqZIQyCY1au/view)
