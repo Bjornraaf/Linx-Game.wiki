@@ -32,7 +32,7 @@ In the game, the battery guy's UV flashlight reveals hidden stains and filth tha
 
 The asymmetry arises from the different roles of the players. While the vacuum guy focuses on physically cleaning, the battery guy takes on the task of using the UV flashlight to detect hidden filth. This distinction in roles creates a sense of interdependence and cooperation. The UV flashlight mechanic encourages players to communicate and strategize their actions. They need to share information about the location of hidden stains and coordinate their efforts to ensure thorough cleaning. This fosters social interaction and reinforces the importance of teamwork in achieving the shared goal of cleaning.
 
-<img src="https://i.imgur.com/Lngk2Yb.png" width="600">
+<img src="https://i.imgur.com/mHkyS0a.png" width="800">
 
 ### Battery Charging Points
 As the players progress through the game levels, they will encounter these Charging Points at regular intervals or specific locations.  
@@ -50,7 +50,7 @@ The cable/rope introduces an element of asymmetry by assigning different roles o
 
 Cooperative gameplay is emphasized as players are required to work together in order to achieve a common goal. The cable/rope serves as a physical constraint that promotes coordination and collaboration. Ensuring the players stay connected, reinforces the need for teamwork, encouraging them to communicate, coordinate actions, and strategize collectively.
 
-<img src="https://i.imgur.com/M3nNZrw.png" width="500">
+<img src="https://i.imgur.com/M3nNZrw.png" width="600">
 
 ## Level Design
 
@@ -66,4 +66,4 @@ The battery player, with their compact size and nimble movements, can maneuver t
 
 The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
 
-<img src="https://i.imgur.com/gtAnNqI.png" width="400">
+<img src="https://i.imgur.com/1Ct9gf1.png" width="400">
