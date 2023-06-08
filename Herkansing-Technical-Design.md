@@ -16,6 +16,12 @@ The functional design of this Feature can be split up into a few different parts
   * [Mechanical Doors](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Technical-Design#Mechanical-doors)
 
 ## Battery Player
+### UV Flashlight
+The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum player will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it is impossible to suck it up by the vacuum player.
+
+The idea of how we could make this mechanic popped in our heads fairly quickly, we would use the same fov/angle value as the battery characters' light source, along with a set max distance that the hidden props could be exposed at. 
+![UV Flashlight](https://imgur.com/meBMYVN.png)
+
 ### Battery
 The battery player is a walking battery, responsible for powering the vacuum player, forcing the player that is using the battery character to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
 
@@ -24,12 +30,6 @@ The Battery player holds a Battery script, which makes it responsible for managi
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
 ![Battery](https://imgur.com/XrbYZ0b.png)
-
-### UV Flashlight
-The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum player will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it is impossible to suck it up by the vacuum player.
-
-The idea of how we could make this mechanic popped in our heads fairly quickly, we would use the same fov/angle value as the battery characters' light source, along with a set max distance that the hidden props could be exposed at. 
-![UV Flashlight](https://imgur.com/meBMYVN.png)
 
 ### Battery Charging Points
 Besides powering the vacuum and keeping track of the battery levels, the player using the battery character is also responsible communicating with the other player when the battery is empty, so that the players can walk over to a charging station and can continue cleaning the filth after the battery is charged again.
