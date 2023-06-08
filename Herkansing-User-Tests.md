@@ -1,6 +1,5 @@
-# User-Tests
-
-User-Test by Bjorn, Patryk, Ties.
+# User-Test 1 
+**By Bjorn, Patryk, Ties.**
 <br>
 Name testers: Ingmar & Dirk
 <br>
@@ -9,9 +8,9 @@ Date: 07-06-2023
 Version: 3.1.2
 
 ## Summary:
-The testers' first impressions of the game were that it looked like it could be put on Steam, just by the way it looked. While at the start menu, they did manage to find the tutorial screen but skipped it before reading it completely. This was probably due to the colour of the highlighted buttons & the amount of text on the screen. They also skipped passed the instruction on the join-in screen for the controller. 
+The testers' initial impression of the game was that it appeared suitable for Steam based on its visual presentation. While navigating the start menu, they discovered the tutorial screen but chose to skip it without reading it in its entirety. This may have been due to the colour of the highlighted buttons and the excessive amount of text on the screen. Additionally, they overlooked the instructions on the join-in screen for the controller.
 
-This was pretty clear at the start but with the game having simple movement and button layout they figured it out pretty quickly. After this, they were confused about why the Vacuum didn't work anymore but quickly found out they had to Recharge the battery on the Recharge Spots. The testers also said that the battery player felt like a ragdoll because the Big player didn't slow down when he was dragging. While going around the level they found the following bugs:
+However, the game's straightforward movement and button layout made it relatively easy for them to understand. They did encounter confusion when the Vacuum no longer functioned, but they quickly realized they needed to recharge the battery at the designated Recharge Spots. The testers also commented that controlling the battery player felt like manipulating a ragdoll because the larger player did not slow down while dragging it. While exploring the level, they encountered the following bugs:
 
 * UVFlashlight glass objects could be picked up when the light wasn't on them.
 * Big player can drag battery player through walls with the rope.
@@ -50,4 +49,36 @@ The Testers seemed to enjoy the game, they were making jokes, played around with
   * **Score printing:** Ensure that the ScoreSlider accurately displays the current score by reviewing and modifying the code responsible for updating and displaying the score. If it is not possible to fix this within the time think about going back to a simple text-based score. Don't forget to test the updated code to confirm the accurate score display.
 
 **Gameplay usertest footage 1:** [Video](https://drive.google.com/file/d/1GRdjiWcdt544mthxAkJW2zY-Ggpm9wLH/view)
+
+
+***
+
+
+# User-Test 2 
+**By Bjorn R., Patryk, Ties.**
+<br>
+Name testers: Bjorn O. & Jaimy
+<br>
+Date: 08-06-2023
+<br>
+Version: 3.2.1
+
+## Summary:
+...
+
+## Positive Feedback:
+* ...
+* ...
+* ...
+
+## Negative Feedback:
+* ...
+* ...
+* ...
+
+## Action Points:
+* ...
+* ...
+* ...
+
 **Gameplay usertest footage 2:** [Video](https://drive.google.com/file/d/1qwBHLqmhjUyDXoq_wQXsYmqZIQyCY1au/view)
