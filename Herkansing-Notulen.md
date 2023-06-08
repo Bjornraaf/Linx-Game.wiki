@@ -67,24 +67,24 @@
 > * **Bjorn:** 
 > <br> Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen.
 > * **Patryk:**
-> <br> Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen.
+> <br> Brainstormen om een nieuwe mechanic te bedenken en dit met de klant bespreken.
 > * **Ties:** 
 > <br> Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen.
 
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
-> <br> Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen.
+> <br> Ideeen bedacht voor de nieuwe mechanic en contact met de klant gemaakt voor feedback over onze ideeen.
 > * **Patryk:**
-> <br> Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen.
+> <br> Ideeen bedacht voor de nieuwe mechanic en contact met de klant gemaakt voor feedback over onze ideeen.
 > * **Ties:**
-> <br> Ideeen bedenken voor de nieuwe mechanic en contact met de klant maken voor feedback over onze ideeen.
+> <br> Ideeen bedacht voor de nieuwe mechanic en contact met de klant gemaakt voor feedback over onze ideeen.
 
 > ### Waren er obstakels?
 > * **Bjorn:** 
 > <br> De klant was niet tevreden over onze eerste idee, maar ondanks dat dat is gebeurd hebben we nog meer nieuwe ideen bedacht en die naar de klant gestuurd voor feedback.
 > * **Patryk:**
-> <br> De klant was niet tevreden over onze eerste idee, maar ondanks dat dat is gebeurd hebben we nog meer nieuwe ideen bedacht en die naar de klant gestuurd voor feedback.  
+> <br> Ondanks dat de klant niet tevreden was over onze eerste idee, hebben we nog meer ideeen kunnen bedenken die we met de klant konden bespreken.
 > * **Ties:** 
 > <br> De klant was niet tevreden over onze eerste idee, maar ondanks dat dat is gebeurd hebben we nog meer nieuwe ideen bedacht en die naar de klant gestuurd voor feedback. 
 
@@ -109,7 +109,7 @@
 > * **Bjorn:** 
 > <br> Onduidelijkheid over Retrospective
 > * **Patryk:** 
-> <br> N/A
+> <br> Nee
 > * **Ties:** 
 > <br> er waren geen obstakels vandaag.
 
@@ -211,16 +211,16 @@
 > * **Patryk:** 
 > <br> Door de code refactoring waren sommige references niet meer assigned, waardoor niet alles eerst werkte. Ook werkten sommige dingen zoals de score slider niet na het maken van een build, gelukkig is het wel gefixt.
 > * **Ties:** 
-> <br> Door de code refactoring waren sommige references niet meer assigned, waardoor niet alles eerst werkte. Ook werkten sommige dingen zoals de score slider niet na het maken van een build, gelukkig is het wel gefixt.
+> <br> Door de code refactoring werkten niet alle scripts meer, deze issues zijn gefixt.
 
 ## **08/06/2023**
 > ### Wat ga je vandaag doen?
 > * **Bjorn:**
 > <br> N/A
 > * **Patryk:** 
-> <br> N/A
+> <br> Technisch ontwerp afmaken, usertests doen.
 > * **Ties:** 
-> <br> N/A
+> <br> Images maken voor het technical en het functioneel ontwerp, user testen.
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
