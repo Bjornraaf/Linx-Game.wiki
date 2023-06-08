@@ -21,6 +21,34 @@ The battery player is equipped with a special UV Flashlight, which makes the pla
 
 The idea of how we could make this mechanic popped in our heads fairly quickly, we would use the same fov/angle value as the battery characters' light source, along with a set max distance that the hidden props could be exposed at. 
 ![UV Flashlight](https://imgur.com/meBMYVN.png)
+~~~mermaid
+graph TD;
+    A((Start)) --> B{Initialization}
+    B -- Yes --> C[Load Resources]
+    B -- No --> D[Set Defaults]
+    C --> E[Setup Scene]
+    E --> F[Spawn Player]
+    E --> G[Spawn Enemies]
+    F --> H[Enable Player Controls]
+    G --> H
+    H --> I[Game Loop]
+    I --> J[Check Game Over]
+    J -- Yes --> K[Game Over Logic]
+    J -- No --> L[Update Game]
+    L --> M[Check Input]
+    M -- Yes --> N[Handle Input]
+    M -- No --> O[Apply Physics]
+    O --> P[Check Collisions]
+    P -- Yes --> Q[Handle Collisions]
+    P -- No --> R[Update GameObjects]
+    R --> S[Check Win Condition]
+    S -- Yes --> T[Win Logic]
+    S -- No --> I
+    K --> U[Display Game Over Screen]
+    U --> V{Restart Game}
+    V -- Yes --> B
+    V -- No --> X((End))
+~~~
 
 ### Battery
 The battery player is a walking battery, responsible for powering the vacuum player, forcing the player that is using the battery character to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
