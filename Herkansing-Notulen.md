@@ -368,7 +368,7 @@ Het ideee is om de mop guy te vervangen met een nieuwe character met unieke abil
 > * **Patryk:** 
 > <br> N/A
 > * **Ties:** 
-> <br> N/A
+> <br> User testen, ik heb vandaag ook images gemaakt voor het technical en het functioneel ontwerp en een begin gemaakt aan de tweede user test documentatie.
 
 > ### Waren er obstakels?
 > * **Bjorn:**
@@ -376,5 +376,5 @@ Het ideee is om de mop guy te vervangen met een nieuwe character met unieke abil
 > * **Patryk:** 
 > <br> N/A
 > * **Ties:** 
-> <br> N/A
+> <br> Ik ben vandaag geen obstakels tegen gekomen.
 
