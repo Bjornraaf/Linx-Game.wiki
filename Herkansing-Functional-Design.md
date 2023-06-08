@@ -47,7 +47,7 @@ The players are connected via a cable/rope, ensuring they always stay together a
 The cable/rope introduces an element of asymmetry by assigning different roles or gameplay types to each player within the shared game environment. This allows for diverse gameplay experiences and strategic decision-making, as players must utilize their unique abilities to complement one another and overcome challenges.
 
 Cooperative gameplay is emphasized as players are required to work together in order to achieve a common goal. The cable/rope serves as a physical constraint that promotes coordination and collaboration. Ensuring the players stay connected, reinforces the need for teamwork, encouraging them to communicate, coordinate actions, and strategize collectively.
-![Cable ](https://imgur.com/gallery/798AHoU.png)
+![Cable ](https://imgur.com/798AHoU.png)
 
 ## Level Design
 ### Tight Spaces
