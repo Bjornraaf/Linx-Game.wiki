@@ -2,7 +2,7 @@
 
 User-Test by Bjorn, Patryk, Ties.
 <br>
-Name testers: Ingmar & Jeff
+Name testers: Ingmar & Dirk
 <br>
 Date: 07-06-2023
 <br>
