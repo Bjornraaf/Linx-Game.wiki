@@ -63,27 +63,14 @@ Date: 08-06-2023
 <br>
 Version: 3.2.1
 
-``` 
-The testers were initially impressed by the game's art style. While navigating the start menu, they discovered the tutorial screen but accidentally skipped it without reading it in its entirety. This may have been due to the colour of the highlighted buttons and the excessive amount of text on the screen. Additionally, they overlooked the instructions on the join-in screen for the controller.
-
-However, the game's straightforward movement and button layout made it relatively easy for them to understand. They did encounter confusion when the Vacuum no longer functioned, but they quickly realized they needed to recharge the battery at the designated Recharge Spots. The testers also commented that controlling the battery player felt like manipulating a ragdoll because the larger player did not slow down while dragging it. While exploring the level, they encountered the following bugs:
-
-* UVFlashlight glass objects could be picked up when the light wasn't on them.
-* Big player can drag battery player through walls with the rope.
-* One object kept moving when the Vacuum was not near it.
-* ScoreSlider didn't show the current score.
-
-The Testers seemed to enjoy the game, they were making jokes, played around with the new features in the game (Rope, Recharge Spot, & Buttons) and seemed to communicate a lot more than other versions of the game. 
-```
-
 ## Summary:
-Compared to the last user test a few changes have been made:
+**Compared to the last user test a few changes have been made:**
 * The Big player has been slowed down whilst he is dragging the Battery player.
 * The ScoreSlider has been changed to a text-based score.
 * The Glass objects can no longer be picked up when the light is not on them.
 * The Vacuum has been given made more powerful & has been given visual feedback in the form of a particle effect.
 
-The testers did read the tutorial completely but didn't like that you need to specifically need to do it with a mouse. The Tester did actively read the join-in instructions. They were moving through the level it quickly became pretty clean they read the instructions. They started moving through the level with a purpose and cleared rooms like they were nothing. 
+The testers did read the tutorial completely but didn't like that you need to specifically need to do it with a mouse. The Tester did actively read the join-in instructions. They were moving through the level it quickly became pretty clear they read the instructions. They started moving through the level with a purpose and cleared rooms like they were nothing. 
 
 The communication seems even more present than in the test before. They did happen to get a little stuck behind a body in the bedroom. They were also actively wondering if you could do something with the bodies that were scattered around. At the end of the game, one tester saw some glass that was left and got a little too eager. While trying to get it the timer unfortunately ran out & sadly ended up getting caught by the police.
 
@@ -116,9 +103,8 @@ The communication seems even more present than in the test before. They did happ
     possibilities:
       * **Evidence collection:** Assign a specific objective or task related to the dead bodies, such as collecting evidence from them. Players can use 
           the vacuum or other tools to search for and retrieve important items or clues from the bodies.
-
-b. Forensic analysis: Create a gameplay mechanic where players can examine the bodies for forensic analysis. This could involve using specific tools or interacting with the bodies to gather information, solve puzzles, or uncover additional narrative elements.
-* The players thought the duration of the battery was too short, taking a bit of the flow out of the game, maybe consider giving the battery more charge.
+      * **Forensic analysis:** Create a gameplay mechanic where players can examine the bodies for forensic analysis. This could involve using specific 
+          tools or interacting with the bodies to gather information, solve puzzles, or uncover additional narrative elements.
 * **Adjust battery character mechanics:** Increase the maximum charge capacity for the battery character or reduce the recharge time to address the 
     feedback about frequent recharge trips. This will provide players with more flexibility and reduce potential frustration during gameplay.
 
