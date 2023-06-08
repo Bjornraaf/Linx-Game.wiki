@@ -48,6 +48,14 @@ graph TD;
     U --> V{Restart Game}
     V -- Yes --> B
     V -- No --> X((End))
+    Q --> W[Process Collision]
+    W --> X
+    W --> Y((End))
+
+    style A fill:#42b983
+    style Q fill:#f4a261
+    style W fill:#f4a261
+
 ~~~
 
 ### Battery
