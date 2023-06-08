@@ -1,6 +1,20 @@
-  * [Sprint Retrospective](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#Sprint-Retrospective)
-  * [Communicatie met Klant](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#communicatie-met-klant)
-  * [Daily Stand Ups/Downs](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#daily-stand-upsdowns)
+* [Sprint Retrospective](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#Sprint-Retrospective)
+  * [Sprint 3 Retrospective](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#sprint-3-retrospective)
+  * [Conclusie](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#conclusie)
+  * [Actie Punten](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#actie-punten)
+* [Communicatie met Klant](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#communicatie-met-klant)
+  * [31/05/2023, 10:50 AM](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#31052023-1050-am)
+  * [31/05/2023, 11:07 AM](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#31052023-1107-am)
+  * [31/05/2023, 3:35 PM](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#31052023-335-pm)
+  * [31/05/2023, 4:13 PM](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#31052023-413-pm)
+* [Daily Stand Ups/Downs](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#daily-stand-upsdowns)
+  * [31/05/2023](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#31052023)
+  * [01/06/2023](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#01062023)
+  * [02/06/2023](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#02062023)
+  * [05/06/2023](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#05062023)
+  * [06/06/2023](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#06062023)
+  * [07/06/2023](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#07062023)
+  * [08/06/2023](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#08062023)
 
 # Sprint Retrospective
 ## Sprint 3 Retrospective
@@ -133,7 +147,7 @@ Mijn aanbeveling is dan ook om dit, voor er een regel code wordt geschreven, te 
 *** 
 
 
-## **31/05/2023, 3:35 AM**
+## **31/05/2023, 3:35 PM**
 > Beste Edwin, <br> <br>
 
 > We hebben even rondom het core concept gebrainstormed en hebben een potentiele nieuwe mechanics bedacht die meer communicatie en asymmetrie bij 
@@ -189,7 +203,7 @@ Het ideee is om de mop guy te vervangen met een nieuwe character met unieke abil
 ***
 
 
-## **31/05/2023, 4:13 AM**
+## **31/05/2023, 4:13 PM**
 > Hi Bjorn, goede alternatieven. <br>
 
 > De Ping mechanic komt op mij wat kunstmatig over. Je zorgt er eigenlijk voor dat spelers juist niet meer hoeven communiceren, maar simpelweg een tool gaan inzetten. <br>
