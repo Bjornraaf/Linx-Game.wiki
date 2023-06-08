@@ -22,17 +22,19 @@ The functional design of this Feature can be split up into a few different parts
   * [Mechanical Doors](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Functional-Design#Mechanical-doors)
 
 ## Battery Player
-### Battery
-The Battery guy is responsible for powering the vacuum guy's abilities. The battery guy's energy gradually depletes as the vacuum guy uses his suction powers. To ensure the vacuum guy's continuous functionality, the battery guy must maintain a sufficient power supply. If the battery guy's energy runs out, both players must work together to reach a charging station and recharge. This cooperative aspect encourages players to collaborate and coordinate their actions to achieve a common goal.
-
-Moreover, the dependence on the battery guy for recharging creates opportunities for social interaction. Players need to communicate with each other to strategize their movements and ensure that the battery guy is available to power up the vacuum guy when needed. This fosters teamwork and a sense of shared responsibility among the players.
-
 ### UV Flashlight
 In the game, the battery guy's UV flashlight reveals hidden stains and filth that are not visible to the naked eye. This creates a unique dynamic where the players must communicate and work together to clean these invisible areas effectively.
 
 The asymmetry arises from the different roles of the players. While the vacuum guy focuses on physically cleaning, the battery guy takes on the task of using the UV flashlight to detect hidden filth. This distinction in roles creates a sense of interdependence and cooperation. The UV flashlight mechanic encourages players to communicate and strategize their actions. They need to share information about the location of hidden stains and coordinate their efforts to ensure thorough cleaning. This fosters social interaction and reinforces the importance of teamwork in achieving the shared goal of cleaning.
 
-<img src="https://i.imgur.com/mHkyS0a.png" width="800">
+<img src="https://i.imgur.com/R5elL3U.png" width="800">
+
+### Battery
+The Battery guy is responsible for powering the vacuum guy's abilities. The battery guy's energy gradually depletes as the vacuum guy uses his suction powers. To ensure the vacuum guy's continuous functionality, the battery guy must maintain a sufficient power supply. If the battery guy's energy runs out, both players must work together to reach a charging station and recharge. This cooperative aspect encourages players to collaborate and coordinate their actions to achieve a common goal.
+
+Moreover, the dependence on the battery guy for recharging creates opportunities for social interaction. Players need to communicate with each other to strategize their movements and ensure that the battery guy is available to power up the vacuum guy when needed. This fosters teamwork and a sense of shared responsibility among the players.
+
+<img src="https://i.imgur.com/ykuuoKX.png" width="800">
 
 ### Battery Charging Points
 As the players progress through the game levels, they will encounter these Charging Points at regular intervals or specific locations.  
@@ -50,7 +52,7 @@ The cable/rope introduces an element of asymmetry by assigning different roles o
 
 Cooperative gameplay is emphasized as players are required to work together in order to achieve a common goal. The cable/rope serves as a physical constraint that promotes coordination and collaboration. Ensuring the players stay connected, reinforces the need for teamwork, encouraging them to communicate, coordinate actions, and strategize collectively.
 
-<img src="https://i.imgur.com/M3nNZrw.png" width="600">
+<img src="https://i.imgur.com/yLeWFKw.png" width="600">
 
 ## Level Design
 
