@@ -47,7 +47,7 @@ The players are connected via a cable/rope, ensuring they always stay together a
 The cable/rope introduces an element of asymmetry by assigning different roles or gameplay types to each player within the shared game environment. This allows for diverse gameplay experiences and strategic decision-making, as players must utilize their unique abilities to complement one another and overcome challenges.
 
 Cooperative gameplay is emphasized as players are required to work together in order to achieve a common goal. The cable/rope serves as a physical constraint that promotes coordination and collaboration. Ensuring the players stay connected, reinforces the need for teamwork, encouraging them to communicate, coordinate actions, and strategize collectively.
-![Cable ](https://imgur.com/798AHoU.png)
+![Cable ](https://i.imgur.com/M3nNZrw.png)
 
 ## Level Design
 ### Tight Spaces
@@ -59,5 +59,7 @@ This creates an asymmetric gameplay element where players have different roles o
 The battery player, with their compact size and nimble movements, can maneuver through narrow gaps and crawl into confined areas that the other player cannot access. Within these tight spaces, the battery player must locate hidden switches or buttons that control the mechanical doors. Their role is crucial in unlocking these doors and allowing the players to progress further in the game.
 
 The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
+
+![OpenDoor](https://i.imgur.com/zrsjDlt.png)
 
 ![MapDesign](https://i.imgur.com/59So4w5.png)
