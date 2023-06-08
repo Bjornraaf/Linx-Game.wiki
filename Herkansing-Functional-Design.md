@@ -1,4 +1,4 @@
-``# Functional design
+# Functional design
 
 ## Introduction
 This Functional design focuses on explaining the new mechanics that will help to meet our client's requirements. We have identified areas for improvement and aim to improve these according to the client's wishes. Through this functional design, we will present a solution that incorporates the client's requirements, ensuring optimal results.
@@ -32,6 +32,8 @@ In the game, the battery guy's UV flashlight reveals hidden stains and filth tha
 
 The asymmetry arises from the different roles of the players. While the vacuum guy focuses on physically cleaning, the battery guy takes on the task of using the UV flashlight to detect hidden filth. This distinction in roles creates a sense of interdependence and cooperation. The UV flashlight mechanic encourages players to communicate and strategize their actions. They need to share information about the location of hidden stains and coordinate their efforts to ensure thorough cleaning. This fosters social interaction and reinforces the importance of teamwork in achieving the shared goal of cleaning.
 
+<img src="https://i.imgur.com/Lngk2Yb.png" width="600">
+
 ### Battery Charging Points
 As the players progress through the game levels, they will encounter these Charging Points at regular intervals or specific locations.  
 
@@ -64,4 +66,4 @@ The battery player, with their compact size and nimble movements, can maneuver t
 
 The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
 
-<img src="https://i.imgur.com/zrsjDlt.png" width="400">
+<img src="https://i.imgur.com/gtAnNqI.png" width="400">
