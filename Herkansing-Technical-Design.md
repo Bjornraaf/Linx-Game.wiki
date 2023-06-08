@@ -44,7 +44,9 @@ Our first idea was to make the rope physics based with rigidbodies and joints, w
 ### Tight Spaces
 The battery player is significantly smaller than the Vacuum player, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery player can reach far enough into the tight spaces to activate the switch/button in them.
 
-We had to redesign our level and scale down the battery characters' colliders so that he could fit in tight spaces. 
+We had to redesign our level and scale down the battery characters' colliders so that he could fit in tight spaces.
+
+![MapDesign](https://imgur.com/a/h065rj9.png)
 
 ### Mechanical Doors
 The game has Mechanical doors, which are usually locked and can only be opened by making the battery player crawl into tight spaces, where the switch/button is located.
