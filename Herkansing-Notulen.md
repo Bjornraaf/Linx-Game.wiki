@@ -358,7 +358,7 @@ Het ideee is om de mop guy te vervangen met een nieuwe character met unieke abil
 > * **Bjorn:**
 > <br> Notulen bijwerken, Usertesten, Trello bijwerken.
 > * **Patryk:** 
-> <br> Technisch ontwerp afmaken, usertests doen.
+> <br> Technisch ontwerp afmaken, usertests doen, Flowcharts voor functioneel ontwerp maken.
 > * **Ties:** 
 > <br> Images maken voor het technical en het functioneel ontwerp, user testen.
 
@@ -366,7 +366,7 @@ Het ideee is om de mop guy te vervangen met een nieuwe character met unieke abil
 > * **Bjorn:**
 > <br> Notulen bijgewerken, Usertesten, Trello bijgewerken.
 > * **Patryk:** 
-> <br> N/A
+> <br> Usertest gedaan, technical en functional ontwerp afgemaakt.
 > * **Ties:** 
 > <br> User testen, ik heb vandaag ook images gemaakt voor het technical en het functioneel ontwerp en een begin gemaakt aan de tweede user test documentatie.
 
@@ -374,7 +374,7 @@ Het ideee is om de mop guy te vervangen met een nieuwe character met unieke abil
 > * **Bjorn:**
 > <br> Geen obstakels tegengekomen.
 > * **Patryk:** 
-> <br> N/A
+> <br> Geen.
 > * **Ties:** 
 > <br> Ik ben vandaag geen obstakels tegen gekomen.
 
