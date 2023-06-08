@@ -17,7 +17,7 @@ The functional design of this Feature can be split up into a few different parts
 The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum player will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it is impossible to suck it up by the vacuum player.
 
 The idea of how we could make this mechanic popped in our heads fairly quickly, we would use the same fov/angle value as the battery characters' light source, along with a set max distance that the hidden props could be exposed at. 
-![UV Flashlight](https://i.imgur.com/M3nNZrw.png)
+![UV Flashlight](https://imgur.com/meBMYVN.png)
 
 ### Battery
 The battery player is a walking battery, responsible for powering the vacuum player, forcing the player that is using the battery character to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
@@ -44,9 +44,7 @@ Our first idea was to make the rope physics based with rigidbodies and joints, w
 ### Tight Spaces
 The battery player is significantly smaller than the Vacuum player, which allows him to fit into smaller spaces containing buttons/switches that allow the player to open locked mechanical doors, allowing the players to continue through the level to clean it. Despite the players still being connected by a cable. The battery player can reach far enough into the tight spaces to activate the switch/button in them.
 
-We had to redesign our level and scale down the battery characters' colliders so that he could fit in tight spaces.
-
-![MapDesign](https://imgur.com/a/h065rj9.png)
+We had to redesign our level and scale down the battery characters' colliders so that he could fit in tight spaces. 
 
 ### Mechanical Doors
 The game has Mechanical doors, which are usually locked and can only be opened by making the battery player crawl into tight spaces, where the switch/button is located.
