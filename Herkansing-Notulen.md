@@ -61,6 +61,146 @@
 
 > * **Definitie van 'definition of done':** Het team moet een duidelijke en gedeelde definitie van 'done' opstellen, waarin wordt beschreven wat er nodig is om een taak als voltooid te beschouwen. Dit zal helpen bij het meten van de voortgang en het stellen van duidelijke verwachtingen voor elk teamlid.
 
+
+***
+
+
+# Communicatie met Klant
+## **31/05/2023, 10:50 AM**
+> Beste Edwin, <br> <br>
+
+> Helaas hebben wij ons examen niet gehaald, maar hebben wij wel de kans gehad om te herkansen. Wij hebben nu de taak gehad om een nieuwe mechanic te creëren die asymmetrie & communicatie bevoorderd in TidyTeam. Ik schrijf u daarom namens ons team om de bevestiging te krijgen van de nieuwe Core-Mechanic die we hebben ontwikkeld voor TidyTeam. 
+
+> Hieronder vind u een gedetailleerde beschrijving van de toegevoegde mogelijkheden voor zowel de Hacker als de nieuwe versie van de cleaner:
+
+> * **Hacker:**
+>    * **Access Security Systems:**
+>      * The Hacker can bypass security systems, including cameras, alarms(draining the timer), and electronic locks. They can gain access to restricted 
+>       areas or disable alarms temporarily, providing an advantage to the clean-up crew.
+>    * **Data Extraction:**
+>      * The Hacker can extract valuable information from computers, laptops, or other electronic devices found at the crime scene. This information 
+         might include security codes, incriminating files, or leads to aiding the crew in their objectives.
+>    * **Remote Distractions:**
+>      * The Hacker can remotely trigger electronic distractions, to divert the attention of police officers. This ability helps the crew add extra time >        to the timer and gives the crew the chance for a better score.
+
+> * **Cleaner:**
+>    * **Scene Restoration:**
+>      * The Cleaner has an eye for detail and can restore the crime scene to its original state, ensuring that no signs of disturbance are left behind. 
+>        They can rearrange the furniture and make the scene appear as if nothing happened.
+>    * **Body Disposal:**
+>      * When necessary, the Cleaner can handle the discreet and efficient disposal of bodies. They know the proper techniques for removing and disposing 
+        of bodies without raising suspicion or leaving any traces behind.
+>    * **Evidence Removal:**
+>      * The Cleaner has specialized tools and techniques to effectively remove incriminating evidence from the crime scene. They can clean up 
+        bloodstains, dispose of weapons, and eliminate any trace that may link the murder to the crew. <br>
+
+> Met deze nieuwe kernmechaniek zijn we ervan overtuigd dat de game meer in speelt op samenwerken en comminucatie, maar er ook voor zorgt dat elk de gameplay asymmetrisch is. We geloven dat dit een aanzienlijke verbetering zal zijn ten opzichte van hun vorige mogelijkheden. <br> <br>
+
+> We zijn erg enthousiast over deze ontwikkeling en wij horen graag of die een goede richting is om op te gaan. Mochten er nog vragen of opmerkingen zijn, kan er altijd contact met ons op worden genomen. <br>
+
+> Met vriendelijke groet, <br> <br> <br>
+
+
+> Bjorn Ravensbergen <br>
+> Lead-Developer <br>
+> TidyTeam
+
+
+***
+
+
+## **31/05/2023, 11:07 AM**
+
+> Hi Bjorn, <br>
+
+> Jammer dat jullie het niet gehaald hebben, maar fijn dat er een herkansing komt! <br> 
+
+> Vanuit mijn kant is het belangrijk dat de wijzigingen in het core concept blijven passen:
+"Je vormt met z'n tweeën een opruim crew van murder scenes, en moet elk bewijs hebben vernietigd voordat de politie komt."
+Dat is een sterke pitch en daar moeten eventuele nieuwe mechanics goed op aansluiten. <br> 
+
+> In de omschrijving van de rollen hierboven zie ik niet staan hoe deze karakters elkaar nodig gaan hebben, aanvullen en moeten communiceren.
+Mijn aanbeveling is dan ook om dit, voor er een regel code wordt geschreven, te gaan paper-designen en spelen zodat de samenwerking veel duidelijker wordt. <br>
+> De samenwerking was het zwakste element uit jullie game en het zou zonde zijn om opnieuw een kant in te slaan waarin dit niet goed is uitgedacht. <br> <br> 
+
+> Succes, en ik hoor graag over jullie vorderingen.
+
+
+*** 
+
+
+## **31/05/2023, 3:35 AM**
+> Beste Edwin, <br> <br>
+
+> We hebben even rondom het core concept gebrainstormed en hebben een potentiele nieuwe mechanics bedacht die meer communicatie en asymmetrie bij 
+  TidyTeam zou kunnen toevoegen. <br> <br>
+
+> _**Idee 1:**_ <br>
+> Het Eerste idee wat we hadden was vrij simpel. Voeg een Ping-mechaniek in the game die de communicatie vereenvoudigt, tijd bespaart en gameplay verbetert doordat spelers specifieke gebieden, objecten of taken die directe aandacht vereisen, kunnen aanwijzen. Naast de ping mechic zorg ervoor dat de speler meer uit elkaar getrokkken worden door specifieke gebieden te maken voor elke speler en deze same laten komen voor en door specifieke objecten. Ook willen wij de cleaning gaan opschonen en er voor zorgen dat de players anders aan voelen. Meer info is hieronder te vinden.
+
+> * **Ping:**
+>    * Each player has access to a ping tool, which allows them to mark specific locations or objects in the game world.
+
+> * **Force Players Apart:**
+>    * Make a Level Design that will force players apart, but players still will need help with specific objects. This should help with communication 
+       between players whether that is by ping or real communication.
+
+> * **Make Sure Cleaning Abilities feel and look Different:**
+>    * Reinvent Cleaning in Easy but clean ways to make the cleaning feel and look different from each other. 
+       Implement Size difference again and make it matter.
+
+> _**Idee 2:**_ <br>
+Het ideee is om de mop guy te vervangen met een nieuwe character met unieke abilities(Battery guy), en om de battery guy en vacuum met elkaar te verbinden met een kabel. Dit zorgt ervoor dat de players niet ver uit elkaar kunnen en samen moeten communiceren om samen zorgeloos door de level te kunnen navigeren en om hun unieke abilities te gebruiken om alles schoon te maken. Meer geupdate informatie hieronder:
+
+> * **Battery(investigator):**
+>    * **Distributing Power:**
+>      * Powering the vacuum guy and recharging: the battery guy is responsible for powering the vacuum guy so that he can use his ability to suck things 
+>         up, if the battery guy is empty, the pair can walk towards a charging station so that they can continue to clean the level.
+>    * **UV flashlight:**
+>      * The battery guy is equipped with a UV flashlight, which allows the player to see stains and other filth which would not be visible to the naked 
+>        eye. Forcing one player to communicate with the other so that they can clean the invisible filth.
+>    * **Fitting in tight spaces:**
+>      * The battery guy fits in tight spaces, and the cable connecting the two players is just long enough for the battery guy to reach a switch or 
+>        button in the tight spaces, so that a door can be unlocked, allowing the players to continue through the level. <br>
+
+> * **Vacuum(cleaner):**
+>    * **Evidence Removal:**
+>      * The cleaner character is a vacuum, which allows him to suck up filth and evidence of the crime scene, the Battery guy can expose hidden filth > 
+>        with his UV flashlight, allowing the vacuum guy to suck the invisible filth up.
+>    * **Strength:**
+>      * The cleaner is strong, allowing him to move objects or furniture, clear paths so that the pair of players can proceed through the level, and so 
+>        that the battery guy can fit in tight spaces.
+>    * **Fitting in tight spaces:**
+>      * The battery guy fits in tight spaces, and the cable connecting the two players is just long enough for the battery guy to reach a switch or 
+>        button in the tight spaces, so that a door can be unlocked, allowing the players to continue through the level.<br> <br>
+
+> Met vriendelijke groet, <br> <br> <br>
+
+
+> Bjorn Ravensbergen <br>
+> Lead-Developer <br>
+> TidyTeam
+
+
+***
+
+
+## **31/05/2023, 4:13 AM**
+> Hi Bjorn, goede alternatieven. <br>
+
+> De Ping mechanic komt op mij wat kunstmatig over. Je zorgt er eigenlijk voor dat spelers juist niet meer hoeven communiceren, maar simpelweg een tool gaan inzetten. <br>
+
+> Het uit elkaar forceren van spelers kan wel werken, als ze idd ook weer samen terug komen. De camera kan dan wel problematisch worden, omdat die erg ver moet uitzoomen om beide spelers in beeld te houden. <br>
+
+> Daarom zou mijn persoonlijk voorkeur naar idee 2 gaan, de battery guy. <br> <br>
+
+> Success! <br>
+> Edwin.
+
+
+***
+
+
 # Daily Stand Ups/Downs
 ## **31/05/2023**
 > ### Wat ga je vandaag doen?
@@ -111,7 +251,7 @@
 > * **Patryk:** 
 > <br> Nee
 > * **Ties:** 
-> <br> er waren geen obstakels vandaag.
+> <br> Er waren geen obstakels vandaag.
 
 ## **02/06/2023**
 > ### Wat ga je vandaag doen?
@@ -141,7 +281,7 @@
 ## **05/06/2023**
 > ### Wat ga je vandaag doen?
 > * **Bjorn:**
-> <br> N/A
+> <br> Verder werken aan Functional Design.
 > * **Patryk:** 
 > <br> Research doen over rope mechanics in unity, Map editen voor de mechanical doors en prefabs maken.
 > * **Ties:** 
@@ -149,7 +289,7 @@
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
-> <br> N/A
+> <br> Functional Design geschreven.
 > * **Patryk:** 
 > <br> Ties geholpen met research voor cable mechanic, de level geredesigned.
 > * **Ties:** 
@@ -157,16 +297,16 @@
 
 > ### Waren er obstakels?
 > * **Bjorn:**
-> <br> N/A
+> <br> Research naar wat er precies in het Functional Design moet.
 > * **Patryk:** 
 > <br> Nee
 > * **Ties:** 
-> <br> de physics based cable mechanic was moeilijk te maken dus die hebben wij laten staan omdat wij daar anders te weinig tijd voor hebben.
+> <br> De physics based cable mechanic was moeilijk te maken dus die hebben wij laten staan omdat wij daar anders te weinig tijd voor hebben.
 
 ## **06/06/2023**
 > ### Wat ga je vandaag doen?
 > * **Bjorn:**
-> <br> N/A
+> <br> Script refactoren zodat deze de Code Conventions volgen.
 > * **Patryk:** 
 > <br> Mechanical door animations maken, mechanical door en charging station prefabs maken, trello bijwerken, ongebruikte scripts en (level)objects weghalen. Win/Lose screens maken en implementeren. Code Conventions.
 > * **Ties:** 
@@ -174,7 +314,7 @@
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
-> <br> N/A
+> <br> Scripts gerefactort zodat deze de Code Conventions volgen.
 > * **Patryk:** 
 > <br> Animations gemaakt voor mechanical doors, prefabs voor mechanical doors en charging stations gemaakt, trello bijgewerkt, ongebruikte scripts en objects weghehaald, Win/Lose condition gemaakt en win/lose screens gemaakt, Scripts refactored aansluitend bij onze code conventions.
 > * **Ties:** 
@@ -182,16 +322,16 @@
 
 > ### Waren er obstakels?
 > * **Bjorn:**
-> <br> N/A
+> <br> Geen obstakels tegengekomen.
 > * **Patryk:** 
-> <br> Geen
+> <br> Geen obstakels tegengekomen.
 > * **Ties:** 
-> <br> er waren geen obstakels vandaag.
+> <br> Er waren geen obstakels vandaag.
 
 ## **07/06/2023**
 > ### Wat ga je vandaag doen?
 > * **Bjorn:**
-> <br> N/A
+> <br> User testen, de laatste scripts gerefactort.
 > * **Patryk:** 
 > <br> User testen, laatste stuk van code convention refactoring, ongebruikte code/objects weghalen, technical design bijwerken.
 > * **Ties:** 
@@ -199,7 +339,7 @@
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
-> <br> N/A
+> <br> User testen, de laatste scripts gerefactort & Documentatie voor de Usertest geschreven.
 > * **Patryk:** 
 > <br> Klaar met alle code refactoring en ongebruikte code/objects weggehaald, user testing gedaan, Hidden Filth bug gefixt, scoreslider vervangen met text, vacuum settings getweaked en particle effect toegevoegd aan de vacuum guy, user test footage echo gefixt, technical design bijgewerkt.
 > * **Ties:** 
@@ -207,7 +347,7 @@
 
 > ### Waren er obstakels?
 > * **Bjorn:**
-> <br> N/A
+> <br> Sommige references waren empty geworden door de refactoring & een paar bugs tegengekomen.
 > * **Patryk:** 
 > <br> Door de code refactoring waren sommige references niet meer assigned, waardoor niet alles eerst werkte. Ook werkten sommige dingen zoals de score slider niet na het maken van een build, gelukkig is het wel gefixt.
 > * **Ties:** 
@@ -216,7 +356,7 @@
 ## **08/06/2023**
 > ### Wat ga je vandaag doen?
 > * **Bjorn:**
-> <br> N/A
+> <br> Notulen bijwerken, Usertesten, Trello bijwerken.
 > * **Patryk:** 
 > <br> Technisch ontwerp afmaken, usertests doen.
 > * **Ties:** 
@@ -224,7 +364,7 @@
 
 > ### Wat heb je vandaag gedaan?
 > * **Bjorn:**
-> <br> N/A
+> <br> Notulen bijgewerken, Usertesten, Trello bijgewerken.
 > * **Patryk:** 
 > <br> N/A
 > * **Ties:** 
@@ -232,7 +372,7 @@
 
 > ### Waren er obstakels?
 > * **Bjorn:**
-> <br> N/A
+> <br> Geen obstakels tegengekomen.
 > * **Patryk:** 
 > <br> N/A
 > * **Ties:** 
