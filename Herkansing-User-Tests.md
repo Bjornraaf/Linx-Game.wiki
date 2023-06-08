@@ -68,7 +68,7 @@ Version: 3.2.1
 * The Big player has been slowed down whilst he is dragging the Battery player.
 * The ScoreSlider has been changed to a text-based score.
 * The Glass objects can no longer be picked up when the light is not on them.
-* The Vacuum has been given made more powerful & has been given visual feedback in the form of a particle effect.
+* The vacuum has been given a more powerful sucking ability & has been given visual feedback in the form of a particle effect.
 
 The testers did read the tutorial completely but didn't like that you need to specifically need to do it with a mouse. The Tester did actively read the join-in instructions. They were moving through the level it quickly became pretty clear they read the instructions. They started moving through the level with a purpose and cleared rooms like they were nothing. 
 
