@@ -67,18 +67,24 @@ Version: 3.2.1
 ...
 
 ## Positive Feedback:
-* ...
-* ...
-* ...
+* The testers seemed to understand the game fairly quickly after reading the tutorial before the game.
+* The testers communicated more than all the other times, this is probably because we made sure the vacuum slows down when it's pulling the battery. 
+* The testers agreed that the UV light is a great addition to the game, also fitting with the idea of it being a crime scene.
+* This time, the testers completely read the tutorials, making it easier for them to understand the game.
+* The players technically had enough time to get away with almost all of it cleaned, but a poor choice by them to get "that one last piece" made them 
+  fail, running out of time.
 
 ## Negative Feedback:
-* ...
-* ...
-* ...
+* The testers expected the objects found by the UV light to stay revealed for a short time afterwards, making it easier to pick up and find.
+* The testers expected that they had to do something with the bodies since the opening menu screen has the vacuum player holding a dead person.
+* The main menu should be accessible by only using your controller, not just the mouse.
+* There should be more audio added since the current game lacks in any sort of auditory feedback for what the players are doing at the time.
+* The players found the amount of battery the battery character holds a little bit low, resulting in many recharge trips, maybe consider giving the 
+  battery guy more maximum charge and a faster recharge time.
 
 ## Action Points:
-* ...
-* ...
-* ...
+* Players missed some auditory feedback for the things they were doing, maybe add more sounds to the game.
+* Players were expecting to have to do something with the dead bodies around the map since the home screen has the vacuum holding a dead body.
+* The players thought the duration of the battery was too short, taking a bit of the flow out of the game, maybe consider giving the battery more charge.
 
 **Gameplay usertest footage 2:** [Video](https://drive.google.com/file/d/1qwBHLqmhjUyDXoq_wQXsYmqZIQyCY1au/view)
