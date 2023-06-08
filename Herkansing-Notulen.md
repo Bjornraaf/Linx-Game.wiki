@@ -1,3 +1,7 @@
+  * [Sprint Retrospective](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#Sprint-Retrospective)
+
+* [Daily Stand Ups/Downs](https://github.com/Bjornraaf/Linx-Game/wiki/Herkansing-Notulen#Daily-Stand-Ups/Downs)
+
 # Sprint Retrospective
 ## Sprint 3 Retrospective
 
