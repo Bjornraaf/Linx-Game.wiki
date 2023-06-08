@@ -22,6 +22,7 @@ The battery player is a walking battery, responsible for powering the vacuum pla
 The Battery player holds a Battery script, which makes it responsible for managing the battery level of the battery player and ensures that it drains or charges when the necessary conditions are met.
 
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
+
 ![Battery](https://imgur.com/XrbYZ0b)
 
 ### UV Flashlight
