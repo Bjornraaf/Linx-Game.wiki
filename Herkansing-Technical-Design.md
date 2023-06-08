@@ -23,13 +23,13 @@ The Battery player holds a Battery script, which makes it responsible for managi
 
 Since we already had a stamina script that we did not need for two players anymore and came up with the battery idea, we decided to refactor it so that we could reuse the code in order to make the battery script.
 
-![Battery](https://imgur.com/XrbYZ0b)
+![Battery](https://imgur.com/XrbYZ0b.png)
 
 ### UV Flashlight
 The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum player will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it is impossible to suck it up by the vacuum player.
 
 The idea of how we could make this mechanic popped in our heads fairly quickly, we would use the same fov/angle value as the battery characters' light source, along with a set max distance that the hidden props could be exposed at. 
-![UV Flashlight](https://imgur.com/meBMYVN)
+![UV Flashlight](https://imgur.com/meBMYVN.png)
 
 ### Battery Charging Points
 Besides powering the vacuum and keeping track of the battery levels, the player using the battery character is also responsible communicating with the other player when the battery is empty, so that the players can walk over to a charging station and can continue cleaning the filth after the battery is charged again.
@@ -41,7 +41,7 @@ The players are connected via a cable/rope, this ensures so that the players alw
 
 Our first idea was to make the rope physics based with rigidbodies and joints, which turned out to be harder than expected for the reason being very buggy rope physics. After trying and doing multiple tests with multiple physics-based ropes, we decided to keep the rope simpler. The simpler idea involved using a line renderer, rendering a straight line from point a(a player) to point b(another player), the rope script also includes a max rope length with constraints, which allows us to keep the players from moving further away from each other when the rope reaches it's max set length.
 
-![Cable](https://imgur.com/FyRSCnD)
+![Cable](https://imgur.com/FyRSCnD.png)
 
 ## Level Design
 ### Tight Spaces
@@ -54,4 +54,4 @@ The game has Mechanical doors, which are usually locked and can only be opened b
 
 We made a very simple script that simply triggers an animation that opens a mechanical door.
 
-![OpenDoor](https://imgur.com/VO3X0Of)
+![OpenDoor](https://imgur.com/VO3X0Of.png)
