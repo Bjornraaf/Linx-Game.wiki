@@ -17,7 +17,7 @@ The functional design of this Feature can be split up into a few different parts
 The battery player is equipped with a special UV Flashlight, which makes the player able to expose invisible/hidden filth. While the hidden filth is exposed, the vacuum player will be able to suck it up, adding points to the overall score. The filth will only be able to be picked up while it is exposed by the UV flashlight. If it is not exposed and is hidden, it is impossible to suck it up by the vacuum player.
 
 The idea of how we could make this mechanic popped in our heads fairly quickly, we would use the same fov/angle value as the battery characters' light source, along with a set max distance that the hidden props could be exposed at. 
-![UV Flashlight](https://imgur.com/meBMYVN.png)
+![UV Flashlight](https://i.imgur.com/M3nNZrw.png)
 
 ### Battery
 The battery player is a walking battery, responsible for powering the vacuum player, forcing the player that is using the battery character to keep track of the battery levels. When the vacuum uses it's sucking ability, the battery will drain.
