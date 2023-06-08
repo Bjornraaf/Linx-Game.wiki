@@ -1,4 +1,4 @@
-# Functional design
+``# Functional design
 
 ## Introduction
 This Functional design focuses on explaining the new mechanics that will help to meet our client's requirements. We have identified areas for improvement and aim to improve these according to the client's wishes. Through this functional design, we will present a solution that incorporates the client's requirements, ensuring optimal results.
@@ -47,9 +47,13 @@ The players are connected via a cable/rope, ensuring they always stay together a
 The cable/rope introduces an element of asymmetry by assigning different roles or gameplay types to each player within the shared game environment. This allows for diverse gameplay experiences and strategic decision-making, as players must utilize their unique abilities to complement one another and overcome challenges.
 
 Cooperative gameplay is emphasized as players are required to work together in order to achieve a common goal. The cable/rope serves as a physical constraint that promotes coordination and collaboration. Ensuring the players stay connected, reinforces the need for teamwork, encouraging them to communicate, coordinate actions, and strategize collectively.
-![Cable ](https://i.imgur.com/M3nNZrw.png)
+
+<img src="https://i.imgur.com/M3nNZrw.png" width="500">
 
 ## Level Design
+
+<img src="https://i.imgur.com/59So4w5.png" width="600">
+
 ### Tight Spaces
 The battery guy, a character specifically designed for tight spaces, possesses unique abilities that allow him to navigate the environment in a way that no other player can. Equipped with a compact size and nimble movements, he can easily slip into narrow gaps, crawl through ventilation shafts, or squeeze into confined areas that are inaccessible to the other player.
 
@@ -60,6 +64,4 @@ The battery player, with their compact size and nimble movements, can maneuver t
 
 The inclusion of mechanical doors creates distinct roles, necessitating cooperation and communication to overcome challenges. By embracing these mechanics, the game provides an engaging experience that emphasizes teamwork and encourages social interaction.
 
-![OpenDoor](https://i.imgur.com/zrsjDlt.png)
-
-![MapDesign](https://i.imgur.com/59So4w5.png)
+<img src="https://i.imgur.com/zrsjDlt.png" width="400">
